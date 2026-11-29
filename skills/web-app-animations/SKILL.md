@@ -1,0 +1,81 @@
+---
+name: web-app-animations
+description: Principios, timing exacto, código listo y checklist de qué evitar para animar una página web o app real (micro-interacciones, transiciones entre pantallas, loading states, botones, formularios, carruseles). Use when el usuario pide revisar, mejorar o agregar animaciones/micro-interacciones a un sitio o app ya existente, pide que una interfaz "se sienta premium" o "menos genérica" en su movimiento, pide diseñar una animación de UI nueva, o pregunta qué easing/timing/efecto usar para un elemento de interfaz. No cubre motion graphics de VIDEO (para eso ver `hyperframes`/`motion-effects`) ni seguridad/legal (ver `vibecoding-launch-checklist`).
+---
+
+# Animaciones y micro-interacciones de interfaz (web/apps)
+
+Principios acumulados de varios reels guardados sobre qué hace que la animación de una web o app real se sienta "viva" y premium en vez de genérica o robótica. Es sobre código real que corre en el navegador/app (CSS, JS, Framer Motion, SwiftUI, etc.), no sobre motion graphics de video.
+
+## Las 3 cosas que más cambian la percepción (de genérico a premium)
+Con la misma app y las mismas pantallas, solo cambiando el movimiento: (1) **Easing** — lineal se siente robótico, un spring se siente vivo; (2) **Stagger** — no mover todo a la vez, que cada elemento llegue en su propio tiempo; (3) **Detalles chicos** — un poco de overshoot, un toque de motion blur, y un sonido que cae justo con el movimiento — post #143, Gamitofx.
+
+## Timing y easing (valores concretos, no "que se vea fluido")
+- Para todo lo que **entra** en pantalla: `ease-out` (llega rápido y frena progresivo). Para todo lo que **sale**: `ease-in` (arranca lento y acelera). Para elementos de interfaz (botones, cards, paneles): efecto **spring** — se pasa levemente de su posición final y asienta — post #28, Ugoki AI.
+- Doherty threshold: la respuesta a una acción debe sentirse en **menos de 400ms**. Timing de animaciones de UI: **menos de 300ms**. "Slow in / slow out" (acelerar y frenar) para que no se vea robótico — post #137.
+- Dropdowns: 150–250ms. Stagger de filas de una lista: cada 30ms. Botones al presionar: `scale(0.97)`. Salidas ~20% más cortas que las entradas. Popovers: inician en `scale(0.95)`. Nunca usar "spring"/bounce en transiciones de UI cotidianas (reservarlo para lo que realmente lo amerita) — post #84, Charles Liu.
+
+## Reglas y código listos para pegar en el `CLAUDE.md` de un proyecto
+10 reglas con valores exactos y CSS/JS copiables, pensadas para que cualquier UI que genere el agente las respete sin tener que pedirlas cada vez (post #138, Charles Liu):
+- Entradas: arrancar desde `scale(0.97)` + opacidad 0, nunca desde `scale(0)`.
+- Botones: `button:active { scale: 0.97 }` con `transition: scale 150ms ease-out`.
+- Contraseña/input incorrecto: shake del campo (`translateX` 0, -10, 10, -6, 6, -3, 0px en 360ms) además de ponerlo en rojo.
+- Steppers/wizards: el paso siguiente desliza desde la dirección en la que se avanza, nunca crossfade.
+- Acordeones: `:root { interpolate-size: allow-keywords }` para poder animar `height: auto` sin que salte.
+- Cosas que se mueven: siempre animar `transform` (y `opacity`), nunca `top`/`left`/`width`/`margin` — ver más abajo por qué.
+- Cambio de tema (dark/light): apagar transiciones durante el cambio con `.theme-switching * { transition: none !important }` para que no se vea glitcheado.
+- Tooltips: demorar solo el primero; con uno ya abierto, los siguientes aparecen al instante.
+- Flicks y drags: al soltar, pasar a un spring que conserve la velocidad del gesto (`animate(y, 0, { type: "spring", duration: 0.5, bounce: 0, velocity })`) en vez de una transición de duración fija.
+- Carruseles: pasado cualquiera de los extremos, resistencia que crece cuanto más se tira ("rubber band"), y vuelta con spring al soltar.
+
+## Performance: animar la propiedad correcta
+Hay dos formas de mover algo que se ven iguales pero rinden distinto: animar la **posición** (`top`/`left`/`width`/`margin`) obliga al navegador a remedir (layout/reflow) y repintar todo 60 veces por segundo — un celular no llega a hacerlo en los ~10ms por frame disponibles, y eso es el "stutter"/freeze típico de animaciones vibe-codeadas que andan bien en desktop y traban en mobile. Animar con **`transform`/`opacity`** corre en su propio hilo (el compositor/GPU), sin reflow ni repaint, por lo que sigue fluido aunque el JS principal esté ocupado. Al revisar una animación generada por IA que tiembla o va lenta en mobile, lo primero a chequear es si está animando layout en vez de `transform` — post #4, NextWork.
+
+## Micro-interacciones premium estilo iOS (6 detalles invisibles)
+1. **Press feedback**: reaccionar al instante del touch (0ms), no al soltar.
+2. **Springs**: animar con física de resorte (rápido al inicio, ~1.5% de overshoot, luego asienta) en vez de timers lineales.
+3. **Momentum**: un flick/swipe debe seguir deslizando por inercia tras soltar el dedo (hasta ~1000px), desacelerando gradual, no detenerse en seco.
+4. **Rubber band**: al hacer scroll/drag más allá del límite, estirar (ej. 200px de pull = 86px de stretch) y rebotar — indica visualmente que se llegó al borde.
+5. **Interruptible motion**: cualquier animación debe poder revertirse a mitad de camino sin esperar a que termine.
+6. **Continuous corners (squircles)**: esquinas redondeadas con curva continua que entra gradual, no un empalme abrupto entre línea recta y círculo.
+— post #34, Motion Ui Interface.
+
+## Transiciones entre pantallas y estados
+- **Origin awareness**: las cosas crecen/aparecen desde donde se hizo click o tap, nunca desde un centro arbitrario — esto vale tanto para modales y popovers como para transiciones de entrada/salida en general: deben salir del elemento que las dispara (el "trigger"), y al cerrarse volver a ese mismo trigger, nunca hacer fade al centro de la pantalla — posts #84 y #137.
+- **Shared element transition**: reusar el mismo layout ID entre objetos compartidos en dos pantallas distintas para que la animación de layout entre ambas se sienta como una sola pieza continua, no un corte — post #84.
+- **Staggering**: los elementos de una lista o grupo entran uno después del otro, nunca todos juntos — post #137.
+- **Arcs**: el movimiento de un objeto debe seguir un arco, no una línea recta — post #84 y #137.
+
+## Loading states (nombrar el tipo exacto, no "un spinner")
+8 tipos a conocer y cuándo usarlos: skeleton loader, barra de progreso, pull-to-refresh, spinner, loader pulsante, loader dentro del botón (el botón mismo muestra que está procesando — evita doble click mientras se envía un formulario o checkout), infinite scroll loader, loader de pantalla completa — post #140. Evitar un spinner genérico o una pantalla en blanco sin feedback: es una de las señales más típicas de "AI slop" (ver `vibecoding-launch-checklist`) — usar Skeleton Loaders en su lugar — post #30.
+
+## Vocabulario técnico para pedir animaciones precisas (en vez de "que se vea fluido")
+Términos a usar literalmente en el prompt para que el agente entienda exactamente qué pedís: *origin-aware animation, stagger, interruptible animation, shared element transition, progressive disclosure, optimistic update, layout shift, touch target, affordance, safe area, line length, combo box, skeleton screen, empty state* — post #133.
+
+19 principios de animación de UI (mezcla de los 12 principios clásicos de animación de Disney + leyes de UX, útiles como checklist de calidad): exaggeration, origin awareness, staggering, squash and stretch, rubber banding, Doherty threshold (<400ms), anticipation (un pequeño "envión" antes del movimiento principal), Fitts's law (targets grandes y cercanos), slow in/slow out, Hick's law (más opciones = decisión más lenta), follow-through (los detalles siguen moviéndose un instante después de que frena lo principal), arcs, Von Restorff effect (lo distinto se destaca), timing (<300ms), interruptible motion, secondary action, solid drawing (dar profundidad/volumen a lo plano), frequency of use (cuanto más se usa algo, menos animación debería tener), peak-end rule (se recuerda el mejor momento y el final) — post #137.
+
+## Micro-interacciones en un componente interactivo, paso a paso (ejemplo real: age picker)
+13 principios aplicados en capas, mostrando que "funciona" y "se siente bien" son etapas distintas del trabajo: Fitts's law, jerarquía visual (lo elegido es lo más grande), Von Restorff effect (un solo color de acento, en un solo lugar), object constancy (los números deslizan en vez de reemplazarse, para que el ojo los siga), snapping, motion blur al cambiar de valor, natural mapping (la dirección del gesto coincide con el resultado esperado), tabular figures (cada dígito con el mismo ancho, nada "salta"), animar solo el delta (solo se mueve lo que cambió), inercia, feedback multimodal (visual + sonoro), pistas de hover antes de interactuar, y skeuomorfismo cuando ayuda a que el control se entienda sin instrucciones — post #111, Charles Liu. El mismo tipo de capas aplica a un campo de contraseña: validación inline mientras se tipea (no esperar al envío), agrupar caracteres en chunks legibles, un indicador que se "cierra" visualmente al completarse en vez de una etiqueta "débil/fuerte", tipografía monoespaciada para que la transición entre caracteres no salte, y sonido sincronizado con cada acierto — post #124.
+
+## Glassmorphism y shaders: cómo describirlo para que no quede un filtro plano
+El error común es pedir "vidrio" y obtener un rectángulo blanco translúcido con blur — eso es solo un filtro, no vidrio real. Un vidrio real hace 3 cosas: **refracta** (lo que está detrás se magnifica en el centro y se dobla en los bordes), **capta la luz** (un borde delgado y brillante recorre su filo) y **refleja** (un destello se desliza mientras se mueve). Pedirle a la IA el shader nombrando explícitamente estos tres componentes — refracción, borde (rim light), reflejo — en vez de "transparente y borroso" — post #17, Ugoki AI.
+
+## Catálogo de estilos visuales/de motion para pedirle a una IA
+Nombrar el estilo exacto da resultados mucho más dirigidos que describir el efecto con palabras propias. Lista consolidada (varios creadores repiten la misma base): liquid morph, holographic foil/holographic, bauhaus shapes, neon glow, dithering, clay 3D, halftone dots, kinetic typography, particle swarm/particles, risograph print, glitch effect, topographic lines, glass morphism, paper cutout, vaporwave grid, flow fields, metaballs, pixel art, chalkboard/tiza, glow sketch, estilo PS2, comic art, flat vector, minimal line, CGI motion, Lego style, explainer 3D, wireframe 3D, isometric, gradient mesh, split flap display, retro VHS, blueprint, art deco, neo-brutalism, ASCII art, raymarched fractals — posts #8, #68, #54, #91.
+
+## Qué evitar: señales de animación/UI genérica ("AI slop" de movimiento)
+- Captions/texto sobre-animados palabra por palabra (pedir que anime de a 2-3 palabras).
+- El "pop effect" por defecto en cada elemento que aparece — no todo necesita estar animado.
+- Carruseles como formato por defecto: delatan edición/diseño hecho con IA sin criterio.
+- Mezclar varios estilos de animación en un mismo proyecto en vez de mantener uno solo consistente ("kinetic movement" genérico por default).
+- Fade-on-scroll aplicado a absolutamente todo, cursor con estela/beams, esquinas redondeadas puestas en todo por default sin motivo.
+- Animaciones de entrada rebuscadas sobre capturas de pantalla o material real: ponerlas directo, sin animación de entrada innecesaria.
+— posts #89, #132, #75 (ver `vibecoding-launch-checklist` para el resto de señales de "AI slop" que no son de movimiento: copy genérico, paleta morado/azul, favicon, etc.).
+
+## Sitios reales como referencia en vez de "que se vea premium"
+Un LLM sin más contexto que "hazlo premium" promedia hacia lo genérico (gradiente grande, grid limpio, fade-in on scroll). Da mejor resultado nombrar un sitio real por aspecto puntual: **animaciones → apple.com**, diseño UI → linear.app, **micro-interacciones → framer.com**, onboarding → duolingo.com, dashboards → notion.com, layouts de landing → stripe.com, tipografía → pentagram.com, minimalismo → muji.com, búsqueda/filtros → airbnb.com, dirección de arte → aesop.com — pedirle a la IA que tome esos principios y los adapte a la marca propia, en vez de una descripción ambigua — posts #134 y #67 (este último, Textura, agrega que el "buen gusto" no se consigue con una sola frase: se arma guardando prompts de referencia ultra-detallados — layout exacto, timings de animación, jerarquía — de sitios que ya funcionan).
+
+## Cómo usarlo
+Para revisar o pedir animaciones de un proyecto propio: repasar primero "Las 3 cosas que más cambian la percepción" y el checklist de "Qué evitar", después aplicar el vocabulario y los valores de timing/easing de las secciones de arriba en vez de pedir "que se sienta fluido/premium" en genérico, y pegar las reglas con código de la sección 3 directo en el `CLAUDE.md` del proyecto para que se respeten por default en toda la UI que se genere después.
+
+Fuente: análisis de reels guardados en `~/Downloads/reels-analysis/DOCUMENTO.md` (posts #4, #8, #17, #28, #30, #34, #54, #67, #68, #75, #84, #89, #91, #111, #124, #132, #133, #134, #137, #138, #140, #143 del documento).

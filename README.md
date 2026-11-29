@@ -1,11 +1,14 @@
 # Reel Skills
 
-Dos [Claude Code skills](https://docs.claude.com/en/docs/claude-code/skills) destiladas del análisis de 135 reels de Instagram guardados sobre IA/Claude, vibecoding, marketing y edición de video corto. En vez de guardar cada reel como una nota suelta, se comparó el contenido repetido entre creadores, se descartó lo redundante, y se consolidó lo validado en dos skills reusables.
+Tres [Claude Code skills](https://docs.claude.com/en/docs/claude-code/skills) destiladas del análisis de 146 reels de Instagram guardados sobre IA/Claude, vibecoding, marketing y edición de video corto. En vez de guardar cada reel como una nota suelta, se comparó el contenido repetido entre creadores, se descartó lo redundante, y se consolidó lo validado en tres skills reusables.
+
+Ver también [`INDICE-SKILLS.md`](INDICE-SKILLS.md): mapa de qué skill llamar para cada tema/subtema (guion, ads, copywriting, motion de video, animación de web/apps, diseño UI, seguridad, research), incluyendo las skills de este repo y las del resto del setup (`my-claude-setup/`).
 
 ## Skills
 
 - **[`reel-script-writer`](skills/reel-script-writer/SKILL.md)** — hooks, estructuras de guion, sound design, formatos de ad, frameworks de funnel de contenido y catálogos de formatos de anuncio para reels/shorts/TikToks.
 - **[`vibecoding-launch-checklist`](skills/vibecoding-launch-checklist/SKILL.md)** — checklist de seguridad, pagos, CI/CD, legal y pulido de UX antes de lanzar una app hecha mayormente con un agente de IA ("vibecoded").
+- **[`web-app-animations`](skills/web-app-animations/SKILL.md)** — timing/easing exacto, código listo para pegar, micro-interacciones por tipo de elemento, loading states y checklist de qué evitar para animar una web o app real (no video). Separada a propósito de seguridad y de diseño general: "pasá mi proyecto por la skill de animaciones" apunta acá.
 
 ## Cómo instalarlas
 
@@ -15,14 +18,15 @@ Copiá la carpeta de la skill que quieras a `~/.claude/skills/` (o a `.claude/sk
 git clone https://github.com/<tu-usuario>/reel-skills.git
 cp -r reel-skills/skills/reel-script-writer ~/.claude/skills/
 cp -r reel-skills/skills/vibecoding-launch-checklist ~/.claude/skills/
+cp -r reel-skills/skills/web-app-animations ~/.claude/skills/
 ```
 
 Claude Code las detecta automáticamente y las usa cuando el pedido encaja con lo que describe cada skill (escribir un guion de reel, revisar seguridad antes de lanzar algo, etc.).
 
 ## El análisis completo
 
-- [`DOCUMENTO.md`](DOCUMENTO.md) — las 135 fichas de análisis (cuenta, caption, transcripción, qué enseña, cómo aplicarlo) que son la fuente de cada ítem de las skills. Cada ítem de las skills cita el número de post de donde salió.
-- [`cosas-para-tener-en-cuenta.md`](cosas-para-tener-en-cuenta.md) — todo lo que no se convirtió en skill (vocabulario de prompts para imagen/video con IA, teoría de color, microinteracciones de UI, herramientas mencionadas pero gateadas detrás de "comentá para que te lo mande por DM").
+- [`DOCUMENTO.md`](DOCUMENTO.md) — las 146 fichas de análisis (cuenta, caption, transcripción, qué enseña, cómo aplicarlo) que son la fuente de cada ítem de las skills. Cada ítem de las skills cita el número de post de donde salió.
+- [`cosas-para-tener-en-cuenta.md`](cosas-para-tener-en-cuenta.md) — todo lo que no se convirtió en skill propia (vocabulario de prompts para imagen/video con IA, teoría de color, herramientas mencionadas pero gateadas detrás de "comentá para que te lo mande por DM"). Las microinteracciones de UI que estaban acá se destilaron en `web-app-animations`.
 
 No se incluye el audio/video descargado de los reels originales (son ~64MB y no hay motivo para redistribuirlos) — solo texto de caption y transcripción, usados para el análisis.
 
@@ -37,8 +41,9 @@ Clonar el repo y, dentro de la carpeta clonada, pegarle esto a Claude Code:
 ```
 Tengo este repo de "reel-skills" clonado acá. Quiero que:
 1. Copies todo el contenido de my-claude-setup/skills/ a ~/.claude/skills/, y también
-   las 2 skills de skills/ (reel-script-writer y vibecoding-launch-checklist). Si alguna
-   ya existe con ese nombre en mi ~/.claude/skills/, avisame antes de pisarla.
+   las 3 skills de skills/ (reel-script-writer, vibecoding-launch-checklist y
+   web-app-animations). Si alguna ya existe con ese nombre en mi ~/.claude/skills/,
+   avisame antes de pisarla.
 2. Leas my-claude-setup/PLUGINS.md y me preguntes, plugin por plugin, si quiero instalarlo
    (son de terceros, no los instales solo porque están en la lista).
 3. Me des un resumen corto de qué skills copiaste quedan listas para usar tal cual, y

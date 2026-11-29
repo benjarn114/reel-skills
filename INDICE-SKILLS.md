@@ -1,0 +1,73 @@
+# Índice de skills — por tema y subtema
+
+Mapa de qué skill de Claude Code llamar para cada tipo de trabajo (contenido, marketing, animación, diseño, seguridad), armado a partir de las ~146 fichas de reels analizadas (`DOCUMENTO.md`) y de todo mi setup instalado (`my-claude-setup/skills/`). La idea: cuando necesito algo de lo que vi en Instagram, vengo acá, busco el tema y sé exactamente qué skill pedirle a Claude en esa sesión.
+
+Para instalar cualquiera de estas en otra máquina: copiarla a `~/.claude/skills/` (están todas en `skills/` o en `my-claude-setup/skills/` de este repo — ver `README.md`).
+
+---
+
+## 1. Guion, hooks y guión de reels/shorts/ads cortos
+
+- **`reel-script-writer`** — hooks, estructura de guion, ritmo de escritura, sound design y catálogo de formatos de ad para reels/shorts/TikToks/ads cortos. Destilada de las 146 fichas. Pedila cuando: escribo o mejoro el guion de un reel/short/TikTok, pido feedback de por qué un video no retiene, o busco ideas de formato de ad.
+- **`ad-creative`** — headlines, texto primario y variaciones para Google, Meta, LinkedIn y TikTok; ángulos frescos cuando una creatividad se fatiga; hipótesis de test con métrica/comparación/dirección esperada. Pedila cuando: tengo que decidir qué ad correr o matar, o necesito variantes de una campaña.
+- **`motion-brief-writer`** / **`motion-prompt-writer`** — convierten una idea suelta de gráfico animado en un brief preciso (datos reales, marca, duración) listo para que Claude Code lo construya. Pedilas antes de armar cualquier pieza animada para que no se inventen números ni se pierda la marca.
+
+## 2. Ads y performance marketing (Meta/Google/LinkedIn/TikTok)
+
+- **`ad-creative`** (ver arriba) — estrategia de creatividad y testing.
+- **Meta Ads (conector)** — `meta_ads_connect` / `meta_ads_read` / `meta_ads_write` / `meta_ads_tools` dentro del MCP de producción (conector `8e73893d...`) — leer y escribir campañas reales de Meta Ads, no solo redactar copy.
+- **`ads_studio_*`** (mismo MCP) — generador de creatividades de ads completas (brand → producto → recipe → generación), para cuando el output tiene que ser el video/imagen final, no solo el texto.
+
+## 3. Copywriting (landing pages, emails, UX copy)
+
+- **`copywriting`** — copy para homepage, landing, pricing, features, about; evita las muletillas típicas de IA ("no es X, es Y", listas "no X, no Y, no Z"). Pedila para: reescribir una página, un hero, un CTA, o cuando algo "suena a IA".
+- Para email y popups específicamente hay sub-referencias dentro de la familia de copywriting (ver sus propias skills si están instaladas: `emails`, `popups`, `offers`, `copy-editing`).
+
+## 4. Animación y motion graphics EN VIDEO (ecosistema HyperFrames)
+
+Para piezas de video — launch films, explicadores, charts animados, títulos, reels exportables — no para animar una web/app real:
+
+- **`hyperframes`** — punto de entrada obligatorio antes de hacer/editar/renderizar cualquier video con HyperFrames (HTML → video).
+- **`hyperframes-cli`** / **`hyperframes-registry`** — CLI por tarea (scaffold, render, publish) y catálogo de ~450 bloques ya armados (transiciones, overlays, charts, type) antes de construir algo a mano.
+- **`motion-effects`** — 16 efectos premium listos (botón→player, card→workspace, chart morph, kinetic type, dock magnético, etc.) como un solo HTML loopeable.
+- **`animated-chart`** — gráfico animado en loop para LinkedIn/newsletter con los valores reales dados (barras que se vuelven línea, contador, antes/después).
+- **`apple-launch-film`** / **`launch-video`** / **`milestone-reveal`** / **`title-sequence-3d`** / **`newsletter-promo`** / **`loop-cover`** / **`model-showdown`** / **`slideshow`** / **`vox-explainer`** — formatos específicos de video (launch estilo Apple, trailer de producto, reveal de número/milestone, intro 3D, promo de newsletter, cover GIF loopeable, comparación de 3 modelos de IA, slideshow, explicador con voz).
+- **`brag`** / **`brag-slim`** — convierte el proyecto/código actual (o una URL) en un video corto de "mirá lo que armé".
+- **`reel-export`** — pasa cualquier video horizontal/cuadrado a 9:16 listo para subir sin que Instagram/TikTok lo rechace.
+- **`reference-to-motion`** / **`remotion-to-hyperframes`** / **`style-sampling`** / **`reverse-any-video`** — partir de una referencia visual o un video de Remotion/otro y reconstruirlo en HyperFrames.
+- **`media-use`** — conseguir/generar música, SFX, voz, imágenes, cortes de color, mezclar audio para meter dentro de un HyperFrames.
+- **`figma`** — traer assets/tokens/frames de Figma como material de animación.
+- **`brand-intake`** — paso previo: entrevista + 3-5 frames de referencia → genera `brand.md` y `MOTION.md` (colores, tipografía, timing, reglas de motion) para que todo lo de este bloque respete la marca.
+
+## 5. Animación y micro-interacciones de WEB/APPS (código real, no video)
+
+- **`web-app-animations`** *(nueva, destilada de las 146 fichas — ver `skills/web-app-animations/SKILL.md`)* — todo lo recolectado de los reels sobre cómo animar un sitio o una app real: timing/easing, qué micro-interacción usar por tipo de elemento (botón, card, loading state, scroll-reveal), transiciones entre pantallas/estados, qué hace que algo se sienta "premium" vs genérico, errores comunes a evitar, catálogo de efectos citados con su fuente. **Esta es la skill para pedirle a Claude: "pasá mi proyecto/página por la skill de animaciones y arreglá/mejorá todo lo que le falta."**
+- **`impeccable`** — la skill más amplia de diseño/UI: auditoría, jerarquía, layout, tipografía, color, motion, copy de UX, accesibilidad, estados vacíos/edge cases; tiene su propio modo `animate` para motion de interfaz. Se solapa un poco con `web-app-animations` pero mira la interfaz completa, no solo el movimiento — usarla cuando el pedido es "rediseñame/auditame la UI entera", y `web-app-animations` cuando el pedido es específicamente "arreglame las animaciones".
+
+## 6. Diseño visual y UI/UX
+
+- **`impeccable`** (ver arriba).
+- **`taste-skill:taste-skill`** (y variantes `brutalist-skill`, `minimalist-skill`, `redesign-skill`, `soft-skill`, `stitch-skill`, `image-to-code-skill`, `imagegen-frontend-web/mobile`, `brandkit`) — dirección de arte anti-slop para landing pages/portfolios basada en 247 sitios de referencia (Awwwards, One Page Love); `redesign-skill` específicamente para subir de nivel un sitio/app ya existente sin romper funcionalidad.
+- **`dataviz`** — antes de hacer cualquier chart/gráfico/dashboard (paleta, forma, interacción) en cualquier medio.
+- **`figma`** (ver arriba).
+
+## 7. Seguridad, pagos, legal y checklist antes de lanzar ("vibecoding")
+
+- **`vibecoding-launch-checklist`** — destilada de las 146 fichas: checklist de seguridad, pagos, migraciones, CI/CD y legal antes de lanzar algo hecho mayormente con un agente de IA. Pedila antes de poner en producción cualquier proyecto vibecoded.
+- **`security-review`** — revisión de seguridad del diff/branch actual (más técnica, nivel código).
+
+## 8. Research y lectura de redes/plataformas (solo lectura)
+
+- **`agent-reach`** — un solo comando para leer contenido público de Instagram, X/Twitter, Reddit, YouTube (subtítulos), GitHub, TikTok indirecto, LinkedIn/Boss, Xiaohongshu, Bilibili, etc. Solo lectura, nunca postea ni comenta. **Importante (aprendido hoy):** el canal de Instagram de agent-reach solo tiene `search` (buscar usuarios), `profile` y `posts` (posts públicos de una cuenta) — NO puede leer la colección privada de Guardados. Para rastrear reels nuevos guardados hay que entrar manualmente a Guardados → Todas las publicaciones con el navegador logueado, como se hizo para armar `order.txt`/`links.md`.
+
+## 9. Gestión y mejora continua de este mismo sistema de skills
+
+- **`find-skills`** — para cuando no sé si ya existe una skill para algo nuevo que necesito.
+- **`task-observer`** — detecta durante el trabajo si algo se repite y merece convertirse en skill nueva.
+- **`skill-creator`** — para armar una skill nueva desde cero con el formato correcto.
+
+---
+
+### Cómo mantener esto al día
+
+Cada vez que se analiza una tanda nueva de reels guardados (ver `order.txt` / `links.md` / `DOCUMENTO.md` en este repo) y sale contenido que no encaja en ninguna skill existente de este índice, agregar la fila acá y, si amerita, destilar una skill nueva siguiendo el formato de `skills/reel-script-writer/SKILL.md`.

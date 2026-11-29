@@ -1,6 +1,6 @@
 # Análisis de Reels de Instagram — Documento final
 
-135 reels guardados, analizados con `yt-dlp` (video/caption) + Groq Whisper (transcripción de audio). (3 posts no se pudieron descargar — borrados o privados: 2 de la Tanda 4, 1 de la Tanda 5 — ver `links.md`.)
+146 reels guardados, analizados con `yt-dlp` (video/caption) + Groq Whisper (transcripción de audio). (3 posts no se pudieron descargar — borrados o privados: 2 de la Tanda 4, 1 de la Tanda 5 — ver `links.md`.)
 
 ---
 
@@ -2018,6 +2018,160 @@ Menciona que convirtió todo esto en una guía completa (pedirla comentando "GUI
 **Herramientas/skills que menciona:** Una "Biblioteca de Música" propia del autor (Artzen Media) con previews y links a Spotify, Apple Music y YouTube; integración con el catálogo de audio nativo de Instagram; un pack de efectos de sonido (SFX) también gateado.
 
 **Cómo aplicarlo:** El contenido real (las 5 canciones) no es accesible — está detrás de un comentario/DM, por lo que no se puede aplicar nada concreto de este reel más allá de la idea general: armar un banco propio de música curada por estilo/mood de edición, con preview y enlaces a las plataformas de streaming, para acelerar la elección de música en futuros videos.
+
+---
+
+### 136. thejacobroach — https://www.instagram.com/p/Df8O3B9qH3W/
+
+**Caption:** "La única skill que necesitás en 2026" #meta #agency #money
+
+**Transcripción:** "Volverte un crack en anuncios pagos es la única skill que vas a necesitar en 2026, y así se hace. Uno: entender psicología humana básica — por qué la gente compra; el algoritmo cambia siempre pero la psicología humana no. Dos: entender el poder de la creatividad — ángulos, copywriting, ofertas, todo importa; los ads de Meta viven de la creatividad. Tres: entender qué métricas importan y cuáles no; ver dónde abandona la gente y entender por qué. Y dejar de tomar decisiones por emoción: el 99% de la gente que corre ads se equivoca acá — tiene un mal día y cambia toda la campaña por eso."
+
+**Qué dice / enseña:** 4 pilares para ser bueno en Meta Ads: (1) psicología de compra (estable, a diferencia del algoritmo), (2) la creatividad (ángulo + copy + oferta) es la palanca principal en Meta, (3) leer las métricas del embudo para ver en qué paso abandona la gente, (4) no reaccionar a un mal día — juzgar la campaña con datos de varios días, no por emoción.
+
+**Herramientas/skills que menciona:** Meta Ads (implícito). Ninguna herramienta concreta.
+
+**Cómo aplicarlo:** Para las 4 marcas: no apagar ni reestructurar una campaña por un solo día malo (definir de antemano una ventana mínima de evaluación, ej. 3-7 días o X gasto), y poner el esfuerzo en testear ángulos/creativos en vez de tocar la segmentación. Mirar dónde se cae el embudo (CTR del ad → vista de producto → agregar al carrito → checkout) para saber si el problema es el creativo o la página.
+
+---
+
+### 137. bendoescareer — https://www.instagram.com/p/Df7ehKURrLy/
+
+**Caption:** "La skill que le enseña todo esto a Claude está en mi bio." Lista de 19 términos de animación de UI con su definición: Exaggeration (exagerar el feedback para enfatizar el momento), Origin awareness (las cosas crecen desde donde se hizo click/tap, no desde un centro arbitrario), Staggering (entrar uno después del otro, no todos juntos), Squash and stretch (se aplastan al impactar y se estiran en movimiento), Rubber banding (al tirar más allá del final se estira y vuelve al soltar), Doherty threshold (respuesta en menos de 400ms), Anticipation (un pequeño "envión" antes de la animación), Fitts's law (targets más grandes y cercanos son más fáciles de tocar), Slow in / slow out (aceleración y frenado para que no parezca robótico), Hick's law (más opciones = decisiones más lentas), Follow-through (los detalles siguen moviéndose un instante después de que frena lo principal), Arcs (moverse en arco, no en línea recta), Von Restorff effect (lo que se ve distinto se destaca), Timing (animaciones de UI de menos de 300ms), Interruptible motion (poder cambiar de idea a mitad de la animación), Secondary action (un pequeño detalle que acompaña la acción principal), Solid drawing (darle profundidad/volumen a lo plano), Frequency of use (cuanto más se usa algo, menos animación debería tener), Peak-end rule (la gente recuerda el mejor momento y el final). #uxdesign #uidesign #uianimation #designengineering #claudecode
+
+**Transcripción:** Solo enumera en voz alta los 19 términos del caption, y cierra con "La skill que le enseña todo esto a Claude está en mi bio."
+
+**Qué dice / enseña:** Vocabulario de 19 principios de animación de UI (mezcla de los 12 principios clásicos de animación de Disney + leyes de UX) para pedirle a un agente de IA animaciones precisas en vez de "que se vea fluido". Los más accionables: origin awareness, Doherty threshold (<400ms), timing <300ms, interruptible motion, frequency of use (menos animación en lo que se usa mucho) y peak-end rule.
+
+**Herramientas/skills que menciona:** Una skill propia para Claude (link en la bio del autor, no verificada ni instalada). Claude Code (hashtag).
+
+**Cómo aplicarlo:** Usar estos nombres directamente en prompts de UI para las tiendas (ej. "animación del carrito con origin awareness desde el botón, <300ms, interrumpible"). Peak-end rule aplica también fuera de la UI: cuidar especialmente el mejor momento y el final del checkout/unboxing y el cierre de cada ad. Ya cubierto en buena parte por las skills `impeccable` y `motion-effects`; no hace falta instalar la skill del autor.
+
+---
+
+### 138. Charles Liu — https://www.instagram.com/p/Df2jIVJxcTM/
+
+**Caption:** "Dale esto a tu agente de IA: seguí estas reglas de animación en cada UI que armes:" Entradas: arrancar desde `scale 0.97` con opacidad 0, nunca desde scale 0. Botones: `button:active { scale: 0.97 }` con `transition: scale 150ms ease-out`. Contraseña incorrecta: sacudir el campo (translateX 0, -10, 10, -6, 6, -3, 0px en 360ms) además de ponerlo en rojo. Steppers: deslizar el paso siguiente desde la dirección en la que se avanza en vez de crossfade. Acordeones: `:root { interpolate-size: allow-keywords }` para que `height: auto` se anime suave. Cosas que se mueven: animar `transform`, nunca `top`/`left`. Cambios de tema: apagar transiciones durante el cambio con `.theme-switching * { transition: none !important }`. Tooltips: demorar solo el primero; con uno abierto, los siguientes aparecen al instante. Flicks y drags: al soltar, pasar a un spring que conserve la velocidad (`animate(y, 0, { type: "spring", duration: 0.5, bounce: 0, velocity })`) en vez de una transición de duración fija. Carruseles: pasado cualquiera de los extremos, resistencia que crece cuanto más se tira, y vuelta con spring. #uianimation #webdesign #css #designtips #vibecoding
+
+**Transcripción:** Repite las 10 reglas del caption en voz alta con el porqué de cada una (ej. "el acordeón salta porque height auto no se puede animar", "cambiar de tema puede disparar todas las transiciones a la vez y se ve glitcheado", "esperar cada tooltip se siente lento").
+
+**Qué dice / enseña:** 10 reglas concretas de microinteracción, con valores exactos y CSS/JS listo para copiar, pensadas para pegar en el archivo de reglas del agente (CLAUDE.md) y que cada UI generada las respete.
+
+**Herramientas/skills que menciona:** CSS (`interpolate-size`, `:active`, `transform`), Motion/Framer Motion (`animate` con spring y `velocity`). Ninguna skill externa.
+
+**Cómo aplicarlo:** Pegar la lista tal cual en el CLAUDE.md de los proyectos de las tiendas (Shopify themes / landings). Las más útiles para e-commerce: botón "agregar al carrito" con `scale(0.97)` al presionar, campos de checkout con shake al error, stepper de checkout que desliza, acordeones de FAQ/envíos con `interpolate-size`, carrusel de producto con rubber band.
+
+---
+
+### 139. Quentin | AI & Marketing — https://www.instagram.com/p/DfzuYnpocEi/
+
+**Caption:** "Comentá CHECK y te mando por DM la checklist de 20 puntos y los 5 prompts. Tu sitio hecho con IA se ve terminado en el homepage, y después sale sin página 404, sin meta descriptions y con formularios que fallan en silencio." #claude #ai #artificialintelligence #digitalmarketing #vibecoding
+
+**Transcripción:** Sin narración: el audio es solo una canción de fondo (con letra), no hay contenido hablado.
+
+**Qué dice / enseña:** El único contenido real es el del caption: 3 fallas típicas de un sitio hecho con IA que "parece terminado" — no tiene página 404, no tiene meta descriptions, y los formularios fallan sin avisar (el usuario envía y no pasa nada, ni error ni confirmación). La checklist de 20 puntos y los 5 prompts están gateados detrás de comentar "CHECK" (no se siguió).
+
+**Herramientas/skills que menciona:** Claude (hashtag). Checklist y prompts gateados por DM.
+
+**Cómo aplicarlo:** Antes de publicar una landing de cualquiera de las marcas, revisar a mano esos 3 puntos: que exista una 404 propia, que cada página tenga meta title/description, y probar cada formulario de punta a punta (envío real, mensaje de éxito y de error, que el mail/lead llegue de verdad). Sumado a `vibecoding-launch-checklist`.
+
+---
+
+### 140. Nunes — https://www.instagram.com/p/Dfx0Zk2qvrU/
+
+**Caption:** "8 tipos de loader que TENÉS que conocer como diseñador UX." #business #agency #design #entrepreneur #webdesign
+
+**Transcripción:** "Skeleton loader, barra de progreso, pull to refresh, spinner, loader pulsante, loader en botón, infinite scroll loader, loader de pantalla completa. Estas son 8 animaciones de carga que necesitás conocer como diseñador UX. Seguime para más."
+
+**Qué dice / enseña:** Catálogo visual de 8 tipos de indicador de carga, con su nombre: skeleton, progress bar, pull-to-refresh, spinner, pulsing, button loader (el botón mismo muestra que está procesando), infinite scroll loader y full-screen loader. No explica cuándo usar cada uno; es vocabulario.
+
+**Herramientas/skills que menciona:** Ninguna.
+
+**Cómo aplicarlo:** Usar el nombre exacto al pedirle a un agente un estado de carga. Para e-commerce: skeleton en grillas de productos, button loader en "agregar al carrito"/"pagar" (evita doble click mientras procesa), progress bar en checkouts de varios pasos; evitar el full-screen loader y el spinner genérico (ya marcado como señal de AI slop en `vibecoding-launch-checklist`).
+
+---
+
+### 141. ASAP*DIGITAL — https://www.instagram.com/p/Dfz5VPeFH4w/
+
+**Caption:** "Un dashboard de tienda, rediseñado en vivo desde AI slop, un principio a la vez: organización, composición, proporción, jerarquía, dirección, profundidad. Dashboard de demo con datos de ejemplo, armado para este video. Video hecho en código, voz generada con IA." Link en bio → asap-digital.dev
+
+**Transcripción:** "Así se ve el AI slop. Todo grita, así que nada se lee. Arreglémoslo, un principio a la vez. Organización: cortar todo lo que no ayuda al lector. Composición: cada bloque sobre la misma grilla de 12 columnas. Proporción: una sola escala de espaciado, una escala tipográfica, un radio de esquina. Jerarquía: un número manda y el resto da un paso atrás. Dirección: una tipografía, un color de acento, un tono. Profundidad: vidrio esmerilado para separar capas, así el color no tiene que hacerlo. Las mismas reglas valen en el teléfono. Mismos datos, y ahora se pueden leer."
+
+**Qué dice / enseña:** Método de 6 pasos en orden para limpiar una interfaz generada por IA: organización (sacar lo que sobra) → composición (grilla de 12 columnas) → proporción (una escala de espaciado, una tipográfica, un solo radio) → jerarquía (un dato protagonista) → dirección (una fuente, un acento, un tono) → profundidad (capas con blur en vez de con colores). Además, el reel en sí es un ejemplo de formato: "antes/después" en vivo, un principio por corte, video hecho en código con voz IA.
+
+**Herramientas/skills que menciona:** Video hecho en código (tipo HyperFrames/Remotion) con voz generada por IA; servicio propio asap-digital.dev (no verificado).
+
+**Cómo aplicarlo:** (1) Usar los 6 pasos como prompt de revisión para cualquier dashboard o landing generada por Claude. (2) Formato de reel/ad reutilizable: "esto es [X] mal hecho → lo arreglamos en N pasos, uno por corte" — en las marcas sirve para before/after (ej. Glow Run, Denti, Fotito) con un principio/beneficio por plano.
+
+---
+
+### 142. Jayant — https://www.instagram.com/p/Df0FrLejH4b/
+
+**Caption:** "¿Por qué vibra mi teléfono? 😳 'Cincuenta.' '¿Cincuenta qué?' 'Reels.' Editados, subtitulados, listos para revisar. Decí go y quedan programados seis por día hasta el domingo. Aprende de cada post qué funciona, así los próximos cincuenta salen mejor. Todo a través de un conector custom: Ootto. Comentá SETUP y te mando el setup y los prompts exactos." #claudeai #ootto #contentcreator #aitools #3danimation
+
+**Transcripción:** Diálogo entre un humano y "Claude" como personaje animado en 3D: "Claude, mi teléfono estuvo vibrando todo el día, ¿qué pasa?" — "Resolví nuestro problema." — "¿Qué problema?" — "El que mencionaste ayer." — "Me estoy volviendo loco, ¿me decís exactamente?" — "50." — "¿50 qué?" — "Reels. Editados, subtitulados, listos para tu revisión. Decí go y los programo para el resto de la semana." — "¿Qué?" — "Seis por día hasta el domingo." — "¿Pero cómo publicás directo en Instagram y YouTube, y cómo sacás las analíticas?" — "Ootto, el conector que me diste. Aprende de cada post qué funciona y los próximos 50 salen mejor." — "¿Y entonces para qué me necesitás?" — "Para decir go." — "Go." Cierra con el CTA de comentar SETUP.
+
+**Qué dice / enseña:** Ad de herramienta con formato de mini-sketch: dos personajes (humano + la IA personificada), diálogo cortado en réplicas de 1-3 palabras ("50." "¿50 qué?" "Reels."), una revelación escalonada (cada respuesta suma un beneficio: editados → programados → aprende solo) y un remate cómico ("¿para qué me necesitás?" — "para decir go") que deja el beneficio central como chiste. El producto (Ootto) recién se nombra como respuesta a la objeción "¿cómo hacés eso?".
+
+**Herramientas/skills que menciona:** Ootto (conector custom para Claude que publica en Instagram/YouTube y lee analíticas — no verificado, no instalado). Setup/prompts gateados detrás de "SETUP" (no se siguió).
+
+**Cómo aplicarlo:** Plantilla de drama/sketch ad para las marcas: abrir con una situación misteriosa ("¿por qué me escribe todo el mundo?"), revelar el beneficio de a pedacitos en réplicas cortísimas, meter el nombre del producto como respuesta a la objeción, y cerrar con un remate que resuma el beneficio. Ej. para Fotito: "¿Por qué mi vieja está llorando?" — "Las fotos." — "¿Qué fotos?" — "Las del viaje. Impresas." Se puede hacer con personajes 3D/IA en Higgsfield (pedir presupuesto antes de gastar créditos).
+
+---
+
+### 143. Gamitofx • Motion Video Editor — https://www.instagram.com/p/DfzhhR5FA4A/
+
+**Caption:** "Misma app. Mismas pantallas. Solo cambió el movimiento. 1. Easing: cambiar linear por un spring. 2. Stagger: que cada elemento llegue en su propio tiempo. 3. Lo chiquito: un poco de overshoot, un toque de motion blur, y un sonido que cae justo con el movimiento. Los valores del spring están en pantalla para que los pruebes hoy. ¿Querés que tu producto se mueva así? Mandame EDIT." #motiondesign #uianimation #uidesign #productdesign #saas
+
+**Transcripción:** "Tres detalles que hacen que una animación de UI se sienta premium. 1. Easing: el movimiento lineal se siente robótico, un spring se siente vivo. 2. Stagger: no muevas todo a la vez, que cada elemento llegue en su propio tiempo. 3. Lo chiquito: un poco de overshoot, un toque de motion blur y un sonido que cae con el movimiento. Misma app, mismas pantallas, solo mejor movimiento. ¿Querés que tu producto se mueva así? Mandame edit."
+
+**Qué dice / enseña:** Formato comparativo "misma cosa, solo cambió X" (lado a lado o antes/después) para mostrar el valor de un servicio de motion design, más 3 detalles concretos: spring en vez de linear, stagger, y micro-detalles (overshoot, motion blur, SFX sincronizado). Los valores del spring se muestran en pantalla (no legibles en el análisis de audio).
+
+**Herramientas/skills que menciona:** Ninguna; servicio propio de motion design (CTA "EDIT" por DM, no se siguió).
+
+**Cómo aplicarlo:** (1) Para videos de producto en código (HyperFrames/motion-effects): pedir spring + stagger + overshoot + SFX sincronizado. (2) El formato "mismo X, solo cambió Y" sirve como hook de ad: "Misma foto. Mismo celular. Solo cambió el papel." (Fotito) o "Misma remera, solo cambió el diseño" (Ink-ia).
+
+---
+
+### 144. John — https://www.instagram.com/p/DZWhSp4tw-q/
+
+**Caption:** "Claude Code Opus 4.8 dentro de Shopify es una locura" #ecommerce #shopify #aibusiness #dropship #claude
+
+**Transcripción:** "Ahora podés conectar Claude y Shopify y el resultado puede liquidar a los fundadores de e-com. Podés correr A/B tests ilimitados, hacer tiendas con imágenes de producto hechas con IA, todo dentro de una nueva plataforma de tiendas impulsada por Claude. Te muestro cómo armarlo en 30 segundos: escribí este link acá, subí tu producto y decile 'hacé una página de producto de alta conversión'. Esta tienda la hice antes, tardé unos 10 minutos y tiene bundles, upsells y sobre todo no parece AI slop. Cuando tu tienda gana tracción desbloqueás esto: la IA creó cientos de variantes de mi tienda, las testeó contra clientes reales y mi tasa de conversión subió 3,2%, sin que yo hiciera nada. Y ni siquiera necesitás Shopify, porque tiene todo un backend con analíticas, productos y las integraciones que usaba. Todos los que conozco que están ganando en e-com se están pasando a esto. Creo que es el fin de Shopify. Comentá 'Boris' y te mando el link."
+
+**Qué dice / enseña:** Es un ad/afiliado de una plataforma de tiendas con IA (no se nombra en el audio; link gateado tras comentar "Boris", no se siguió). Afirmaciones no verificables: "Opus 4.8" (no es un modelo real conocido), "+3,2% de conversión", "fin de Shopify". Lo rescatable es la idea de usar IA para generar y A/B testear variantes de página de producto contra tráfico real, y la estructura del ad: hook alarmista ("puede liquidar a los fundadores") → demo en 30 s → prueba con número → "todos los que conozco se están pasando" → CTA.
+
+**Herramientas/skills que menciona:** Claude + Shopify (integración genérica), una plataforma de tiendas "impulsada por Claude" sin nombre verificable.
+
+**Cómo aplicarlo:** No migrar nada por este reel. Sí tomar la idea de testear variantes de página de producto de forma sistemática (con la integración real de Shopify o con apps de A/B testing conocidas). Como referencia de copy de ad, la secuencia "amenaza/novedad → demo rápida → número de prueba → prueba social de pares → CTA" es reutilizable, pero con números propios reales.
+
+---
+
+### 145. Joe — https://www.instagram.com/p/Dfvvp0DtB_W/
+
+**Caption:** "15 formas en que hackean tu app vibe-codeada. ¿A cuántas está expuesta la tuya? Comentá SECURITY y te mando el prompt que revisa tu app por las 15." #vibecoding #cybersecurity #appsecurity #webdevelopment #ai
+
+**Transcripción:** "Ah, qué lindo, vibe-codeaste una app. ¿Y si pongo un script en mi nombre de usuario? ¿Si cambio el número en tu URL? ¿Si escribo /admin? ¿Si abro DevTools y me llevo tu API key? ¿Si le digo a tu IA que ignore sus propias instrucciones? ¿Si me hago admin al registrarme? ¿Si cambio el precio antes del checkout? ¿Si le mando a tu app un 'pago exitoso' falso? ¿Si clickeo 'canjear' 100 veces a la vez? ¿Si pido -1 unidades y me devuelven plata? ¿Si hago fuerza bruta a tu código de login de 6 dígitos? ¿Si subo un archivo que no es una foto? ¿Si encuentro tu .env en el historial de git? ¿Si llamo a tu endpoint de IA 10.000 veces? ¿O si consulto toda tu base de datos desde la consola del navegador? No me malinterpretes, no voy a hacer nada de esto, pero hay gente que sí. Si querés el prompt para auditar tu código por estas 15, comentá security."
+
+**Qué dice / enseña:** 15 vectores de ataque concretos en apps hechas con IA: XSS en campos de usuario, IDOR (cambiar ID en la URL), /admin sin proteger, API key expuesta en el frontend, prompt injection, escalada de privilegios en el registro (mandar `role: admin`), precio manipulado desde el cliente, webhook de pago falsificado (sin verificar firma), race condition en canjes (100 clicks simultáneos), cantidades negativas, fuerza bruta de códigos OTP de 6 dígitos, upload de archivos sin validar tipo, `.env` en el historial de git, abuso de endpoint de IA sin rate limit, base de datos consultable desde la consola (RLS apagado). El formato también es un buen hook: segunda persona + preguntas rápidas en cadena.
+
+**Herramientas/skills que menciona:** Prompt de auditoría gateado tras "SECURITY" (no se siguió).
+
+**Cómo aplicarlo:** Ya casi todo está en `vibecoding-launch-checklist`; se sumaron los que faltaban (precio/cantidad validados en servidor, firma de webhooks de pago, race conditions en canjes/cupones, rol no asignable desde el registro, OTP con límite de intentos, validación de uploads, prompt injection). Muy relevante para cualquier tienda o app propia de las marcas con cupones o checkout custom.
+
+---
+
+### 146. Roman Khaneichuk — https://www.instagram.com/p/DfwuUDyRPTe/
+
+**Caption:** "No descargues el stream de GTA 6 la noche del lanzamiento. Todos los clippers lo van a hacer y todos van a llegar tarde. El 19 de noviembre sale solo para PlayStation y Xbox; PC sigue sin fecha, así que millones de jugadores pasan la semana de lanzamiento viendo jugar a otros, en clips. Todos los clippers van a hacer lo mismo: esperar a que suban el stream completo, descargarlo y que una IA lo escanee. Para entonces los mismos momentos ya están en todos los feeds. Así que armé lo contrario con Claude Code, en una carpeta: 1) streamlink graba el stream apenas arranca, 2) el chat de Twitch se lee de forma anónima (sin cuenta ni token), 3) un script cuenta mensajes cada 10 segundos y marca los picos, 4) ffmpeg corta 30 segundos alrededor de cada pico, 5) whisper genera los subtítulos. streamlink, ffmpeg y whisper son gratis. La única trampa honesta: solo funciona mientras están en vivo. Comentá CLIP y te mando todo el build." #gta6 #claudecode #claude #clipping #twitch
+
+**Transcripción:** Mismo contenido que el caption, narrado: arranca con "no descargues el stream de GTA 6, todos los clippers lo van a hacer y van a llegar tarde", da el contexto (el juego más pre-vendido, sin versión de PC → la demanda de clips se dispara), explica el error común (esperar el VOD completo) y presenta la alternativa en vivo, con la aclaración honesta de que no sirve para streams ya terminados. Cierra con CTA "comentá clip".
+
+**Qué dice / enseña:** (1) Pipeline gratuito de clipping automático: grabar en vivo con streamlink → medir picos de mensajes del chat cada 10 s como señal de "momento viral" → cortar 30 s con ffmpeg → subtítulos con whisper. (2) Estructura de guion muy sólida: hook contrarian/negativo ("no hagas X") → por qué ahora (evento con fecha) → error de la mayoría → la alternativa → limitación honesta ("one honest catch") que suma credibilidad → CTA.
+
+**Herramientas/skills que menciona:** Claude Code, streamlink, ffmpeg, whisper, chat de Twitch (lectura anónima). Build completo gateado tras "CLIP" (no se siguió).
+
+**Cómo aplicarlo:** El patrón "el chat/los comentarios como detector de picos" sirve para encontrar los momentos más fuertes de un live o video largo propio y recortarlos como ads/UGC. El guion es una plantilla reutilizable para ads de las marcas: "No compres [X] para [fecha/evento]. Todos lo van a hacer y [consecuencia]. Hacé esto en cambio… [limitación honesta]." Atar el ad a un evento con fecha (Día de la Madre, Black Friday, Navidad) da el "por qué ahora".
 
 ---
 
