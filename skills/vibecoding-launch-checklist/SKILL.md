@@ -54,14 +54,18 @@ Checklist de 20 puntos para que la IA lo verifique antes de lanzar (no es asesor
 - Tres feature cards en fila, pricing de tres niveles genérico, testimonios falsos, UI de chat sin personalizar, demos del producto ausentes (afirmaciones sin prueba real).
 - Formularios que piden de más o no son accesibles por teclado; embeds de terceros rotos; información de negocio con datos placeholder.
 - Checklist de 20 mejoras de producto: accesibilidad, estados de formularios (error/loading/success), navegación clara, performance percibida, detalles de UI que faltan en todo MVP recién salido de un agente.
+- Más señales puntuales: gradiente morado/brillos radiales/badges de más sobre cada título, más de 2 CTAs principales en una misma pantalla, espaciado que no sigue una grilla de 4 puntos, más de un color de acento, radio de esquina inconsistente entre componentes — post #147, Julian Xu.
 
-## 8. Mega-prompt de seguridad para pedirle a la IA (punto de partida, no sustituto de este checklist)
+## 8. QA manual antes de lanzar (edge cases que rompen una app)
+Probar a mano, no solo con tests automatizados: apretar "atrás" durante el checkout, poner un emoji en el username, pegar una bio de 5.000 palabras, activar modo avión a mitad de una subida de archivo, rotar la pantalla, agrandar mucho el tamaño de letra del sistema, cambiar a modo oscuro, tocar "registrarse" dos veces seguidas, dejar el email vacío, poner una contraseña que es solo un espacio, abrirla en un dispositivo plegable, negar todos los permisos del sistema, "Sign in with Apple" ocultando el email, cerrar la app a la mitad del onboarding, cambiar la zona horaria, cambiar el idioma del sistema a uno RTL (árabe), probar con conexión lenta, borrar la cuenta y volver a registrarse, iniciar sesión en dos dispositivos al mismo tiempo — post #152, Arshan Adili.
+
+## 9. Mega-prompt de seguridad para pedirle a la IA (punto de partida, no sustituto de este checklist)
 "No quiero que mi sitio vibe-coded sea hackeado: escondé mis API keys, revisá mis variables de entorno, protegé mis rutas de admin, agregá autenticación correcta con acceso solo a lo que corresponde a cada usuario, sanitizá mis formularios, protegé contra XSS, asegurá mis endpoints de API, agregá rate limiting, revisá mis configuraciones core, apagá el modo debug, agregá security headers, actualizá mis dependencias, revisá archivos expuestos, asegurá mi base de datos, hasheá las contraseñas correctamente, revisá mi historial de Git por secretos filtrados, y corré una auditoría de seguridad completa." No confiar ciegamente en que el agente hizo todo bien solo porque dijo que lo hizo — pedir evidencia concreta de cada punto (o verificarlo manualmente) en vez de asumirlo.
 
-## 9. Antes de instalar una skill/tool de terceros (supply chain)
+## 10. Antes de instalar una skill/tool de terceros (supply chain)
 No instalar a ciegas una skill o MCP solo porque la recomendaron en un reel o post: puede traer código malicioso que se ejecuta con los mismos permisos que el agente. Escanearla primero con una herramienta de seguridad dedicada (ej. Skill Spectre de NVIDIA) antes de dejar que toque el proyecto, e idealmente automatizarlo como un paso que corre solo ante cualquier descarga de skill/herramienta nueva, frenando y pidiendo confirmación si encuentra algo grave.
 
 ## Cómo usarlo
 Repasar las secciones aplicables al proyecto y, para cada punto que falte, pedírselo directamente al agente de código en lenguaje natural (ej. "agregá rate limiting al login y un tope de gasto de $100/mes a los endpoints que llaman al modelo") — son todos cambios "vibecodeables", no requieren un plugin especial.
 
-Fuente: análisis de reels guardados en `~/Downloads/reels-analysis/DOCUMENTO.md` (posts #13, #15, #22, #24, #25, #30, #31, #32, #37, #45, #46, #51, #59, #75, #86, #102, #108, #109, #119, #126 del documento).
+Fuente: análisis de reels guardados en `~/Downloads/reels-analysis/DOCUMENTO.md` (posts #13, #15, #22, #24, #25, #30, #31, #32, #37, #45, #46, #51, #59, #75, #86, #102, #108, #109, #119, #126, #147, #152 del documento).

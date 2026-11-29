@@ -16,6 +16,9 @@ Principios acumulados de varios reels guardados sobre qué hace que un video cor
 - Los captions/subtítulos NO son lo que más importa el 90% del tiempo — el frame/concepto inicial sí.
 - Hook débil confirmado como tal en los datos reales de una cuenta (738 reels analizados): abrir con "today we're gonna be talking about…" es de las peores aperturas posibles.
 
+## Generar y validar la idea antes de escribir (workflow de 2 mensajes)
+En vez de pedirle a Claude "inventate un reel viral" de una (da un guion genérico que le serviría a cualquiera), pedirlo en dos pasos: mensaje 1 — "este es mi tema, buscá 10 problemas de este tema que preocupen a la gente y para cada uno inventá una pregunta potente que dé ganas de ver el video hasta el final" (genera 10 preguntas-problema, no un guion); mensaje 2 — "elegí la pregunta más potente y escribí un guion de 30 segundos: la primera frase tiene que enganchar, explicá simple, terminá con una pregunta para los comentarios". Antes de grabar, validar que el tema ya tuvo tracción: buscar si otros creadores consiguieron vistas con esa pregunta puntual; si no hay evidencia, descartarla y probar la siguiente de las 10 en vez de filmar a ciegas — post #151, Tonyshev.
+
 ## Estructura de guion (2 frameworks, elegir uno)
 **Framework A — 9 bloques (retención):** Hook → Super Hook → Open Loop → Body 1 → Body 2 → Body 3 → Rehook 1 → Rehook 2 → CTA.
 
@@ -79,4 +82,4 @@ Copiar el formato de creadores virales que van directo al grano sin hook tradici
 ## Automatizar el análisis de reels guardados con Claude
 En vez de mirar cada reel a mano, se le puede pasar a Claude una lista de varios links de video juntos y pedirle transcripción + estructura narrativa + análisis de hook + patrones comunes entre todos (batch analysis) — exactamente el enfoque que ya usa este mismo proyecto (`~/Downloads/reels-analysis/`). Es el mismo principio que describe la idea de una "skill de viralidad": analizar los reels que mejor funcionan en un nicho y generar guiones nuevos a partir de esos patrones, en vez de empezar cada guion desde cero.
 
-Fuente: análisis de reels guardados en `~/Downloads/reels-analysis/DOCUMENTO.md` (posts #3, #10, #14, #16, #35, #36, #38, #39, #42, #44, #52, #55, #63, #64, #69, #71, #73, #76, #77, #81, #87, #89, #94, #96, #97, #98, #104, #105, #114, #116, #118, #130, #132, #134 del documento).
+Fuente: análisis de reels guardados en `~/Downloads/reels-analysis/DOCUMENTO.md` (posts #3, #10, #14, #16, #35, #36, #38, #39, #42, #44, #52, #55, #63, #64, #69, #71, #73, #76, #77, #81, #87, #89, #94, #96, #97, #98, #104, #105, #114, #116, #118, #130, #132, #134, #151 del documento).

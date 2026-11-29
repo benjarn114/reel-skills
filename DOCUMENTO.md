@@ -1,6 +1,6 @@
 # Análisis de Reels de Instagram — Documento final
 
-146 reels guardados, analizados con `yt-dlp` (video/caption) + Groq Whisper (transcripción de audio). (3 posts no se pudieron descargar — borrados o privados: 2 de la Tanda 4, 1 de la Tanda 5 — ver `links.md`.)
+154 reels guardados, analizados con `yt-dlp` (video/caption) + Groq Whisper (transcripción de audio). (3 posts no se pudieron descargar — borrados o privados: 2 de la Tanda 4, 1 de la Tanda 5 — ver `links.md`.)
 
 ---
 
@@ -2172,6 +2172,126 @@ Menciona que convirtió todo esto en una guía completa (pedirla comentando "GUI
 **Herramientas/skills que menciona:** Claude Code, streamlink, ffmpeg, whisper, chat de Twitch (lectura anónima). Build completo gateado tras "CLIP" (no se siguió).
 
 **Cómo aplicarlo:** El patrón "el chat/los comentarios como detector de picos" sirve para encontrar los momentos más fuertes de un live o video largo propio y recortarlos como ads/UGC. El guion es una plantilla reutilizable para ads de las marcas: "No compres [X] para [fecha/evento]. Todos lo van a hacer y [consecuencia]. Hacé esto en cambio… [limitación honesta]." Atar el ad a un evento con fecha (Día de la Madre, Black Friday, Navidad) da el "por qué ahora".
+
+---
+
+### 147.
+## Julian Xu | AI, Automations & UGC — https://www.instagram.com/p/DgK7faiz3Qw/
+
+**Caption:** Comment "UNSLOP" to unslop any vibecoded website! 🔥
+
+**Transcripción:** "Claude, ¿qué es este AI slop? ¿Para esto te pago? Matá el gradiente morado, sacá los brillos radiales, tirá las gradient tags, cortá las badges de más, dejá máximo dos CTAs principales, sacá los emojis, elegí una tipografía legible, dejá el copy con los beneficios, cambiá el relleno por valores específicos, quedate con un solo color de acento, poné el espaciado en una grilla de 4 puntos, usá el tamaño de tipografía para mostrar qué importa, dale más espacio al visual principal, estandarizá el radio de esquina, usá el glassmorphism con criterio, hacé que cada card se escanee fácil, usá movimiento para marcar qué es interactivo, y por último usá Higgsfield para generar assets premium." Comentá "slop" y mando la skill para arreglar cualquier sitio vibecodeado.
+
+**Qué dice / enseña:** Checklist de ~16 correcciones puntuales para "unslopear" un sitio vibecodeado, en forma de regaño directo a Claude: eliminar gradiente morado/brillos radiales/badges de más, limitar a 2 CTAs, sacar emojis, tipografía legible, copy con beneficios reales, espaciado en grilla de 4pt, un solo color de acento, radio de esquina consistente, glassmorphism con criterio (no en todo), y usar el movimiento específicamente para señalar qué es interactivo (no decorativo).
+
+**Herramientas/skills que menciona:** Higgsfield (para assets premium). Skill de "unslop" gateada tras comentar "slop" (no se siguió).
+
+**Cómo aplicarlo:** Prácticamente todo el checklist ya está cubierto en `vibecoding-launch-checklist` (sección 7, señales de AI slop) y la regla de "4-point grid" + "un solo color de acento" + "radio de esquina estandarizado" se suman ahí. El punto de "usar movimiento para señalar qué es interactivo" (no decoración gratuita) refuerza lo que ya dice `web-app-animations`.
+
+---
+
+### 148.
+## Charles Liu — https://www.instagram.com/p/DgQVFa-RMeZ/
+
+**Caption:** Give this to your AI agent: 10 more design rules for every UI you build — botones que se desactivan mientras envían (y cambian de label) para que un doble click no mande el form dos veces; hit area de 44px en íconos chicos con un pseudo-elemento (`position: absolute; inset: -10px`); el tema oscuro se fija en un script bloqueante en el `<head>` para que la página nunca parpadee con el tema equivocado al refrescar; `aspect-ratio` (o width/height) en toda imagen para que la página no salte al cargar; inputs envueltos en un `<form>` con `onSubmit` para que Enter los mande; a cualquier elemento con `id` darle `scroll-margin-top` igual a la altura del header fijo para que los anchors no queden tapados; validar en blur o submit, nunca en cada tecla, y solo revalidar en vivo una vez que el campo ya mostró un error; cuando un request falla, mostrar qué pasó y un botón de reintentar, nunca un spinner infinito o pantalla en blanco; pausar el timer de un toast al pasar el mouse o si la pestaña está oculta; agregar imagen Open Graph (1200×630) para que el link muestre preview al compartir.
+
+**Transcripción:** Un botón que se puede clickear dos veces puede mandar el formulario dos veces, así que desactivalo mientras se envía. Los íconos chicos pueden ser difíciles de tocar en el celular, así que agrandá el área de toque en píxeles. Si el modo oscuro parpadea al refrescar, fijá el tema antes de que pinte. Las imágenes pueden generar salto de layout mientras cargan, dales un aspect-ratio para reservar el espacio. Apretar Enter debería mandar el formulario; si no lo hace, envolvé los inputs en un tag `form`. Los anchor links pueden esconder el título debajo de un header fijo: agregá scroll-margin-top para arreglarlo. No mostrés errores mientras la persona todavía está tipeando, validá recién cuando se va del campo. Cuando un request falla, un spinner puede girar para siempre: poné un estado de error con botón de reintentar. Los toasts pueden desaparecer mientras todavía los estás leyendo, así que pausá el timer al pasar el mouse. Y antes de compartir el link, agregá una imagen Open Graph para que muestre preview.
+
+**Qué dice / enseña:** Segunda tanda de reglas de UI del mismo creador que ya está citado en `web-app-animations` (posts #84 y #138): esta vez son 10 reglas de robustez/feedback de interfaz (no de motion puro) con el detalle técnico exacto para implementarlas (atributo CSS, pseudo-elemento, dónde poner el script bloqueante).
+
+**Herramientas/skills que menciona:** Ninguna skill de terceros — son patrones de HTML/CSS/JS estándar para pegar directo en el código o en el `CLAUDE.md` de un proyecto.
+
+**Cómo aplicarlo:** Se suman a la sección "Reglas y código listos para pegar en el CLAUDE.md" de `web-app-animations` (ya tenía 10 reglas del mismo creador; ahora son 20 en total) — especialmente útiles como lista de verificación de UX antes de dar por terminado un formulario o flujo de datos.
+
+---
+
+### 149.
+## David Feldman — https://www.instagram.com/p/DgOXXIOtR2O/
+
+**Caption:** Here are 10 design tips for better UX and UI. Save this video for your next project.
+
+**Transcripción:** Pulso para confirmar éxito: no digas solamente "guardado", hacé que se sienta. Expandí el mismo elemento, no lo reemplaces: que crezca para que el ojo nunca lo pierda. Crossfade de íconos con blur: un cambio brusco se ve como un glitch, pero un blur se ve como un morph. Rubber band más allá del borde: que pare en seco se siente roto, la resistencia se siente real. Revelá con máscaras: el fade está bien, pero un wipe se siente como una entrada real. Dale foco de a uno: si todo grita, nada se escucha — apagá el resto. Frecuencia de uso: cuanto más se usa algo, menos debería animarse. Ley de Fitts: grande y cerca le gana a chico y lejos, siempre. Ley de Hick: cada opción de más frena a la gente, cortá el menú. Umbral de Doherty: respondé en menos de 400 milisegundos o se siente roto. Guardate esto para tu próximo proyecto.
+
+**Qué dice / enseña:** 10 principios de animación de UI con un ejemplo concreto cada uno: (1) "pulse to confirm" — un pulso visual al confirmar una acción, no solo texto; (2) "expand, don't swap" — crecer el mismo elemento en vez de reemplazarlo por otro, para no perder la referencia visual; (3) crossfade con blur en vez de corte seco al cambiar un ícono (se lee como "morph", no como glitch); (4) rubber band (resistencia) al pasar un límite, en vez de frenar en seco; (5) revelar con máscaras/wipe en vez de solo fade, para que se sienta una entrada real; (6) dar foco a un solo elemento por vez y atenuar el resto; (7) frecuencia de uso inversamente proporcional a cuánto se anima; (8) Ley de Fitts, (9) Ley de Hick y (10) Umbral de Doherty (<400ms) como leyes de UX aplicadas a animación.
+
+**Herramientas/skills que menciona:** Ninguna — son principios de diseño/animación, no herramientas.
+
+**Cómo aplicarlo:** Overlap directo con `web-app-animations` (que ya cita Fitts, Hick y Doherty de otro post): sumar acá los 5 principios nuevos — pulse-to-confirm, expand-don't-swap, crossfade-con-blur-para-morph, rubber band y reveal-con-máscaras — como técnicas concretas de "qué animación usar" para cada caso (confirmación, cambio de ícono, límite de scroll/drag, transición de entrada).
+
+---
+
+### 150.
+## Tom | AI Tools — https://www.instagram.com/p/DgKcYEyNS7w/
+
+**Caption:** Claude just dropped Claude apps and this is big news. #ai #claude
+
+**Transcripción:** Claude acaba de lanzar Claude Apps, y es una noticia grande. Cualquier cosa que Claude te arme en un chat ahora se puede instalar como una app real en la computadora. Por ejemplo, le podés pedir a Claude que te arme un teleprompter que flote sobre las otras ventanas mientras grabás. Claude lo construye, hacés click derecho, "Instalar como app", y listo: ahora tiene su propia ventana, su propio ícono, y se abre desde el dock o el menú de inicio como cualquier otra app. Pero la parte que casi nadie nota es que no son solo widgets chicos: pueden mandar notificaciones, correr con atajos de teclado y, si se lo permitís, ejecutar programas y modificar tus archivos. Así que ya no estás haciendo juguetes, estás haciendo herramientas reales. Y lo mejor es que funciona en Mac y Windows, y está saliendo en beta en todos los planes, incluso el gratis. Lo único a tener cuidado: Anthropic no revisa estas apps antes de instalarlas, así que solo dale acceso completo a apps en las que confiés de verdad.
+
+**Qué dice / enseña:** Anuncio de la función "Claude Apps": cualquier artefacto/herramienta que Claude construye en un chat se puede instalar como app de escritorio nativa (ícono, ventana propia, dock/menú de inicio) en Mac y Windows, en beta en todos los planes. Puede mandar notificaciones, correr con atajos de teclado, y — si se le da permiso — ejecutar programas y tocar archivos del sistema. Advertencia explícita: Anthropic no audita estas apps antes de instalarlas, así que solo dar acceso completo a las que uno mismo construyó o en las que confía.
+
+**Herramientas/skills que menciona:** Claude Apps (feature nativa de Claude, no una skill de terceros).
+
+**Cómo aplicarlo:** Nota informativa sobre una función de la plataforma, no da un patrón reusable para una skill propia. Relevante para el propio setup: cualquier artefacto hecho con Claude Code se podría instalar como app de escritorio; vale la pena tenerlo en mente para herramientas internas de uso repetido (ej. un dashboard propio, un teleprompter), con la misma precaución de la advertencia sobre revisar qué permisos se le dan.
+
+---
+
+### 151.
+## Tonyshev | Vídeos con IA — https://www.instagram.com/p/DgCqH9_gH5b/
+
+**Caption:** 127.000 reproducciones con un solo reel, en una cuenta recién creada. La clave: pedirle el guion a Claude en dos mensajes en vez de uno. Primero: "Este es mi tema. Buscá 10 problemas de este tema que preocupen a la gente y, para cada uno, inventá una pregunta potente que dé ganas de ver el video hasta el final." Segundo: "Elegí la pregunta más potente y escribí un guion de 30 segundos. La primera frase tiene que enganchar, después explicá con palabras sencillas y terminá con una pregunta para los comentarios." Antes de grabar, comprobar que otros creadores ya hayan conseguido vistas con ese tema (si no hay ejemplos, pasar a la siguiente de las 10 preguntas).
+
+**Transcripción:** ¿De dónde salen 127.000 vistas en una cuenta nueva? En parte, por cómo se lo pedís a Claude. Pedirle el guion en un solo mensaje ("inventate un reel viral") da un guion aburrido que le serviría a cualquiera. Mejor en dos pasos: primero, "este es mi tema, buscá 10 problemas que preocupen a la gente y para cada uno inventá una pregunta potente que dé ganas de ver el video hasta el final" — ya con eso hay 10 preguntas. Segundo mensaje: "elegí la más potente y escribí un guion de 30 segundos: la primera frase tiene que enganchar, explicá simple, terminá con una pregunta para los comentarios." Antes de grabar, chequear que otros creadores ya hayan conseguido vistas con ese tema; si no hay videos así, pasar a la siguiente de las 10 preguntas.
+
+**Qué dice / enseña:** Workflow de 2 mensajes para generar la idea del guion (no la estructura de edición, sino la ideación): mensaje 1 pide 10 preguntas-problema sobre un tema (no 1 guion directo); mensaje 2 elige la más fuerte y recién ahí pide el guion de 30s con hook/explicación simple/pregunta de cierre. Paso de validación previo a grabar: buscar si ya hay creadores con views en ese tema puntual — si no hay evidencia, descartar esa pregunta y probar la siguiente de las 10 antes de filmar.
+
+**Herramientas/skills que menciona:** Claude (prompting en 2 mensajes), edición del propio video también hecha con Claude (mencionado al cierre, sin detalle de cómo).
+
+**Cómo aplicarlo:** Técnica de ideación+validación para sumar a `reel-script-writer`: en vez de pedir "un guion viral" de una, pedir primero una lista de preguntas-problema sobre el tema, elegir la más fuerte, y validar con evidencia externa (¿otros ya tuvieron views con esto?) antes de invertir tiempo en grabar.
+
+---
+
+### 152.
+## Arshan Adili — https://www.instagram.com/p/DgGxg_lyVjo/
+
+**Caption:** Make sure your app doesn't break when doing these #app #startup #vibecoding
+
+**Transcripción:** Ya codeaste la app. ¿Pero qué pasa si aprieto "atrás" durante el checkout? Pongo un emoji en mi nombre de usuario. Pego una bio de 5.000 palabras. Activo modo avión a mitad de una subida de archivo. Roto el teléfono. Agrando muchísimo el tamaño de letra. Cambio a modo oscuro. Toco "registrarme" dos veces. Dejo el email vacío. Mi contraseña es solo un espacio. Lo abro en un iPhone plegado. Niego todos los permisos. Me registro con Apple y oculto mi email. Cierro a la mitad del onboarding. Cambio mi zona horaria. Cambio el teléfono a árabe. Tengo conexión lenta. Borro mi cuenta y me registro de nuevo. Inicio sesión en dos teléfonos a la vez.
+
+**Qué dice / enseña:** Checklist de ~18 edge cases manuales para probar antes de lanzar una app, agrupados en: navegación (botón atrás durante checkout), inputs maliciosos/extremos (emoji en username, bio gigante), conectividad (modo avión a mitad de upload, conexión lenta), accesibilidad/dispositivo (rotar pantalla, tamaño de letra enorme, modo oscuro, pantalla plegable, idioma RTL como árabe), formularios (doble submit, campo vacío, password de un solo espacio), permisos y auth (negar todos los permisos, Sign in with Apple ocultando el email), abandono de flujo (salir a mitad del onboarding), estado (cambio de zona horaria, borrar cuenta y re-registrarse, sesión en dos dispositivos a la vez).
+
+**Herramientas/skills que menciona:** Ninguna — es un checklist manual de QA, no una herramienta.
+
+**Cómo aplicarlo:** Encaja como sección nueva de QA manual pre-lanzamiento en `vibecoding-launch-checklist` (el checklist existente cubre seguridad/pagos/legal pero no tenía una lista de casos borde de UX/input a probar a mano antes de dar el visto bueno).
+
+---
+
+### 153.
+## Omer Sastim — https://www.instagram.com/p/DgDXa0NucAv/
+
+**Caption:** Are you using Claude to make things?
+
+**Transcripción:** Para la gente que usa Claude Code: muchos ya saben que puede controlar el navegador, pero eso gasta mucho uso si hace todo paso a paso. En cambio, se le puede pedir que genere un script de Python que haga la tarea (en este caso, postear automáticamente en TikTok Shop): el script abre su propio navegador y controla todo él solo, sin que Claude tenga que ir guiando cada click. Lo mismo sirve para generar imágenes con ChatGPT de forma automática, o cualquier proceso repetitivo que normalmente se haría controlando paso a paso el navegador con Claude Code. Pedirle a Claude que lo resuelva con un script en vez de hacerlo él mismo paso a paso ahorra uso/consumo en cualquier proceso repetitivo.
+
+**Qué dice / enseña:** En vez de que Claude Code controle el navegador paso a paso para una tarea repetitiva (lo cual consume mucho uso/tokens por cada click), pedirle que genere un script (ej. Python + una librería de automatización de browser) que haga la tarea de punta a punta por su cuenta. El script corre solo, sin que Claude tenga que ir narrando cada paso, así que una tarea que se repite (postear en una plataforma, generar imágenes en lote) sale mucho más barata en uso.
+
+**Herramientas/skills que menciona:** Claude Code (control de browser nativo vs. generar un script que lo controle), TikTok Shop (ejemplo de uso), ChatGPT (ejemplo de generación de imágenes en lote).
+
+**Cómo aplicarlo:** Idea de workflow para ahorrar consumo de Claude Code: cuando una tarea de browser es repetitiva (no exploratoria), pedirle a Claude que la resuelva escribiendo un script de automatización en vez de operar el navegador él mismo paso a paso cada vez.
+
+---
+
+### 154.
+## The Glide Studio — https://www.instagram.com/p/DgAgJPJhj-K/
+
+**Caption:** How do you close this? A popup is a guest, so show it the door. Three small fixes, same screen. Send this to your designer.
+
+**Transcripción:** ¿Cómo cerrás esto? ¿Siquiera se ve la cruz? La cruz es tenue y chiquita, y tocar en cualquier otro lado no hace nada. 1) Un botón de cerrar que se vea y se pueda tocar con el pulgar. 2) Tocar afuera del popup lo cierra. 3) Deslizar hacia abajo o apretar "atrás" también lo cierra. Un popup es un invitado: siempre dejale una salida.
+
+**Qué dice / enseña:** 3 reglas mínimas para que cualquier popup/modal sea cerrable sin fricción: (1) botón de cerrar visible y con área de toque real (no una cruz chica y tenue), (2) tocar fuera del popup lo cierra, (3) swipe-down o botón "atrás" del sistema también lo cierra. El framing ("un popup es un invitado, dale una salida") es el criterio general: nunca un modal sin forma obvia de salir.
+
+**Herramientas/skills que menciona:** Ninguna — son 3 reglas de interacción, no una herramienta.
+
+**Cómo aplicarlo:** Se suma a `web-app-animations`/transiciones de UI como regla de modales y popups: siempre 3 formas de cerrar (botón visible + tap-outside + swipe-down/back), nunca depender de una sola cruz chica.
 
 ---
 

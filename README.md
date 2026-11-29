@@ -1,6 +1,6 @@
 # Reel Skills
 
-Tres [Claude Code skills](https://docs.claude.com/en/docs/claude-code/skills) destiladas del análisis de 146 reels de Instagram guardados sobre IA/Claude, vibecoding, marketing y edición de video corto. En vez de guardar cada reel como una nota suelta, se comparó el contenido repetido entre creadores, se descartó lo redundante, y se consolidó lo validado en tres skills reusables.
+Tres [Claude Code skills](https://docs.claude.com/en/docs/claude-code/skills) destiladas del análisis de 154 reels de Instagram guardados sobre IA/Claude, vibecoding, marketing y edición de video corto. En vez de guardar cada reel como una nota suelta, se comparó el contenido repetido entre creadores, se descartó lo redundante, y se consolidó lo validado en tres skills reusables.
 
 Ver también [`INDICE-SKILLS.md`](INDICE-SKILLS.md): mapa de qué skill llamar para cada tema/subtema (guion, ads, copywriting, motion de video, animación de web/apps, diseño UI, seguridad, research), incluyendo las skills de este repo y las del resto del setup (`my-claude-setup/`).
 
@@ -25,7 +25,7 @@ Claude Code las detecta automáticamente y las usa cuando el pedido encaja con l
 
 ## El análisis completo
 
-- [`DOCUMENTO.md`](DOCUMENTO.md) — las 146 fichas de análisis (cuenta, caption, transcripción, qué enseña, cómo aplicarlo) que son la fuente de cada ítem de las skills. Cada ítem de las skills cita el número de post de donde salió.
+- [`DOCUMENTO.md`](DOCUMENTO.md) — las 154 fichas de análisis (cuenta, caption, transcripción, qué enseña, cómo aplicarlo) que son la fuente de cada ítem de las skills. Cada ítem de las skills cita el número de post de donde salió.
 - [`cosas-para-tener-en-cuenta.md`](cosas-para-tener-en-cuenta.md) — todo lo que no se convirtió en skill propia (vocabulario de prompts para imagen/video con IA, teoría de color, herramientas mencionadas pero gateadas detrás de "comentá para que te lo mande por DM"). Las microinteracciones de UI que estaban acá se destilaron en `web-app-animations`.
 
 No se incluye el audio/video descargado de los reels originales (son ~64MB y no hay motivo para redistribuirlos) — solo texto de caption y transcripción, usados para el análisis.
