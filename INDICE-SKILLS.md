@@ -66,6 +66,10 @@ Para piezas de video — launch films, explicadores, charts animados, títulos, 
 - **`task-observer`** — detecta durante el trabajo si algo se repite y merece convertirse en skill nueva.
 - **`skill-creator`** — para armar una skill nueva desde cero con el formato correcto.
 
+## 10. Marcas de ecommerce nuevas (antes de hacer anuncios)
+
+- **`nueva-marca`** *(ver `skills/nueva-marca/SKILL.md`)* — relevamiento completo de una tienda nueva: productos y kits, precios de ficha vs home, oferta, envío, garantía, FAQ con acordeones abiertos, textos guardados, todas las fotos de producto en máxima resolución con nombres descriptivos, logo, paleta con hex, tipografías, redes, claims uno por uno con "confirmado por el dueño" y riesgo de Meta, público, objeciones, ángulos, competidores y búsquedas de Ad Library. Incluye cómo sortear el "Verifying your connection" con Claude in Chrome. Pedila cuando: aparece una marca nueva, "sacá toda la info de la marca" o paso la URL de una tienda.
+
 ---
 
 ### Cómo mantener esto al día

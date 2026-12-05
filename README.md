@@ -9,6 +9,7 @@ Ver también [`INDICE-SKILLS.md`](INDICE-SKILLS.md): mapa de qué skill llamar p
 - **[`reel-script-writer`](skills/reel-script-writer/SKILL.md)** — hooks, estructuras de guion, sound design, formatos de ad, frameworks de funnel de contenido y catálogos de formatos de anuncio para reels/shorts/TikToks.
 - **[`vibecoding-launch-checklist`](skills/vibecoding-launch-checklist/SKILL.md)** — checklist de seguridad, pagos, CI/CD, legal y pulido de UX antes de lanzar una app hecha mayormente con un agente de IA ("vibecoded").
 - **[`web-app-animations`](skills/web-app-animations/SKILL.md)** — timing/easing exacto, código listo para pegar, micro-interacciones por tipo de elemento, loading states y checklist de qué evitar para animar una web o app real (no video). Separada a propósito de seguridad y de diseño general: "pasá mi proyecto por la skill de animaciones" apunta acá.
+- **[`nueva-marca`](skills/nueva-marca/SKILL.md)** — relevar una tienda de ecommerce nueva para hacer anuncios de Meta: productos, kits, precios, FAQ, todas las fotos en máxima resolución, paleta con hex, tipografías, redes, claims con riesgo de Meta, público y ángulos; arma la carpeta y la ficha de la marca.
 
 ## Cómo instalarlas
 
@@ -19,6 +20,7 @@ git clone https://github.com/<tu-usuario>/reel-skills.git
 cp -r reel-skills/skills/reel-script-writer ~/.claude/skills/
 cp -r reel-skills/skills/vibecoding-launch-checklist ~/.claude/skills/
 cp -r reel-skills/skills/web-app-animations ~/.claude/skills/
+cp -r reel-skills/skills/nueva-marca ~/.claude/skills/
 ```
 
 Claude Code las detecta automáticamente y las usa cuando el pedido encaja con lo que describe cada skill (escribir un guion de reel, revisar seguridad antes de lanzar algo, etc.).
@@ -41,8 +43,8 @@ Clonar el repo y, dentro de la carpeta clonada, pegarle esto a Claude Code:
 ```
 Tengo este repo de "reel-skills" clonado acá. Quiero que:
 1. Copies todo el contenido de my-claude-setup/skills/ a ~/.claude/skills/, y también
-   las 3 skills de skills/ (reel-script-writer, vibecoding-launch-checklist y
-   web-app-animations). Si alguna ya existe con ese nombre en mi ~/.claude/skills/,
+   las 4 skills de skills/ (reel-script-writer, vibecoding-launch-checklist,
+   web-app-animations y nueva-marca). Si alguna ya existe con ese nombre en mi ~/.claude/skills/,
    avisame antes de pisarla.
 2. Leas my-claude-setup/PLUGINS.md y me preguntes, plugin por plugin, si quiero instalarlo
    (son de terceros, no los instales solo porque están en la lista).
