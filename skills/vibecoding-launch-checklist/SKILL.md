@@ -36,6 +36,7 @@ Checklist acumulado de varios reels guardados sobre errores típicos de apps hec
 - Idempotencia en checkout: una "idempotency key" única por intento de compra, validada en el backend propio y pasada también al proveedor de pagos (ej. Stripe), para que un doble-click o reintento no cobre dos veces.
 - Si se detecta un cobro duplicado, reembolso automático.
 - Precios, descuentos y totales se calculan siempre en el servidor a partir del ID de producto, nunca se toman del cliente (si no, alguien cambia el precio del checkout de $49 a $1). Rechazar cantidades negativas o cero (pedir -1 unidades no puede generar un reembolso). Verificar siempre la firma de los webhooks de pago (ej. Stripe/Mercado Pago) antes de marcar una orden como pagada — si no, cualquiera manda un "pago exitoso" falso — post #175, Marcos Dionel; post #177, Aron Atli Gunnarsson.
+- Webhooks de pago: verificar la firma del proveedor (ej. Stripe/Mercado Pago) antes de marcar una orden como pagada — si no, cualquiera manda un "pago exitoso" falso.
 - Cupones/canjes de un solo uso protegidos contra race conditions (100 clicks simultáneos no pueden canjearlo 100 veces): constraint único o transacción con lock en la base.
 - La suscripción se verifica server-side en cada feature paga, no solo en la app (si no, alguien cancela y sigue usándola) — post #177, Aron Atli Gunnarsson.
 
