@@ -1,6 +1,6 @@
 # Índice de skills — por tema y subtema
 
-Mapa de qué skill de Claude Code llamar para cada tipo de trabajo (contenido, marketing, animación, diseño, seguridad), armado a partir de las ~154 fichas de reels analizadas (`DOCUMENTO.md`) y de todo mi setup instalado (`my-claude-setup/skills/`). La idea: cuando necesito algo de lo que vi en Instagram, vengo acá, busco el tema y sé exactamente qué skill pedirle a Claude en esa sesión.
+Mapa de qué skill de Claude Code llamar para cada tipo de trabajo (contenido, marketing, animación, diseño, seguridad), armado a partir de las ~196 fichas de reels analizadas (`DOCUMENTO.md`) y de todo mi setup instalado (`my-claude-setup/skills/`). La idea: cuando necesito algo de lo que vi en Instagram, vengo acá, busco el tema y sé exactamente qué skill pedirle a Claude en esa sesión.
 
 Para instalar cualquiera de estas en otra máquina: copiarla a `~/.claude/skills/` (están todas en `skills/` o en `my-claude-setup/skills/` de este repo — ver `README.md`).
 
@@ -8,7 +8,7 @@ Para instalar cualquiera de estas en otra máquina: copiarla a `~/.claude/skills
 
 ## 1. Guion, hooks y guión de reels/shorts/ads cortos
 
-- **`reel-script-writer`** — hooks, estructura de guion, ritmo de escritura, sound design y catálogo de formatos de ad para reels/shorts/TikToks/ads cortos. Destilada de las 154 fichas. Pedila cuando: escribo o mejoro el guion de un reel/short/TikTok, pido feedback de por qué un video no retiene, o busco ideas de formato de ad.
+- **`reel-script-writer`** — hooks, estructura de guion, ritmo de escritura, sound design y catálogo de formatos de ad para reels/shorts/TikToks/ads cortos. Destilada de las 196 fichas. Pedila cuando: escribo o mejoro el guion de un reel/short/TikTok, pido feedback de por qué un video no retiene, o busco ideas de formato de ad.
 - **`ad-creative`** — headlines, texto primario y variaciones para Google, Meta, LinkedIn y TikTok; ángulos frescos cuando una creatividad se fatiga; hipótesis de test con métrica/comparación/dirección esperada. Pedila cuando: tengo que decidir qué ad correr o matar, o necesito variantes de una campaña.
 - **`motion-brief-writer`** / **`motion-prompt-writer`** — convierten una idea suelta de gráfico animado en un brief preciso (datos reales, marca, duración) listo para que Claude Code lo construya. Pedilas antes de armar cualquier pieza animada para que no se inventen números ni se pierda la marca.
 
@@ -41,7 +41,7 @@ Para piezas de video — launch films, explicadores, charts animados, títulos, 
 
 ## 5. Animación y micro-interacciones de WEB/APPS (código real, no video)
 
-- **`web-app-animations`** *(nueva, destilada de las 154 fichas — ver `skills/web-app-animations/SKILL.md`)* — todo lo recolectado de los reels sobre cómo animar un sitio o una app real: timing/easing, qué micro-interacción usar por tipo de elemento (botón, card, loading state, scroll-reveal), transiciones entre pantallas/estados, qué hace que algo se sienta "premium" vs genérico, errores comunes a evitar, catálogo de efectos citados con su fuente. **Esta es la skill para pedirle a Claude: "pasá mi proyecto/página por la skill de animaciones y arreglá/mejorá todo lo que le falta."**
+- **`web-app-animations`** *(nueva, destilada de las 196 fichas — ver `skills/web-app-animations/SKILL.md`)* — todo lo recolectado de los reels sobre cómo animar un sitio o una app real: timing/easing, qué micro-interacción usar por tipo de elemento (botón, card, loading state, scroll-reveal), transiciones entre pantallas/estados, qué hace que algo se sienta "premium" vs genérico, errores comunes a evitar, catálogo de efectos citados con su fuente. **Esta es la skill para pedirle a Claude: "pasá mi proyecto/página por la skill de animaciones y arreglá/mejorá todo lo que le falta."**
 - **`impeccable`** — la skill más amplia de diseño/UI: auditoría, jerarquía, layout, tipografía, color, motion, copy de UX, accesibilidad, estados vacíos/edge cases; tiene su propio modo `animate` para motion de interfaz. Se solapa un poco con `web-app-animations` pero mira la interfaz completa, no solo el movimiento — usarla cuando el pedido es "rediseñame/auditame la UI entera", y `web-app-animations` cuando el pedido es específicamente "arreglame las animaciones".
 
 ## 6. Diseño visual y UI/UX
@@ -53,7 +53,7 @@ Para piezas de video — launch films, explicadores, charts animados, títulos, 
 
 ## 7. Seguridad, pagos, legal y checklist antes de lanzar ("vibecoding")
 
-- **`vibecoding-launch-checklist`** — destilada de las 154 fichas: checklist de seguridad, pagos, migraciones, CI/CD y legal antes de lanzar algo hecho mayormente con un agente de IA. Pedila antes de poner en producción cualquier proyecto vibecoded.
+- **`vibecoding-launch-checklist`** — destilada de las 196 fichas: checklist de seguridad, pagos, migraciones, CI/CD y legal antes de lanzar algo hecho mayormente con un agente de IA. Pedila antes de poner en producción cualquier proyecto vibecoded.
 - **`security-review`** — revisión de seguridad del diff/branch actual (más técnica, nivel código).
 
 ## 8. Research y lectura de redes/plataformas (solo lectura)
@@ -69,6 +69,15 @@ Para piezas de video — launch films, explicadores, charts animados, títulos, 
 ## 10. Marcas de ecommerce nuevas (antes de hacer anuncios)
 
 - **`nueva-marca`** *(ver `skills/nueva-marca/SKILL.md`)* — relevamiento completo de una tienda nueva: productos y kits, precios de ficha vs home, oferta, envío, garantía, FAQ con acordeones abiertos, textos guardados, todas las fotos de producto en máxima resolución con nombres descriptivos, logo, paleta con hex, tipografías, redes, claims uno por uno con "confirmado por el dueño" y riesgo de Meta, público, objeciones, ángulos, competidores y búsquedas de Ad Library. Incluye cómo sortear el "Verifying your connection" con Claude in Chrome. Pedila cuando: aparece una marca nueva, "sacá toda la info de la marca" o paso la URL de una tienda.
+
+## 11. Conversión (CRO) de tiendas Shopify / ecommerce
+
+- **`shopify-cro`** *(ver `skills/shopify-cro/SKILL.md`)* — tier list de qué mueve la conversión de una página de producto (velocidad, prueba social congruente con el ad, imágenes, objeciones), auditoría de los settings de Shopify que matan conversión antes de escalar ads (checkout dinámico, Purchase duplicado en Events Manager, etc.), confianza (emails de notificación con marca, sacar "Powered by Shopify", consolidar apps) y pricing. Pedila cuando: "auditame la tienda", "por qué no convierte", reviso una PDP/carrito/checkout. Para escribir los anuncios: `ad-creative`; para relevar una marca nueva: `nueva-marca`.
+
+## 12. Juegos: Roblox y "game feel"
+
+- **`roblox-growth`** *(ver `skills/roblox-growth/SKILL.md`)* — lanzar un juego de Roblox: salir del gate 16+, ads del Creator Hub (objetivo, presupuesto, thumbnails), las 8 señales del algoritmo "Recommended for You", thumbnail/título y monetización con game passes.
+- **`game-feel-juice`** *(ver `skills/game-feel-juice/SKILL.md`)* — que un ataque, un contador de monedas o una recompensa se sientan "jugosos": caja de herramientas de capas de feedback (squash & stretch, hit-stop, camera shake, partículas, flash) y recetas paso a paso. Para micro-interacciones de web/app que no son juego: `web-app-animations`.
 
 ---
 

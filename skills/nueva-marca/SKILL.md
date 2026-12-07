@@ -31,6 +31,7 @@ Objetivo: que cualquier sesión futura pueda hacer anuncios de la marca sin volv
 - Por producto anotar: qué es y cómo funciona, specs, qué trae cada kit o variante, precio y precio tachado **en la ficha y en la home** (suelen no coincidir: manda lo que cobra el checkout), cuotas, descuentos por transferencia, stock (`available`), talles, colores.
 - **FAQ completas:** abrir los acordeones (`details`, `[aria-expanded]`, clases `faq/accordion/collapsible`). Si `get_page_text` no muestra las respuestas, leer el `textContent` de esos elementos (incluye lo oculto). Lo mismo con las pestañas de ficha ("Detalles", "Especificaciones", "Envíos").
 - Oferta y políticas: envío (costo, transportista, plazos por zona), garantía, cambio y devolución, medios de pago, atención (WhatsApp, email, horario), programa de embajadores o afiliados.
+- Mecánicas de conversión de la tienda (anotar cuáles tiene y cuáles no): código de descuento de primera compra (ej. 15%) copiable desde el banner y aplicable en el carrito; bundle; upsell que resuelve el siguiente problema del cliente; slider de reseñas; urgencia tipo ticker de stock bajo (ver riesgo en Paso 6); videos UGC del producto; cart drawer con upsell u oferta — post #181, Ronan McDonnell (contenido patrocinado por Sternify).
 - **Guardar los textos** casi textuales en `<Marca>/06_Documentos/textos_web/TEXTOS_WEB_<fecha>.md`, una sección por página.
 
 ## Paso 3: imágenes
@@ -60,6 +61,8 @@ Links del footer y del header (instagram, tiktok, facebook, youtube, x). Si no h
 ## Paso 7: público, dolores, objeciones, ángulos, competencia
 Sacar de la propia web (FAQ, testimonios, "sobre nosotros", comparativas): público probable, dolores, objeciones (cada pregunta frecuente es una objeción), 8–12 ángulos obvios para anuncios, competidores probables (marcados "a verificar") y términos de búsqueda para la Meta Ad Library del país.
 
+Para los términos de búsqueda: además del nombre del producto y de los competidores, pedirle a Claude 50–100 keywords de dolores y deseos del público de la marca (ej. "dolor de rodilla", "skincare") y anotarlas para recorrerlas una por una en la Ad Library — post #168, Nathan Peterson.
+
 ## Paso 8: salidas
 1. `<Marca>/06_Documentos/MARCA_<MARCA>.md` (ficha completa): resumen en 5 líneas · productos y variantes (tabla de kits con precio ficha vs home) · oferta, pagos, envío, garantía, devolución · FAQ (o link a los textos) · identidad visual (paleta con hex y uso, logo, tipografías, estilo de fotos, colores de producto) · imágenes bajadas (cuántas, carpetas, videos no bajados con URL) · claims uno por uno · público, dolores, objeciones, ángulos, competencia, búsquedas · **preguntas para el dueño** numeradas.
 2. `<Marca>/CLAUDE.md` (reglas cortas): qué es la marca, reglas fijas (créditos, Meta solo lectura, claims, competencia), datos clave de la web con aviso de contradicciones, paleta y tipos en una línea, redes, dónde está la ficha. Si ya existe, completarlo.
@@ -79,5 +82,6 @@ Sacar de la propia web (FAQ, testimonios, "sobre nosotros", comparativas): públ
 - [ ] Tabla de claims con "confirmado por el dueño" y riesgo Meta
 - [ ] Público, dolores, objeciones, ángulos, competidores y búsquedas de Ad Library
 - [ ] Preguntas para el dueño (contradicciones y datos faltantes)
+- [ ] Si la marca corre Meta Ads y hay acceso (solo lectura): en Events Manager → Data Sources, que el evento Purchase no esté duplicado (integración nativa de Shopify + app de terceros) o el ROAS reportado sale al doble. Sin acceso, va a preguntas para el dueño — post #173, Nathan Perdriau
 - [ ] `MARCA_<MARCA>.md`, `CLAUDE.md`, `HANDOFF.md`, carpetas, línea en la tabla madre y en su HANDOFF
 - [ ] Pestaña de Chrome cerrada; 0 créditos usados

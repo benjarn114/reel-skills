@@ -1,6 +1,6 @@
 # Reel Skills
 
-Tres [Claude Code skills](https://docs.claude.com/en/docs/claude-code/skills) destiladas del análisis de 154 reels de Instagram guardados sobre IA/Claude, vibecoding, marketing y edición de video corto. En vez de guardar cada reel como una nota suelta, se comparó el contenido repetido entre creadores, se descartó lo redundante, y se consolidó lo validado en tres skills reusables.
+Siete [Claude Code skills](https://docs.claude.com/en/docs/claude-code/skills) destiladas del análisis de 196 reels de Instagram guardados sobre IA/Claude, vibecoding, marketing y edición de video corto. En vez de guardar cada reel como una nota suelta, se comparó el contenido repetido entre creadores, se descartó lo redundante, y se consolidó lo validado en skills reusables.
 
 Ver también [`INDICE-SKILLS.md`](INDICE-SKILLS.md): mapa de qué skill llamar para cada tema/subtema (guion, ads, copywriting, motion de video, animación de web/apps, diseño UI, seguridad, research), incluyendo las skills de este repo y las del resto del setup (`my-claude-setup/`).
 
@@ -10,6 +10,9 @@ Ver también [`INDICE-SKILLS.md`](INDICE-SKILLS.md): mapa de qué skill llamar p
 - **[`vibecoding-launch-checklist`](skills/vibecoding-launch-checklist/SKILL.md)** — checklist de seguridad, pagos, CI/CD, legal y pulido de UX antes de lanzar una app hecha mayormente con un agente de IA ("vibecoded").
 - **[`web-app-animations`](skills/web-app-animations/SKILL.md)** — timing/easing exacto, código listo para pegar, micro-interacciones por tipo de elemento, loading states y checklist de qué evitar para animar una web o app real (no video). Separada a propósito de seguridad y de diseño general: "pasá mi proyecto por la skill de animaciones" apunta acá.
 - **[`nueva-marca`](skills/nueva-marca/SKILL.md)** — relevar una tienda de ecommerce nueva para hacer anuncios de Meta: productos, kits, precios, FAQ, todas las fotos en máxima resolución, paleta con hex, tipografías, redes, claims con riesgo de Meta, público y ángulos; arma la carpeta y la ficha de la marca.
+- **[`shopify-cro`](skills/shopify-cro/SKILL.md)** — prioridades de conversión de una página de producto, auditoría de settings de Shopify antes de escalar ads, señales de confianza y pricing.
+- **[`roblox-growth`](skills/roblox-growth/SKILL.md)** — lanzar y hacer crecer un juego de Roblox: gate 16+, ads del Creator Hub, algoritmo "Recommended for You", game passes.
+- **[`game-feel-juice`](skills/game-feel-juice/SKILL.md)** — capas de feedback y recetas paso a paso para que efectos, contadores y recompensas de un juego se sientan "jugosos".
 
 ## Cómo instalarlas
 
@@ -21,13 +24,16 @@ cp -r reel-skills/skills/reel-script-writer ~/.claude/skills/
 cp -r reel-skills/skills/vibecoding-launch-checklist ~/.claude/skills/
 cp -r reel-skills/skills/web-app-animations ~/.claude/skills/
 cp -r reel-skills/skills/nueva-marca ~/.claude/skills/
+cp -r reel-skills/skills/shopify-cro ~/.claude/skills/
+cp -r reel-skills/skills/roblox-growth ~/.claude/skills/
+cp -r reel-skills/skills/game-feel-juice ~/.claude/skills/
 ```
 
 Claude Code las detecta automáticamente y las usa cuando el pedido encaja con lo que describe cada skill (escribir un guion de reel, revisar seguridad antes de lanzar algo, etc.).
 
 ## El análisis completo
 
-- [`DOCUMENTO.md`](DOCUMENTO.md) — las 154 fichas de análisis (cuenta, caption, transcripción, qué enseña, cómo aplicarlo) que son la fuente de cada ítem de las skills. Cada ítem de las skills cita el número de post de donde salió.
+- [`DOCUMENTO.md`](DOCUMENTO.md) — las 196 fichas de análisis (cuenta, caption, transcripción, qué enseña, cómo aplicarlo) que son la fuente de cada ítem de las skills. Cada ítem de las skills cita el número de post de donde salió.
 - [`cosas-para-tener-en-cuenta.md`](cosas-para-tener-en-cuenta.md) — todo lo que no se convirtió en skill propia (vocabulario de prompts para imagen/video con IA, teoría de color, herramientas mencionadas pero gateadas detrás de "comentá para que te lo mande por DM"). Las microinteracciones de UI que estaban acá se destilaron en `web-app-animations`.
 
 No se incluye el audio/video descargado de los reels originales (son ~64MB y no hay motivo para redistribuirlos) — solo texto de caption y transcripción, usados para el análisis.
@@ -43,8 +49,8 @@ Clonar el repo y, dentro de la carpeta clonada, pegarle esto a Claude Code:
 ```
 Tengo este repo de "reel-skills" clonado acá. Quiero que:
 1. Copies todo el contenido de my-claude-setup/skills/ a ~/.claude/skills/, y también
-   las 4 skills de skills/ (reel-script-writer, vibecoding-launch-checklist,
-   web-app-animations y nueva-marca). Si alguna ya existe con ese nombre en mi ~/.claude/skills/,
+   las 7 skills de skills/ (reel-script-writer, vibecoding-launch-checklist,
+   web-app-animations, nueva-marca, shopify-cro, roblox-growth y game-feel-juice). Si alguna ya existe con ese nombre en mi ~/.claude/skills/,
    avisame antes de pisarla.
 2. Leas my-claude-setup/PLUGINS.md y me preguntes, plugin por plugin, si quiero instalarlo
    (son de terceros, no los instales solo porque están en la lista).

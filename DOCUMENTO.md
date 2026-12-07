@@ -1,6 +1,6 @@
 # Análisis de Reels de Instagram — Documento final
 
-154 reels guardados, analizados con `yt-dlp` (video/caption) + Groq Whisper (transcripción de audio). (3 posts no se pudieron descargar — borrados o privados: 2 de la Tanda 4, 1 de la Tanda 5 — ver `links.md`.)
+196 reels guardados, analizados con `yt-dlp` (video/caption) + Groq Whisper (transcripción de audio). (3 posts no se pudieron descargar — borrados o privados: 2 de la Tanda 4, 1 de la Tanda 5 — ver `links.md`.)
 
 ---
 
@@ -2292,6 +2292,637 @@ Menciona que convirtió todo esto en una guía completa (pedirla comentando "GUI
 **Herramientas/skills que menciona:** Ninguna — son 3 reglas de interacción, no una herramienta.
 
 **Cómo aplicarlo:** Se suma a `web-app-animations`/transiciones de UI como regla de modales y popups: siempre 3 formas de cerrar (botón visible + tap-outside + swipe-down/back), nunca depender de una sola cruz chica.
+
+---
+
+
+### 155.
+## Nunes (@lnunesdesigns) — https://www.instagram.com/p/Dgpg1taBhM6/
+
+**Caption:** "El número 11 es el más subestimado."
+
+**Transcripción:** 10 cosas para que tu app se sienta asquerosamente rápida, cada vez más de nicho. Usá skeleton loaders en vez de spinners: mostrá la forma del contenido mientras carga y la espera se siente más corta. Usá updates optimistas: cuando alguien toca "like" o "enviar", cambiá la pantalla al instante y sincronizá en segundo plano. Mostrá primero los datos en caché: abrí la app en lo que vio la última vez y refrescalo rápido por detrás. Agregá blur placeholders a tus imágenes: siempre hay algo en pantalla, nada aparece de golpe. Hacé debounce de la búsqueda y cancelá requests viejos: los resultados viejos nunca deben pisar a los nuevos. Virtualizá las listas largas: renderizá solo lo que está en pantalla y mil filas scrollean como diez. Serví formatos de imagen modernos al tamaño correcto: un celular nunca debería bajar una foto de tamaño desktop. Prefetch en hover o en touch start: la próxima pantalla ya está cargando antes de que termine el tap. Precargá tus fuentes y usá un fallback del mismo tamaño: el texto nunca salta cuando llega la fuente real. Disparar acciones en pointer down, no en click: ahorrás unos 100 milisegundos en cada tap y nadie sabe explicar por qué se siente mejor. Esas fueron 10. La número 11 es la más de nicho: que otro haga las 10 por vos, link en la bio.
+
+**Qué dice / enseña:** Checklist de 10 técnicas de performance percibida: (1) skeleton en vez de spinner; (2) optimistic updates en like/send; (3) mostrar caché primero y revalidar en background; (4) blur placeholder en imágenes; (5) debounce de búsqueda + cancelar requests viejos para que no pisen a los nuevos; (6) virtualizar listas largas; (7) formatos de imagen modernos y tamaño correcto por dispositivo; (8) prefetch en hover/touchstart; (9) preload de fuentes + fallback con métricas iguales (sin layout shift); (10) disparar acciones en `pointerdown` en vez de `click` (~100 ms por tap). El "11" es un CTA a su servicio (link en bio), sin contenido.
+
+**Herramientas/skills que menciona:** Ninguna (técnicas genéricas: skeleton loaders, optimistic updates, debounce, virtualización, prefetch, font preload, pointerdown).
+
+**Cómo aplicarlo:** Pasarlo como checklist al revisar cualquier app vibecoded antes de lanzar. Lo absorbe `web-app-animations` (sección Loading states / Performance) y la sección 7-8 de `vibecoding-launch-checklist` (pulido de UX).
+
+---
+
+### 156.
+## Chippy (@chipmunk.bloxy) — https://www.instagram.com/p/Dga6qsfB36e/
+
+**Caption:** "RigDirectors va a dejar sin laburo a los animadores 💀😭"
+
+**Transcripción:** No hagas un juego de Roblox sin usar estas tres cosas; la última te salva la vida. Polyhaven: modelos 3D de alta calidad, texturas y un montón más de cosas útiles. Obsidian: una memoria para tu IA, para no perder el progreso si usás Claude, por ejemplo. Rig Directors: animaciones a partir de una sola frase para tu juego de Roblox. Emotes, hero landing, movimientos de boxeo y lo que se te ocurra.
+
+**Qué dice / enseña:** Tres recursos para desarrollar juegos de Roblox: Polyhaven (assets 3D/texturas gratis), Obsidian como memoria persistente para un agente tipo Claude entre sesiones, y Rig Directors para generar animaciones de personaje con una frase (emotes, aterrizajes, boxeo). Sin pasos ni números concretos.
+
+**Herramientas/skills que menciona:** Polyhaven, Obsidian, Claude, Rig Directors.
+
+**Cómo aplicarlo:** Útil sobre todo el tip de Obsidian como memoria externa del agente (notas en markdown que Claude lee/escribe para no perder contexto entre sesiones). Va a `cosas-para-tener-en-cuenta` (Tips de prompting/configuración de agentes y Catálogo de recursos); Polyhaven y Rig Directors a un eventual tema de game dev.
+
+---
+
+### 157.
+## Game Feel Prompts (@game_feel_prompts) — https://www.instagram.com/p/Dfj9vJ4gVSa/
+
+**Caption:** "Curación, parte 1: el mismo pickup de corazón seis veces. Solo cambia cómo se siente la curación. ¿Cuál usarías? Comentá del 1 al 6."
+
+**Transcripción:** (sin voz, solo música)
+
+**Qué dice / enseña:** Muestra visualmente 6 variantes de feedback para el mismo evento (agarrar un corazón que cura) en un juego pixel art. El contenido está solo en el video; ni el caption ni el audio describen qué hace cada variante, así que no hay pasos verificables. La idea rescatable: el mismo evento puede comunicarse de N formas distintas y conviene prototipar varias y comparar.
+
+**Herramientas/skills que menciona:** Ninguna.
+
+**Cómo aplicarlo:** Solo como referencia visual de "game feel" / feedback de acciones. Sin contenido verificable: va a "Cosas mencionadas pero sin contenido verificable" en `cosas-para-tener-en-cuenta`.
+
+---
+
+### 158.
+## Wakn up (@waknup.app) — https://www.instagram.com/p/Dgp_thdtpMd/
+
+**Caption:** "Competí con tu mejor amigo para salir de la cama. Al que pierde se le bloquea Instagram 🔒⏰ Etiquetá al amigo que le ganarías 👇"
+
+**Transcripción:** Tu alarma ahora puede hacerte competir con tu mejor amigo. Vos y tu mejor amigo ponen la misma alarma, 7 a.m. En cuanto suena, arranca la carrera. Los dos reciben la misma misión, como 10 flexiones o hacer la cama. El primero que termina gana. Si perdés, tu Instagram y TikTok quedan bloqueados hasta que camines 500 pasos. O el que pierde paga el desayuno. Mandale esto al amigo al que le ganarías. Se llama Wakn Up.
+
+**Qué dice / enseña:** Es un ad orgánico de una app, útil como formato: hook "Tu [objeto cotidiano] ahora puede [algo inesperado]", explicación de la mecánica en 3 pasos concretos (misma alarma 7 a.m. → misión igual, 10 flexiones → castigo: redes bloqueadas hasta 500 pasos), y un CTA de compartir dirigido ("mandáselo al amigo al que le ganarías" / "etiquetá") que convierte la mecánica social del producto en distribución del video. Nombre del producto recién al final.
+
+**Herramientas/skills que menciona:** Wakn up (la app anunciada).
+
+**Cómo aplicarlo:** Plantilla para ads de apps con componente social: el CTA de "mandáselo a X" debe salir de la propia mecánica del producto. Lo absorbe `reel-script-writer` (Catálogo de formatos de ad / Hook).
+
+---
+
+### 159.
+## Oksitaine (@oksitaine) — https://www.instagram.com/p/Df4aCRKSKv7/
+
+**Caption:** "¿Por qué mi juego de Roblox es 16+? Esta es la salida. Mis dos juegos estuvieron trabados ahí. Ninguno necesitó la revisión rápida de 50.000 Robux."
+
+**Transcripción:** ¿Tu juego nuevo de Roblox está trabado en 16+? Los dos míos lo estuvieron. Ahora están abiertos a todos. Y tranquilo, no necesitás pagar 50.000 Robux; yo nunca lo hice. Esta es la salida más rápida. Desde mayo, todo juego nuevo de Roblox arranca en una prueba: solo pueden jugarlo mayores de 16 con edad verificada. ¿Chicos de 5 a 8? No. ¿Select de 9 a 15? No. No es un bug ni un ban, es la línea de largada. Para abrirlo a todos, Roblox pide cuatro cosas. 1) Verificar tu cuenta y activar la verificación en dos pasos. 2) Responder el cuestionario de contenido completo, no solo la primera pregunta. 3) 1.000 Robux, reembolsables, o nada si tuviste Roblox Plus o Premium dos meses. 4) La grande: 250 jugadores altamente comprometidos en 60 días. Altamente comprometido no significa una visita. Roblox chequea tres cosas: una cuenta con historial real, tiempo real en tu juego y una compra en cualquier parte de Roblox en los últimos 60 días (no en tu juego, en cualquier lado). Así filtra bots. Y solo cuentan jugadores verificados 16+. ¿Cómo encontrar 250 rápido? Roblox vende un atajo: 50.000 Robux, bloqueados 90 días. No lo necesitás. Saqué dos juegos y los dos salieron sin eso; los devs con los que hablé también. Todos usamos ads, de un tipo específico. En el Creator Hub abrí Ads Manager y creá una campaña. En Objetivo, salteá "Plays" y elegí "Qualify for Kids and Select" (antes se llamaba Engagement). Muestra tu ad a los jugadores que cuentan para tu meta. Cada play cuesta más y Roblox te avisa; está bien. Presupuesto: probá 20 dólares por día. Entran jugadores reales todos los días, así que arreglás el juego todos los días antes de que se abra la puerta. Creatividades: cargá todos tus thumbnails, hasta 10, y mirá cuál funciona. ¿Cuánto me costó? Prendí los ads el 24 de octubre. Cinco días después, 49 de 250. El 5 de noviembre, 290: abierto a todas las edades. Esos ads me costaron 177 dólares. Mi segundo juego, unos 100. Otros devs me dijeron 60. ¿Por qué la diferencia? Por lo que vi, el título: una palabra caliente como "egg" o "steel" (así lo transcribe Whisper; probablemente "steal") encarece los ads, y el mío tiene "egg". La buena noticia: la vara sigue bajando. 500 este verano, 250 desde agosto, y Roblox anunció 100 para este noviembre. Mismos ads, muchos menos jugadores para encontrar; para mi juego, unos 70 dólares. Así que prepará tu juego ya. ¿Sin presupuesto? Traé jugadores reales 16+ vos mismo: amigos, un Discord, un video. Más lento pero gratis. Tu número está en el Creator Hub: Publish settings → Manage audience; se actualiza cada hora. En resumen: 16+ es la largada, cuatro requisitos, el grande son los jugadores reales y el ad correcto los encuentra. Hacé un juego en el que quieran quedarse y la puerta se abre. Estoy haciendo un video completo sobre cómo corro mis ads. Soy Oksitaine, seguime.
+
+**Qué dice / enseña:** Cómo sacar un juego nuevo de Roblox del gate 16+ sin pagar el fast review de 50.000 Robux: cumplir 4 requisitos (cuenta verificada + 2FA; cuestionario de contenido completo; 1.000 Robux reembolsables o 0 con Plus/Premium 2 meses; N jugadores "highly engaged" en 60 días = cuenta con historial, tiempo real jugado, compra en Roblox en últimos 60 días, verificados 16+). Táctica: Creator Hub → Ads Manager → objetivo "Qualify for Kids and Select" (ex Engagement), ~USD 20/día, hasta 10 thumbnails como creatividades. Resultados: 49/250 a los 5 días, 290 a los 12; costo USD 177 (otro juego ~100, otros devs ~60). Palabras "calientes" en el título encarecen el ad. La meta bajó de 500 → 250 → 100 jugadores (noviembre), ~USD 70 estimado. Alternativa gratis: traer jugadores propios. Métrica en Publish settings → Manage audience (actualiza cada hora).
+
+**Herramientas/skills que menciona:** Roblox Creator Hub, Roblox Ads Manager, Discord.
+
+**Cómo aplicarlo:** Solo relevante si el usuario publica juegos en Roblox. Tema distinto de las skills existentes: propuesta `NUEVA:roblox-growth` (lanzamiento, ads y algoritmo de Roblox). El aprendizaje general (ads con objetivo de calidad > volumen, testear 10 thumbnails) también sirve como nota en `cosas-para-tener-en-cuenta`.
+
+---
+
+### 160.
+## Yelik Dev (@yelik.dev) — https://www.instagram.com/p/DfrdBBDuNQF/
+
+**Caption:** "Mismo precio. Mismo poder. Un game pass vende, el otro no. La diferencia: los demás jugadores lo pueden ver. 4 reglas: 1) Hacelo visible: un trail, una corona, una mascota que te sigue. 2) Dejá probarlo: 30 segundos gratis y desaparece. 3) Vendé la sensación, no el número: «Botas relámpago», no «+10% velocidad». 4) Poné el botón de compra al lado de la envidia: mostrá «Conseguilo» cuando un jugador ve a alguien que lo tiene. Un pass que nadie ve es solo un ajuste. Comentá «SHOP» para el checklist completo."
+
+**Transcripción:** Dos game passes de Roblox. Mismo precio, mismo poder. Pero uno vende y el otro no. ¿La diferencia? Los demás jugadores lo pueden ver. Cuatro reglas para que los jugadores quieran tu pass. 1) Hacelo visible: un trail brillante, una corona, una mascota que te sigue. Si nadie lo ve, nadie lo quiere. 2) Dejá probarlo: 30 segundos gratis y después desaparece; ahora saben lo que se pierden. 3) Vendé la sensación, no el número: "+10% de velocidad" es aburrido; "botas relámpago" suena a algo que vale la pena comprar. 4) Poné el botón de compra al lado de la envidia: cuando un jugador pasa al lado de alguien con corona, mostrale un botón "Conseguilo". Un pass que nadie ve es solo un ajuste. Revisá tu tienda: ¿los demás jugadores pueden ver lo que compraron tus compradores? Mandale esto a un dev de Roblox. Para el checklist completo de la tienda, comentá "shop".
+
+**Qué dice / enseña:** 4 reglas de monetización de items digitales: visibilidad social del item comprado, prueba gratis de 30 s que se retira, nombrar el beneficio como sensación ("botas relámpago") y no como número ("+10%"), y ubicar el CTA de compra en el momento de envidia (al ver a otro con el item). El "checklist completo" está gateado por comentario ("SHOP"): sin contenido verificable más allá de las 4 reglas.
+
+**Herramientas/skills que menciona:** Roblox (game passes). Hashtags de Claude/Claude Code, pero no los usa en el contenido.
+
+**Cómo aplicarlo:** Las reglas 2-4 son trasladables a SaaS/ecommerce (trial que se retira, copy de beneficio emocional, upsell contextual). Va a `NUEVA:roblox-growth` (monetización) y la regla 3 a la skill `copywriting`/`cosas-para-tener-en-cuenta` (CRO y pricing). El checklist "SHOP" va a "cosas mencionadas sin contenido verificable".
+
+---
+
+### 161.
+## Arshan Adili (@arshan.adili) — https://www.instagram.com/p/DgqUsMuS4Tb/
+
+**Caption:** "Así se arreglan las esquinas de tu app."
+
+**Transcripción:** Si las esquinas de tu app se ven medio raras, este es el porqué. La esquina interior tiene que ser la esquina exterior menos el espacio entre las dos. Si ese número se acerca a cero, dejá una esquina chiquita para que no parezca un cuadrado. Chequealo con tu padding más grande y el más chico. Comentá "corners" y te mando la matemática.
+
+**Qué dice / enseña:** Regla de radios anidados: `radio_interior = radio_exterior − padding`. Si el resultado da ~0, poner un mínimo pequeño (no 0) para que no quede cuadrado. Verificarlo en el padding más grande y en el más chico del sistema. La "matemática" extra está gateada por comentario ("corners").
+
+**Herramientas/skills que menciona:** Ninguna.
+
+**Cómo aplicarlo:** Regla directa para el `CLAUDE.md` de proyectos con UI (cards dentro de cards, botones dentro de contenedores). Lo absorbe `web-app-animations` (Reglas y código listos para pegar / Qué evitar: señales de UI genérica) o la sección 7 de `vibecoding-launch-checklist` (señales de AI slop).
+
+---
+
+### 162.
+## Egor (@vasilev.yegor) — https://www.instagram.com/p/DetoueoNkIr/
+
+**Caption:** "8 pasos para un ataque de hielo jugoso."
+
+**Transcripción:** Este ataque de hielo funciona, pero no se siente nada. Así se hace jugoso en ocho pasos. Paso uno, carga: juntá magia en la mano y que explote al lanzar. Paso dos, púas: en vez de un solo carámbano, que salgan púas del piso. Paso tres, crecer: cada púa más grande cuanto más cerca está del enemigo. Paso cuatro, abanico: agregá púas más chicas a los costados, inclinadas hacia afuera. Paso cinco, romper el piso: agrietá el suelo alrededor del enemigo y levantá pedacitos. Paso seis, gran final: un racimo enorme alrededor del enemigo; flash y sacudida de cámara. Paso siete, destrozo: derretí las púas desde arriba y rompelas en esquirlas. Paso ocho, escarcha: nieve, niebla y brillitos chiquitos en el aire. Guardalo para después.
+
+**Qué dice / enseña:** Receta de "juice" en 8 capas para un efecto de ataque: anticipación (carga), multiplicar el elemento (púas), escala progresiva hacia el objetivo, elementos secundarios en abanico, reacción del entorno (grietas + debris), clímax con flash + camera shake, salida/disolución (derretir + esquirlas), y partículas ambientales residuales (nieve, niebla, sparkles). Patrón general: anticipación → acción escalonada → impacto → resolución → residuo.
+
+**Herramientas/skills que menciona:** Ninguna.
+
+**Cómo aplicarlo:** El patrón de capas (anticipación, impacto con flash/shake, disolución, partículas residuales) sirve para game dev y para motion de video/UI de celebración. Propuesta `NUEVA:game-feel-juice`; el patrón abstracto también puede citarse en `web-app-animations` (Vocabulario técnico).
+
+---
+
+### 163.
+## nib_studios (@nib_studios) — https://www.instagram.com/p/DgaXXPJuB63/
+
+**Caption:** "Este contador de plata era súper aburrido. Así que lo hice súper jugoso, un truco a la vez. 1) El número rueda en vez de saltar. 2) Hace squash & stretch con un resorte, así cada moneda aterriza. 3) Un empujoncito desde el lado de donde vino la moneda, y un mini bamboleo. 4) El ícono de moneda y el número hacen pop. 5) Un flash blanco rápido y un glow suave detrás. 6) Un brillo que barre los dígitos. 7) Las monedas vuelan desde donde las ganaste. 8) Si seguís ganando, el combo cuenta para arriba y se pone dorado. Pero no te pases: mis testers silenciaron uno de mis juegos porque cada moneda tenía su propio sonido. Ahora es un solo pop suave. (Voz en off: mi voz doblada al inglés con IA, ElevenLabs.)"
+
+**Transcripción:** Este contador de plata es súper aburrido, así que hagámoslo súper jugoso, un truco a la vez. Acá está sin nada de juice: el número directamente salta, y no está bueno. Primero, el número rueda hacia arriba en vez de saltar, y después hace squash & stretch con un resorte para que cada moneda se sienta como que aterriza de verdad. Después recibe un empujoncito desde el lado de donde vino la moneda y un mini bamboleo. Ahora el ícono de la moneda y el número hacen pop, y hay un flash blanco rápido con un glow suave detrás y un brillo que barre los dígitos. Después las monedas vuelan desde donde las ganaste y, si seguís ganando, el combo cuenta para arriba y se pone dorado. Y acá están, uno arriba del otro. Pero no te pases, porque el juice tiene que ayudar al jugador y no gritarle. Lo aprendí a las malas cuando mis testers silenciaron uno de mis juegos porque cada moneda tenía su propio sonido. Así que ahora es un solo pop suave. ¿Cuál te gusta más? Contame en los comentarios.
+
+**Qué dice / enseña:** 8 capas para animar un contador numérico: roll-up del número, squash & stretch con spring, empuje direccional desde el origen + wobble, pop de ícono y número, flash blanco + glow, shine que barre los dígitos, partículas (monedas) que vuelan desde el punto de origen, combo acumulativo que cambia a dorado. Regla de moderación: el feedback debe ayudar, no gritar; un solo sonido suave en vez de uno por cada moneda (los testers silenciaron el juego). Bonus de producción: voz doblada a inglés con ElevenLabs.
+
+**Herramientas/skills que menciona:** Godot (hashtag), ElevenLabs (doblaje de voz con IA).
+
+**Cómo aplicarlo:** Directamente aplicable a contadores de UI web/app (saldo, puntos, stats, checkout): roll-up + spring + pop + shine, y no sonorizar cada incremento. Va a `web-app-animations` (Micro-interacciones) y a `NUEVA:game-feel-juice`. El doblaje con ElevenLabs a `cosas-para-tener-en-cuenta` (Workflow de video).
+
+---
+
+### 164.
+## Egor (@vasilev.yegor) — https://www.instagram.com/p/Deo9lu7tzCT/
+
+**Caption:** "7 pasos para una apertura de cofre jugosa ✨"
+
+**Transcripción:** Este cofre funciona, pero no se siente nada. Así se hace jugoso en siete pasos. Paso uno, bamboleo y squash: sacudilo cada vez más rápido y después aplastalo. Paso dos, stretch: que salte alto como un resorte y vuelva. Paso tres, golpe: abrí la tapa de un golpe, congelá unos frames y sacudí la cámara. Paso cuatro, luz: iluminá el oro desde adentro con rayos que giran lento. Paso cinco, onda expansiva: un anillo de luz que sale disparado en el golpe. Paso seis, estrellas: tirá estrellas grandes que explotan como burbujas. Paso siete, polvo mágico: chispitas que siguen flotando hacia arriba. Guardalo para después.
+
+**Qué dice / enseña:** Receta de 7 capas para un reveal/recompensa: anticipación con wobble acelerado + squash, stretch con rebote, impacto con hit-stop (congelar unos frames) + camera shake, luz interior con rayos girando lento, shockwave de luz en el impacto, estrellas que hacen pop, partículas residuales flotando. Mismo patrón que el ataque de hielo: anticipación → impacto (freeze + shake) → resolución → residuo.
+
+**Herramientas/skills que menciona:** Ninguna.
+
+**Cómo aplicarlo:** Plantilla para cualquier "momento de recompensa" (unboxing en un reel de producto, pantalla de compra exitosa, logro desbloqueado en una app). Va a `NUEVA:game-feel-juice` y como patrón de "success state" a `web-app-animations`.
+
+---
+
+### 165.
+## Oksitaine (@oksitaine) — https://www.instagram.com/p/DfvPKxUy7Lc/
+
+**Caption:** "El algoritmo de Roblox explicado: 8 señales oficiales. Qué mete tu juego en 'Recomendado para vos'. La plata no está en el grupo principal."
+
+**Transcripción:** ¿Cuál es la diferencia entre estos dos juegos de Roblox? Este hace millones de Robux; este hace dos. La diferencia: esta fila en la home de Roblox, "Recomendado para vos". Es el santo grial. ¿Por qué Roblox pone un juego acá y no el otro? Usa ocho señales clave para decidir; son oficiales y públicas. Primero, por qué importa tanto esta fila: Roblox dice que más del 90% de su tráfico pasa por la home. Podés comprar jugadores con ads, pero el día que dejás de pagar dejan de venir. Esta fila te manda jugadores nuevos gratis todos los días. Roblox divide las ocho en dos grupos: importantes y más importantes. De menos a más importante. 8) Gasto en Robux: tres jugadores entran, dos compran un game pass, Roblox toma el promedio, 100 Robux por jugador; el que no gasta también cuenta. 7) Días de gasto: no cuánto, sino en cuántos días gastan. Una compra grande es un día; una chica en tres días son tres. Así que vendé algo que se compre de nuevo. 6) Sesiones de juego reales: un misclick no cuenta, entrar y salir enseguida tampoco; solo suma quien realmente juega. Un thumbnail mentiroso te da clics, no sesiones. 5) Amigos: en cuántos días un jugador vuelve con un amigo. Unirse a un amigo cuenta, una invitación cuenta, un servidor privado cuenta. Así que hacé tu juego mejor con amigos. Fijate que la plata no está en el grupo principal. Esto sí: 4) Cuánto tiempo juegan, pero solo cuentan 60 minutos por día; 10 horas de AFK farming cuentan igual que una hora de juego. 3) ¿Vuelven? Roblox cuenta los días que juegan: día uno, la primera semana, hasta el día 28. Dales una razón para volver mañana. 2) ¿Se van enseguida? Irse en menos de un minuto cuenta en contra; en menos de tres minutos también. La diversión tiene que empezar en los primeros segundos. Y número 1: de los jugadores que ven tu juego acá, ¿cuántos lo juegan? Eso es tu thumbnail y tu título. Sin thumbnail personalizado, Roblox directamente no te recomienda. Ahora, lo que nadie te dice: Roblox solo cuenta a los jugadores que te encontraron en la home. Los de tus ads, de búsqueda, de TikTok, no cuentan; solo hacen que Roblox pruebe tu juego antes. Y todo son promedios por jugador, no totales, así que un juego chico que los jugadores aman le puede ganar a un gigante. Resumen: clic, quedarse, volver, jugar, amigos, sesiones reales, días de gasto, Robux. Roblox lo dice: la meta son juegos a los que los jugadores vuelven. La plata ni siquiera está en el grupo principal. Acordate: tus jugadores no son máquinas de Robux. Hacé un juego bueno, uno que quisieras que juegue tu hermanito. Los Robux vienen después. Seguime para el próximo.
+
+**Qué dice / enseña:** Las 8 señales oficiales de "Recommended for You" en Roblox (>90% del tráfico pasa por la home), de menor a mayor peso: 8) Robux gastados promedio por jugador; 7) cantidad de días con gasto (vender consumibles recurrentes); 6) sesiones reales (thumbnail engañoso = clics sin sesiones); 5) días en que vuelven con amigos (join, invite, server privado); 4) tiempo jugado, tope 60 min/día (AFK no suma); 3) retención por días hasta D28; 2) abandono en <1 min y <3 min penaliza (la diversión empieza en segundos); 1) CTR desde la home = thumbnail + título (sin thumbnail custom no te recomienda). Solo cuentan jugadores que vienen de la home; ads/búsqueda/TikTok solo aceleran que Roblox te pruebe. Todo es promedio por jugador, así que un juego chico puede ganarle a uno grande.
+
+**Herramientas/skills que menciona:** Roblox (home / Recommended for You).
+
+**Cómo aplicarlo:** Base para `NUEVA:roblox-growth` (algoritmo). La lógica general (CTR del thumbnail → retención temprana → recurrencia → social, por encima de monetización) es análoga a cómo rankean los reels; se puede citar en `reel-script-writer` como paralelo, pero sin mezclar datos de Roblox.
+
+---
+
+### 166.
+## Arshan Adili — https://www.instagram.com/p/Dgp_nxgSOdu/
+
+**Caption:** Así es como mejorás los botones de tu app. #app #startup #vibecoding
+
+**Transcripción:** Podés darte cuenta de qué tan buena es una app con solo tocar un botón. Se convierte en un spinner, después en un check. Mantené presionado para confirmar, y se va llenando mientras lo mantenés. Deslizá para confirmar. Tiembla cuando el código es incorrecto. Un corazón que hace "pop" con una vibracioncita. Crece hasta convertirse en la siguiente pantalla. Enviar muestra "copiado" un segundo y después vuelve. Un botón gris que te dice por qué está gris. Un botón "+" que abre tres acciones. Un switch que se desliza con un pequeño rebote. Un botón de liquid glass. Comentá "button" y te mando los 11.
+
+**Qué dice / enseña:** Catálogo de 12 micro-interacciones de botón que hacen que una app se sienta de calidad: (1) botón → spinner → check (estado de carga y éxito en el mismo botón); (2) hold-to-confirm con relleno progresivo mientras se mantiene apretado; (3) slide-to-confirm; (4) shake cuando el código/input es incorrecto; (5) corazón/like con "pop" + háptico; (6) botón que crece y se transforma en la pantalla siguiente; (7) feedback temporal "Copiado" ~1 s y vuelve al estado original; (8) botón deshabilitado que explica por qué está deshabilitado; (9) botón "+" que despliega 3 acciones; (10) switch con rebote al deslizarse; (11) botón liquid glass. El CTA "comentá button y te mando los 11" es contenido gateado (el código/prompt no está en el reel), pero la lista en sí sí está completa en la transcripción.
+
+**Herramientas/skills que menciona:** Ninguna (liquid glass como estilo visual).
+
+**Cómo aplicarlo:** Usarlo como checklist al pulir botones de cualquier app/web: por cada acción importante elegir qué patrón aplica (confirmación destructiva → hold o slide; acción async → spinner→check; error → shake; disabled → tooltip con motivo). Lo absorbe `web-app-animations` (sección de micro-interacciones). El "te mando los 11" va a "cosas mencionadas sin contenido verificable".
+
+---
+
+### 167.
+## Nuhu Shaik — https://www.instagram.com/p/DgldUROJEqq/
+
+**Caption:** Comentá APP y te mando una guía gratis.
+
+**Transcripción:** No diseñes una barra de navegación custom: la nativa tiene la mejor UX. También usá el botón de navegación nativo para que puedas deslizar desde el borde para volver atrás. Los pop-ups están pasados de moda: usá un sheet que sube desde abajo. Reemplazá los dropdowns baratos por un menú que aparece desde el botón. Juntá las cards en una lista agrupada para que quede más compacto. Cambiá los emojis y los íconos por una librería de íconos premium. Seguime, comentá "app" y te mando un prompt para arreglar todo esto.
+
+**Qué dice / enseña:** 6 arreglos de UI para apps mobile (hechas con IA): (1) usar la nav bar nativa en vez de una custom; (2) usar el botón de back nativo para conservar el gesto de swipe desde el borde; (3) reemplazar modales/pop-ups centrados por bottom sheets; (4) reemplazar dropdowns por menús contextuales que salen del propio botón; (5) unificar cards sueltas en una lista agrupada (grouped list) más compacta; (6) reemplazar emojis/íconos genéricos por una librería de íconos premium. El prompt que "arregla todo" está gateado por comentario.
+
+**Herramientas/skills que menciona:** Ninguna concreta (no nombra la librería de íconos).
+
+**Cómo aplicarlo:** Al revisar una app mobile vibecoded, pasar estos 6 puntos como parte del pulido anti-"AI slop". Lo absorbe `vibecoding-launch-checklist` (sección 7, pulido de UX). El prompt gateado va a "cosas mencionadas sin contenido verificable".
+
+---
+
+### 168.
+## Nathan Peterson — https://www.instagram.com/p/DgioIYSTzY1/
+
+**Caption:** Guardalo para después. Búsqueda de productos. #ecommerce #dropshipping #onlinebusiness
+
+**Transcripción:** Una de las formas más fáciles de hacer research de producto en 2026 es ir a ChatGPT o a Claude y pedirle una lista de keywords para distintos problemas y deseos. Agarrás esa lista que te da, la metés en la biblioteca de anuncios de Facebook y hacés el research. Pedís keywords tipo "dolor de rodilla" o "skincare", cosas así. ChatGPT te va a tirar entre 50 y 100 keywords. Las buscás en la biblioteca de anuncios de Facebook, ves qué tipo de anuncios están corriendo y listo, te garantizo que vas a encontrar un ganador.
+
+**Qué dice / enseña:** Workflow de product research para ecommerce/dropshipping: (1) pedirle a ChatGPT o Claude 50–100 keywords de problemas y deseos de un nicho (ej. "dolor de rodilla", "skincare"); (2) buscar cada keyword en la Meta/Facebook Ad Library; (3) mirar qué anuncios/productos están corriendo para detectar ganadores. El "te garantizo un ganador" es claim del autor, no dato.
+
+**Herramientas/skills que menciona:** ChatGPT, Claude, Facebook Ad Library.
+
+**Cómo aplicarlo:** Para buscar producto o ángulos de un nicho nuevo: generar la lista de keywords de dolor/deseo con Claude y recorrerla en Ad Library (se puede automatizar con Claude in Chrome). Lo absorbe `cosas-para-tener-en-cuenta` (Estrategia / negocio); también sirve como complemento del paso 7 de `nueva-marca` (búsquedas de Ad Library).
+
+---
+
+### 169.
+## Colton Dean — https://www.instagram.com/p/DgfgxkKAcU7/
+
+**Caption:** Comentá "prompt" para recibir la línea de instalación para copiar y pegar. (Foto de Dario: TechCrunch, CC BY 2.0.)
+
+**Transcripción:** Quiero que te hagas esta pregunta: ¿de verdad revisás el trabajo que hacés de principio a fin? No, no lo hago. Claro, porque lo hiciste vos. Entonces, ¿por qué lo revisarías completo? Pequeño spoiler: esto es exactamente lo que hace Claude Code. Y no digo que Claude no revise su trabajo para nada; digo que es el mismo Claude el que revisa su propio trabajo. Así que acá va cómo arreglarlo para que Claude no te sabotee. Hay un repo gratis y open source que se llama Goldfish Elephant Model. Es de Google mismo. Lo que hace es dividir el trabajo en dos. El elefante es el Claude que conoce todo tu proyecto. Los goldfish (peces dorados) son revisores frescos que nunca vieron tu chat, así que lo leen completamente en frío y señalan los agujeros. Lo vengo usando en cada chat y te digo que es imprescindible. En el mundo de los hackeos de ciberseguridad y todo eso, esto es lo más importante. Si querés una línea que literalmente puedas copiar, pegar y mandarle a Claude para que te instale todo, comentá la palabra "prompt" en este video.
+
+**Qué dice / enseña:** El problema: el mismo agente que escribió el código lo revisa con el sesgo de su propio contexto. La solución propuesta: separar roles, un agente "elefante" con todo el contexto del proyecto que construye, y revisores "goldfish" sin memoria del chat que leen el resultado en frío y marcan huecos (especialmente de seguridad). El autor dice que es un repo open source "de Google" llamado Goldfish Elephant Model; no da URL ni se puede verificar desde el reel. La línea de instalación está gateada por comentario.
+
+**Herramientas/skills que menciona:** Claude Code; repo "Goldfish Elephant Model" (atribuido a Google, sin verificar).
+
+**Cómo aplicarlo:** El principio se aplica sin el repo: después de que Claude construye algo, lanzar un subagente nuevo (sin el historial) con solo el diff/código y pedirle review. Es lo mismo que hacen `code-review` / `security-review` o un reviewer de savvy-flow. Lo absorbe `cosas-para-tener-en-cuenta` (Tips de prompting/configuración de agentes); el repo y la línea gateada van a "cosas mencionadas sin contenido verificable" (verificar que el repo exista y quién lo publica antes de instalar nada, ver sección 10 de `vibecoding-launch-checklist`).
+
+---
+
+### 170.
+## Tonyshev | Vídeos con IA — https://www.instagram.com/p/DgfCrx2vwc0/
+
+**Caption:** ¿Tenés un celular viejo muerto de risa en un cajón? Ponelo a laburar. PhoneBox es una app gratuita que lo convierte en un panel para tu computadora: lo conectás por USB o wifi y ves temperatura, memoria y gráfica; si un programa se cuelga lo cerrás con un toque; de noche hace de reloj. Si usás Claude Code, te avisa cuando termina una tarea y le das o le negás permiso desde el celular con "Allow" o "Deny" (se activa en los ajustes). Tiene 148 widgets, es de código abierto, funciona con Windows, Mac y Linux y con Android 5 o superior; para iPhone solo hay una versión experimental. Y si se lo pedís, Claude te lo puede instalar.
+
+**Transcripción:** Tu celular viejo lleva tres años durmiendo en un cajón, y hoy empieza a trabajar. ¿A trabajar? Si la batería ya no dura nada. Ni falta que hace: está siempre enchufado por cable a la compu. Primer laburo: vigilante. Temperatura, memoria, placa de video, todo en su pantalla en tiempo real. O sea que en plena partida ya no abro el administrador de tareas. Segundo: patovica. Se cuelga un programa, un toque y a la calle. Y tercero, mi asistente: termino una tarea y suena. Si necesita tu sí, apretás "permitir" en el celular y el teclado ni lo tocás. ¿Y de noche? Turno noche: baja el brillo y hace de reloj en tu escritorio. ¿Y cuánto cobra? Cero. La app se llama PhoneBox. Gratis, de código abierto y con casi 150 widgets. Es para Android; en iPhone por ahora no. Decímelo y te la instalo yo. ¿Tres años en un cajón? Perdoná, colega. El video del turno noche de Claude está en mi perfil. Seguime.
+
+**Qué dice / enseña:** PhoneBox: app gratuita y open source que convierte un Android viejo (5+) en panel secundario de la compu (Windows/Mac/Linux, por USB o wifi): monitoreo de temperatura/RAM/GPU, matar procesos colgados con un toque, reloj nocturno, 148 widgets. Integración con Claude Code: notifica cuando termina una tarea y permite aprobar/denegar permisos ("Allow"/"Deny") desde el celular; se activa en los ajustes. iPhone solo versión experimental.
+
+**Herramientas/skills que menciona:** PhoneBox, Claude Code.
+
+**Cómo aplicarlo:** Opcional para tener un "control remoto" de sesiones largas de Claude Code sin estar en el teclado. Ojo: aprobar permisos desde un dispositivo aparte sigue siendo aprobar permisos; revisar qué se aprueba. Antes de instalarla, chequear repo/autor (sección 10 de `vibecoding-launch-checklist`). Lo absorbe `cosas-para-tener-en-cuenta` (Tips de agentes / herramientas).
+
+---
+
+### 171.
+## Nathan Perdriau — https://www.instagram.com/p/DghcbNeg-rr/
+
+**Caption:** Tu página de producto no necesita más "hacks", necesita sacar dudas. Lo que realmente mueve la conversión en una PDP (según datos reales): S (innegociable): página rápida, prueba social que coincida con lo que promete el ad. A (básicos de alto impacto): imágenes de calidad que muestren resultados, casos de uso y beneficios; sección de FAQ; reviews con fotos (ordenadas automáticamente arriba). B (suman, no son la base): video demos, copy de beneficios, bundles (suben el AOV, pero cuidá que el CAC no suba). C (con cuidado): escasez/urgencia, funciona pero puede abaratar la marca. D (sobrevalorado): sticky add to cart. E (lo mínimo esperable): garantías/reversión de riesgo. Playbook: (1) página en menos de 2 s, (2) alinear mensaje ad → PDP, (3) prueba social arriba del fold, (4) mostrar el producto en acción (imágenes > palabras), (5) sacar cada objeción con FAQ + reviews. La mayoría optimiza para clicks; las mejores marcas optimizan para que les crean.
+
+**Transcripción:** Velocidad de carga rápida: necesidad, tier S. Prueba social: tier S; creo que tenés que construir confianza en la landing y tener congruencia con la creatividad, y una de las formas de hacerlo es con prueba social. Imágenes de alta calidad: tier A, asumiendo que las imágenes muestran las propuestas de valor y están pensadas en el carrusel. Sección de preguntas frecuentes: obligatoria, todos deberían tenerla, tier A. Reviews con fotos: tier A; las reviews siempre deberían tener fotos y tendrías que ordenarlas automáticamente con las de imagen arriba. Video demo: algo muy bueno, probablemente tier B; obviamente depende del producto. Copy orientado a beneficios: mejor que el orientado a features, también tier B. Garantía o reversión de riesgo: creo que hacen falta pero se dan por sentadas, así que la pongo en tier E, porque quién no tiene garantía. Sticky add to cart: no creo que sea tan incremental como la gente piensa, tier D. Bundles en la PDP: ayudan al ticket promedio siempre que el CAC no se infle, tier B. Señales de urgencia o escasez: no hay duda de que en psicología humana la escasez pesa mucho, pero el trade-off con el branding es difícil, así que la pongo acá (C), porque para la mayoría no es lo que define.
+
+**Qué dice / enseña:** Tier list de elementos de PDP por impacto en conversión: S = velocidad de carga (objetivo < 2 s) y prueba social congruente con el ad; A = imágenes que muestran propuesta de valor/uso/resultados en el carrusel, FAQ, reviews con fotos ordenadas arriba automáticamente; B = video demo (según producto), copy de beneficios, bundles (mientras el CAC no se infle); C = urgencia/escasez (riesgo de abaratar marca); D = sticky add to cart; E = garantía (necesaria pero ya esperada, no diferencia). Playbook de 5 pasos en el caption. Nota: su D para sticky ATC choca con el reel de Flix Ecom de este mismo lote (4% → 7% al agregarlo) — dato anecdótico vs opinión, testear.
+
+**Herramientas/skills que menciona:** Ninguna.
+
+**Cómo aplicarlo:** Usarlo como orden de prioridad al auditar o armar una PDP de Shopify de un cliente: primero velocidad y prueba social alineada al ad, después imágenes/FAQ/reviews con foto. Complementa el ranking de CRO que ya hay en `cosas-para-tener-en-cuenta` (CRO y pricing de e-commerce); junto con los otros 2 reels de Shopify de este lote justifica una skill `NUEVA:shopify-cro`.
+
+---
+
+### 172.
+## Flix Ecom — https://www.instagram.com/p/DggO7C_Jqmb/
+
+**Caption:** El 4° es el más importante. #ecommerce #viral #dropshipping
+
+**Transcripción:** Cinco cosas que a muchos usuarios de Shopify les faltan. Número uno: tener los emails por defecto. Si querés que tu marca transmita confianza necesitás tus propios emails, así que andá a Configuración, Emails, copiá el código, pegáselo a Claude y decile que lo mejore. Segundo: no usar sticky add to cart. A mí también me pasó, y cuando agregué el sticky add to cart pasé de 4% a 7% de tasa de conversión. Tercero: no usar apps que te permiten hacer varias cosas en una, por ejemplo Moon Bundles, que es gratis, todo en una app; yo usaba apps gratis y pagaba apps por separado [nombre ininteligible en el audio], y cuando me pasé a Moon Bundles pago una sola. Cuarto: tener "Powered by Shopify" al pie de la página. De nuevo, si querés un sitio confiable tenés que sacar eso de abajo.
+
+**Qué dice / enseña:** Ajustes de confianza/conversión en Shopify: (1) personalizar las plantillas de email de notificación: Configuración → Notificaciones/Emails, copiar el código HTML de la plantilla, pegárselo a Claude y pedirle que lo mejore con la marca; (2) agregar sticky add to cart (dato del autor: conversión 4% → 7%); (3) consolidar apps en una sola multifunción (menciona Moon Bundles, gratis) para pagar menos y cargar menos scripts; (4) quitar "Powered by Shopify" del footer. Promete 5 pero la transcripción solo llega a 4 (el reel se corta).
+
+**Herramientas/skills que menciona:** Shopify, Claude, Moon Bundles.
+
+**Cómo aplicarlo:** Checklist rápido para cualquier tienda Shopify nueva: emails de notificación rediseñados con Claude, quitar "Powered by Shopify", sticky ATC (testear, contradice el tier D de Nathan Perdriau), menos apps. Va a `NUEVA:shopify-cro` (o, si no se crea, a CRO de `cosas-para-tener-en-cuenta`).
+
+---
+
+### 173.
+## Nathan Perdriau — https://www.instagram.com/p/Dge3mUnBsNt/
+
+**Caption:** 7 configuraciones de Shopify que están matando tu tasa de conversión sin que te des cuenta. La mayoría de las marcas ni sabe que están activadas. Arreglalas antes de meter más tráfico. (1) Botones de checkout dinámico: se saltean el carrito y perdés upsells, order bumps y tracking limpio; desactivalos si te importa el AOV. (2) Campos del checkout: cada campo extra baja la conversión; sacá nombre de empresa, línea de depto (si no hace falta) y todo lo no esencial. (3) Auto-fulfillment: auto-archivar o auto-cumplir órdenes genera caos en reembolsos, devoluciones y soporte; apagalo salvo que hayas armado el flujo alrededor. (4) Velocidad: 15 apps = 15 scripts = sitio lento; si carga en más de 4 s perdés compradores mobile antes de la PDP. (5) Tarifas de envío: umbral de envío gratis muy alto → abandonan; muy bajo → te comés el margen; definilo con la distribución del AOV, no a ojo. (6) Cuentas de cliente: forzar crear cuenta mata a los compradores nuevos; ponelo opcional o solo post-compra. (7) Píxel duplicado: si Shopify y una app de terceros disparan el evento de compra, tu ROAS está inflado y escalás con eficiencia falsa. Conclusión: la mayoría de los problemas de conversión no son de tráfico, son de configuración. Arreglá Shopify primero, después escalá ads.
+
+**Transcripción:** Estas son siete configuraciones de Shopify que te están matando la tasa de conversión ahora mismo, y la mayoría de las marcas ni se da cuenta de que están activadas. La número seis es la más fácil de arreglar y la que más rinde. Número uno: botones de checkout dinámico. Andá a Configuración del tema, Carrito, y fijate si están activados los botones de checkout dinámico; se saltean la página de carrito por completo y te rompen el flujo de upsell y el tracking. Número dos: tu formulario de checkout. Andá a Configuración, Checkout, y mirá cuántos campos estás pidiendo realmente. Cada campo extra baja la conversión, así que sacá nombre de empresa, línea de departamento, todo lo que no sea esencial. Número tres: auto-fulfillment. Andá a Configuración, Checkout, Procesamiento automático, y asegurate de no estar auto-archivando ni auto-cumpliendo órdenes; eso termina generando problemas con devoluciones, reembolsos y los flujos de atención al cliente. Número cuatro: velocidad de página. Andá a Tienda online, Temas, y revisá el puntaje de velocidad del tema. Si instalaste unas 15 apps que inyectan JavaScript cada una, tu página probablemente tarda más de cuatro segundos y estás perdiendo compradores mobile antes de que vean el producto. Número cinco: tarifas de envío. Andá a Configuración, Envíos, y revisá tus tarifas. Si el umbral de envío gratis es demasiado alto, los clientes abandonan el carrito porque no les queda a mano; si es demasiado bajo, te comés el margen. Así que comparalo con tu ticket promedio, más específicamente con la curva de distribución del ticket promedio. Número seis: cuentas de cliente. Si forzás la creación de cuenta antes del checkout, matás el checkout como invitado y probablemente perdés compradores primerizos. Asegurate de ponerlo en opcional o cuentas solo en el estado del pedido. Y el número siete no está en Shopify: está en tu Meta Ads Manager. Andá a Events Manager, Data Sources, y fijate si tu píxel está mandando eventos de compra duplicados. Si la integración nativa de Shopify y una app de terceros están disparando los dos, tu ROAS reportado es el doble del real y estás escalando con datos malos.
+
+**Qué dice / enseña:** Auditoría de 7 settings con rutas exactas: (1) Tema → Carrito → desactivar botones de checkout dinámico (protege upsells/order bumps/tracking); (2) Configuración → Checkout → quitar campos no esenciales (empresa, depto); (3) Configuración → Checkout → Procesamiento automático → no auto-archivar ni auto-cumplir; (4) Tienda online → Temas → puntaje de velocidad; muchas apps con JS → > 4 s → se pierde mobile; (5) Configuración → Envíos → umbral de envío gratis según la distribución del AOV; (6) cuentas de cliente opcionales o solo en estado del pedido (la más fácil y de más impacto según él); (7) Meta Events Manager → Data Sources → chequear eventos Purchase duplicados (Shopify nativo + app de terceros = ROAS reportado el doble).
+
+**Herramientas/skills que menciona:** Shopify, Meta Ads Manager / Events Manager.
+
+**Cómo aplicarlo:** Correr estos 7 checks al tomar cualquier tienda Shopify nueva, antes de lanzar o escalar ads; el #7 es crítico para no tomar decisiones con ROAS inflado. Base de `NUEVA:shopify-cro`; el #7 también podría ir a la parte de tracking de `nueva-marca` al relevar una tienda.
+
+---
+
+### 174.
+## Ariakit — https://www.instagram.com/p/DgQdaYhCFeA/
+
+**Caption:** Vos (y Claude) vienen estilando mal los botones pill desde siempre. Aviso: este es MUY nerd. Los extremos redondeados le roban espacio al texto y descentran el ícono. Este es el CSS que arregla las dos cosas, con un poco de π. Activá el sonido para el desglose completo de diseño de UI.
+
+**Transcripción:** Claude te viene estilando mal las pills. Esta está bien, y hizo falta un poco de pi para llegar. Rebobinemos. Esta es la pill de siempre: medio em de padding arriba, un em a los costados, pero el ícono queda descentrado en su extremo redondo. Y la curva se come las esquinas, así que el texto parece más cerca del borde que su padding: 12 píxeles, no 16. Primero, el ícono: un margen negativo lo mete dentro del padding, y ahora es concéntrico, mismo espacio alrededor. Ahora el texto: la curva corta estas dos esquinas. Repartilas sobre la altura y te da (1 − π/4) del radio. Para una pill completa, el radio es la mitad de la altura. Sumá esa franja al extremo del texto, y se rompe: la cuenta da 999 píxeles. Usá el radio real en su lugar, y ahí está: 16. Es solo matemática, así que se sostiene. Cambiá el padding o el radio, y el espacio sigue bien. Pero mové el ícono al otro extremo y se rompen los dos lados. Esos márgenes solo conocen inicio y fin, así que cada parte declara su propio espacio en el borde, y después dos reglas se lo dan al primer hijo y al último. Ahora funciona de cualquier forma: sin ícono, solo ícono, o de vuelta donde empezó.
+
+**Qué dice / enseña:** Corrección óptica de botones pill en CSS: (1) con padding típico (0.5em vertical, 1em horizontal) el ícono queda descentrado en el extremo redondo y el texto se ve a ~12 px del borde en vez de 16 px; (2) al ícono darle margen negativo para que quede concéntrico con la curva (mismo espacio alrededor); (3) al texto sumarle en el extremo una franja de (1 − π/4) × radio, que compensa el área que la curva le come a las esquinas; usar el radio real (mitad de la altura), no `border-radius: 999px`, porque la cuenta con 999 da un valor absurdo; (4) para que funcione con el ícono en cualquier lado (o sin ícono / solo ícono), que cada parte declare su espacio de borde y dos reglas lo apliquen a `:first-child` y `:last-child`. El CSS exacto se ve en pantalla, no está en la transcripción.
+
+**Herramientas/skills que menciona:** CSS; Claude (como el que lo hace mal por defecto); Ariakit (la librería del autor).
+
+**Cómo aplicarlo:** Al pulir componentes de botón/badge/chip, pedirle a Claude explícitamente: ícono concéntrico con margen negativo y compensación (1 − π/4)·r en el extremo de texto, usando el radio real. Lo absorbe `vibecoding-launch-checklist` (sección 7, detalles de UI que Claude hace mal por defecto); el CSS literal habría que sacarlo del video/blog de Ariakit.
+
+---
+
+### 175.
+## Marcos Dionel — https://www.instagram.com/p/DgdeL-Wkh3A/
+
+**Caption:** Tu app hecha con Claude puede ser hackeada de 20 formas. Antes de lanzarla, fijate cuántas tiene la tuya. Comentá SEGURIDAD y te mando una lista con lo básico de seguridad que tiene que tener.
+
+**Transcripción:** Tu aplicación hecha con Claude puede ser hackeada de estas 20 formas: no ocultar el archivo de variables de entorno; APIs expuestas en el navegador; RLS desactivado; endpoints sin rate limit; permisos que solo se validan del lado del front; consultas SQL mal armadas; formularios sin validación en el servidor; cambiar un ID y ver datos de otro usuario; el panel de admin sin protección de rol; contraseñas guardadas sin hashear; login con intentos infinitos; sesiones que no vencen nunca; el CORS abierto a cualquier dirección; errores que muestran información de más; permitir la subida de cualquier tipo de archivo; dependencias desactualizadas; webhooks de pago sin verificar la firma; precios que no se validan del lado del servidor; inyección de código SQL; y la base de datos expuesta a todo internet. Comentá la palabra "seguridad" y te mando una guía con todo lo básico de seguridad que tenés que tener en tu aplicación hecha con Claude.
+
+**Qué dice / enseña:** Lista de 20 vulnerabilidades típicas de apps vibecoded: .env expuesto; API keys en el navegador; RLS apagado; endpoints sin rate limit; permisos solo en frontend; SQL mal armado / SQL injection; formularios sin validación server-side; IDOR (cambiar un ID y ver datos ajenos); admin sin control de rol; contraseñas sin hash; login sin límite de intentos; sesiones sin expiración; CORS abierto; mensajes de error que filtran información; upload de cualquier tipo de archivo; dependencias desactualizadas; webhooks de pago sin verificar firma; precios no validados en el servidor; base de datos expuesta a internet. La mayoría ya está en el checklist; las que suman son: verificación de firma de webhooks de pago, validar el precio en el servidor (nunca confiar en el precio que manda el cliente), restringir tipos/tamaños de archivo en uploads, errores sin stack traces/info interna, dependencias actualizadas, sesiones con expiración, DB no accesible públicamente, hash de contraseñas. La guía prometida está gateada por comentario.
+
+**Herramientas/skills que menciona:** Claude; RLS (Supabase implícito).
+
+**Cómo aplicarlo:** Completar `vibecoding-launch-checklist` con los ítems que faltan (secciones 1, 2 y 3) y usar la lista de 20 como "¿cuántas tiene la tuya?" rápido antes de lanzar. La guía gateada va a "cosas mencionadas sin contenido verificable".
+
+---
+
+### 176.
+## Charles Liu (charles.unemployed) — https://www.instagram.com/p/Dgdf7OCBXHL/
+
+**Caption:** ¿Cuál le vas a robar para tu portfolio? Comentá "PORTFOLIOS" y te mando los links de todos los sitios. Inspiración: @viktoroddy, @mr.black.studio, Brice Deguigne, Damir Sokolovsky, aron y The Layout District.
+
+**Transcripción:** Dot Matrix Reveal: el hero arranca como una grilla de puntos brillantes y después se enfoca hasta mostrar el producto real. Liquid Distortion: el cursor arrastra la foto como si fuera líquido y después vuelve a su lugar. Particle Morph: cada proyecto es una escultura de partículas que estallan y se rearman a medida que scrolleás. Record Wall: al pasar el mouse, un disco sale del estante y al hacer clic el vinilo se desliza fuera de la tapa. Rift Transition: al scrollear, la sección colapsa en grietas finas de píxeles que se abren hacia la siguiente. Floral Scramble: las flores están delante y detrás del titular y se dispersan alejándose del cursor. Grid Collage: un retrato se corta en una grilla de tiles que se dan vuelta mostrando otros diseños. Book Flip: al pasar el mouse, un libro sale del estante y al hacer clic se abre en una página completa. Warped Grid: es solo una grilla wireframe que se curva como un pozo de gravedad y late detrás del hero. Y por último, Walkthrough Zoom: la cámara vuela a través de la ventana hacia adentro de la casa y cada botón te lleva al siguiente cuarto. Todos usan un principio de diseño llamado manipulación directa, que básicamente significa que la página se mueve cuando vos te movés. Comentá "portfolios" y te mando los links de todos los sitios.
+
+**Qué dice / enseña:** Catálogo de 10 efectos hero/transición para portfolios: Dot Matrix Reveal, Liquid Distortion (cursor), Particle Morph (scroll), Record Wall (hover + clic), Rift Transition (entre secciones), Floral Scramble (elementos que huyen del cursor, en capas delante/detrás del titular), Grid Collage (tiles que flipean), Book Flip, Warped Grid (wireframe tipo pozo de gravedad detrás del hero) y Walkthrough Zoom (cámara que entra por una ventana, cada botón = siguiente cuarto). Principio común: "manipulación directa" — la página reacciona al movimiento del usuario. Los links a los sitios están gateados por comentario (sin contenido verificable).
+
+**Herramientas/skills que menciona:** Ninguna herramienta; referentes: @viktoroddy, @mr.black.studio, Brice Deguigne, Damir Sokolovsky, aron, The Layout District.
+
+**Cómo aplicarlo:** Usar el catálogo como menú de efectos para un hero o portfolio; pedirle a Claude que implemente uno nombrándolo y describiendo el comportamiento. Lo absorbe `web-app-animations` (catálogo de efectos citados + principio de manipulación directa). Los links de los sitios van a "cosas mencionadas sin contenido verificable".
+
+---
+
+### 177.
+## Aron Atli Gunnarsson (aronatlii) — https://www.instagram.com/p/DgdCTTTAqf-/
+
+**Caption:** Copiá esto en Claude antes de que alguien le haga estas preguntas a tu app: "Actuá como revisor de seguridad y recorré todo este codebase. Para cada punto, mostrame el archivo y arreglalo: 1. ¿Está activado row level security en cada tabla? Mostrame qué puede leer y escribir un usuario deslogueado con la clave pública. 2. ¿Hay claves secretas o tokens en el frontend, el bundle de la app o el historial de git? Movelos al servidor y decime cuáles rotar. 3. ¿Puede un usuario setear su propio rol, plan, créditos o precio a través de un request? Aceptá solo los campos que el usuario puede cambiar. 4. ¿Los precios y totales se calculan en el servidor, nunca tomados del cliente? 5. ¿El login, el reset de contraseña y cada endpoint de IA o de API paga requieren auth y tienen rate limits y un tope de gasto? 6. ¿La suscripción se verifica en el servidor para cada feature paga, no solo en la app?"
+
+**Transcripción:** ¿Y si abro tu app, copio la clave de tu base de datos que está en tu código y pido todos los usuarios que tenés? ¿Y si hago clic en inspeccionar y busco en tu código la palabra "secret"? ¿Y si edito mi perfil y pongo mi rol en admin? ¿Y si cambio el precio del checkout de $49 a $1? ¿Y si llamo a tu feature de IA en loop toda la noche a tu cuenta? ¿Y si cancelo mi suscripción pero sigo usando tu app? Si armaste tu app con IA y no sabés la respuesta a las siete, copiá el prompt de mi caption en Claude antes de lanzar.
+
+**Qué dice / enseña:** Prompt de auditoría de seguridad de 6 puntos para apps vibecoded, cada uno con un ataque concreto: (1) RLS en todas las tablas + qué ve un usuario deslogueado con la clave pública; (2) secretos en frontend/bundle/historial de git → mover al server y rotar; (3) mass assignment: el usuario no puede setear rol/plan/créditos/precio, whitelist de campos editables; (4) precios y totales calculados en el server ($49 → $1); (5) auth + rate limit + tope de gasto en login, reset de password y endpoints de IA/API paga; (6) suscripción verificada server-side en cada feature paga (cancelar y seguir usando). Pide que para cada punto muestre el archivo y lo arregle.
+
+**Herramientas/skills que menciona:** Claude (prompt en el caption); row level security (Supabase-style), git history.
+
+**Cómo aplicarlo:** Pegar el prompt tal cual en Claude Code antes de lanzar cualquier app. Lo absorbe `vibecoding-launch-checklist` (como prompt de auditoría listo para pegar y para completar ítems: mass assignment, tope de gasto en IA, chequeo de suscripción server-side, secretos en historial de git).
+
+---
+
+### 178.
+## Nuhu Shaik (nuhushaik) — https://www.instagram.com/p/Dgbui4OxMT0/
+
+**Caption:** Comentá DESIGN y te mando una guía gratis.
+
+**Transcripción:** Usá un skeleton en vez de un spinner para que se sienta como que ya cargó. Mostrá la animación de una interacción antes de que el servidor la confirme. Empezá a subir el archivo antes de que toquen "publicar". Cargá el próximo post antes de que lleguen para que se sienta que ya estaba ahí. Salteá el spinner directamente cuando la carga es rápida. Decí lo que está pasando de verdad en vez de "cargando" para que la espera se sienta que vale la pena. Buscá mientras escriben para que los resultados aparezcan antes de que terminen. Mantené las animaciones cortas para que no tengan que esperar. Acelerá la barra de progreso al final para que se sienta más rápida de lo que es. Comentá design y te mando mi guía completa.
+
+**Qué dice / enseña:** 9 técnicas de velocidad percibida: skeleton en vez de spinner; UI optimista (animar la interacción antes de la confirmación del server); upload anticipado (empezar a subir antes de "publicar"); prefetch del siguiente contenido; no mostrar spinner en cargas rápidas; mensajes de estado específicos en vez de "cargando"; búsqueda mientras se tipea; animaciones cortas; barra de progreso que acelera al final. La "guía completa" está gateada por comentario (sin contenido verificable).
+
+**Herramientas/skills que menciona:** Ninguna.
+
+**Cómo aplicarlo:** Usarlo como checklist de loading states al pulir una app. Lo absorbe `web-app-animations` (sección loading states / velocidad percibida); los ítems de UX de pulido también encajan en el bloque de UX de `vibecoding-launch-checklist`.
+
+---
+
+### 179.
+## Charles Liu (charles.unemployed) — https://www.instagram.com/p/Dgc8DxcsoY4/
+
+**Caption:** Hicieron falta 13 principios de diseño para que un componente chiquito se sienta bien. Mi favorito es animar solo el delta: al pasar de 24 a 25, solo se mueve el último dígito.
+
+**Transcripción:** Este es el selector de edad que te da la IA. Hacelo arrastrable y arreglá la jerarquía visual. Ahora se ve diseñado. Animá la transición y agregá un poco de snapping. Ahora se siente vivo. Agregá una animación de blur y hacé consistente el espaciado de la tipografía. Ahora se siente pulido. Dale algo de momentum y hacé que cada año haga clic. Ahora no podés dejar de jugar con él. Y curvalo como una rueda de verdad. Ahora sí está finalmente pulido. No pares cuando funciona. Seguime para la parte dos.
+
+**Qué dice / enseña:** Proceso de iteración de un selector de edad generado por IA hasta que se siente premium, en capas: (1) draggable + jerarquía visual → "diseñado"; (2) transición animada + snapping → "vivo"; (3) blur en la animación + espaciado tipográfico consistente → "pulido"; (4) momentum/inercia + click (feedback háptico/sonoro) por cada año → "adictivo"; (5) curvarlo como rueda 3D. Principio extra del caption: animar solo el delta (de 24 a 25 solo se mueve el último dígito). Mensaje: no parar cuando "funciona".
+
+**Herramientas/skills que menciona:** Ninguna.
+
+**Cómo aplicarlo:** Al pulir un input/picker o contador numérico, pedirle a Claude estas capas en orden y animar solo los dígitos que cambian. Lo absorbe `web-app-animations` (pulido de componentes y contadores numéricos).
+
+---
+
+### 180.
+## Julian Xu (julianxuofficial) — https://www.instagram.com/p/DgcWRzLzk7E/
+
+**Caption:** Comentá "UNSLOP" y te mando la skill para arreglar tus sitios con estética de IA genérica ("AI slop").
+
+**Transcripción:** Dios, ¿qué es este sitio basura de slop? Primero, sacá la basura y reemplazala con assets de Higgsfield. Mucho mejor. Matá el gradiente violeta. Uní los links duplicados del nav. Sacá contenedores redundantes. Integrá los assets con los fondos. Sacá badges engañosos. Cortá íconos decorativos. Usá un solo color de acento. Priorizá una sola acción principal. Nombrá al autor de entrada. Usá un color de texto sólido. Limitá los estilos tipográficos que compiten. Alineá los elementos relacionados. Ocultá metadata interna. Reemplazá el relleno con cosas específicas. Reemplazá métricas de vanidad. Agrupá el contenido relacionado. Respaldá las afirmaciones con evidencia. Revelá detalles bajo demanda. Elegí un nombre distintivo. Comentá unslop para la skill completa para arreglar cualquier sitio slop.
+
+**Qué dice / enseña:** Checklist de ~20 arreglos para un sitio con estética genérica de IA: reemplazar imágenes genéricas por assets propios/generados de calidad; matar el gradiente violeta; unir links duplicados del nav; sacar contenedores redundantes; integrar assets con el fondo; sacar badges engañosos e íconos decorativos; un solo color de acento; una sola acción principal; nombrar al autor arriba; texto en color sólido (no gradiente); limitar estilos tipográficos; alinear elementos relacionados; ocultar metadata interna; reemplazar relleno por especificidades y métricas de vanidad por evidencia; agrupar contenido relacionado; revelar detalles bajo demanda (progressive disclosure); nombre distintivo. La skill "UNSLOP" está gateada por comentario (sin contenido verificable).
+
+**Herramientas/skills que menciona:** Higgsfield (assets), skill "UNSLOP" (no verificable).
+
+**Cómo aplicarlo:** Pasar la landing por este checklist o directamente por `taste-skill:redesign-skill` / `impeccable`, que ya cubren lo mismo. Para el registro propio, va a `vibecoding-launch-checklist` (pulido de UX/visual antes de lanzar). Ojo: usar Higgsfield gasta créditos, pedir confirmación antes.
+
+---
+
+### 181.
+## Ronan McDonnell (ecomwithronan) — https://www.instagram.com/p/DgZJA66pRuL/
+
+**Caption:** Esta tienda está imprimiendo plata. Esto es por qué.
+
+**Transcripción:** Esta tienda hace 40k por mes con un solo producto. No es el producto, así que les muestro qué es en realidad. Tienen una oferta simple, tipo 15% off con este código de primera compra. Lo podés copiar directo del banner y aplicarlo directo en el carrito. Y es bastante inteligente, porque cuanta más fricción saques de esta parte del proceso, más alta va a ser tu tasa de conversión. Combinado con el bundle, esto se vuelve una oferta muy fuerte. También tienen un upsell que resuelve el próximo problema del cliente después de comprar el primer producto. Mucha prueba social, como este slider de reseñas, y esto es importante porque la gente necesita confiar en tu producto antes de comprar. Urgencia, como este ticker de stock casi agotado, y esto es importante porque así los clientes compran en su primera sesión. Y por último, videos UGC mostrando el producto. Reconozco la mayoría de las secciones que usa esta tienda, y también la estrategia del cart drawer, porque vienen de una app que yo también uso. Se llama Sternify. Así que si querés armar una página de producto como esta, te recomiendo mucho que pruebes Sternify. Tienen una prueba gratis ahora mismo, así que aprovechala.
+
+**Qué dice / enseña:** Anatomía de una página de producto de tienda monoproducto que factura 40k/mes: (1) código de 15% off de primera compra copiable desde el banner y aplicable en el carrito (menos fricción = más conversión); (2) bundle que combinado con el descuento hace una oferta fuerte; (3) upsell que resuelve el siguiente problema del cliente; (4) prueba social con slider de reseñas; (5) urgencia con ticker de stock bajo para que compren en la primera sesión; (6) videos UGC del producto; (7) estrategia de cart drawer. Es contenido patrocinado/afiliado de Sternify.
+
+**Herramientas/skills que menciona:** Sternify (app de secciones de página de producto y cart drawer para Shopify; promocionada con free trial).
+
+**Cómo aplicarlo:** Usarlo como checklist al relevar o armar la página de producto de una marca de ecommerce: anotar en el relevamiento si tiene cada elemento. Lo absorbe `nueva-marca` (qué relevar de la oferta/página) y la sección "CRO y pricing de e-commerce" de `cosas-para-tener-en-cuenta`. Tomar con pinzas: es un ad de Sternify.
+
+---
+
+### 182.
+## Charles Liu (charles.unemployed) — https://www.instagram.com/p/DgagkyvxnlO/
+
+**Caption:** ¿Cuántas acertaste? Inspiración: Emil Kowalski.
+
+**Transcripción:** ¿Cuál es mejor? Es la A. Todo lo que entra o sale de la pantalla debería usar ease-out para que se sienta ágil. ¿Cuál es mejor? Es la B. Los paneles ya entran deslizándose, así que si los links también se animan, el peso extra se siente molesto. ¿Cuál es mejor? Es la B. A crece 5% en 300ms, lo que normalmente es demasiado para un efecto hover. Querés 2%, que es como el punto justo.
+
+**Qué dice / enseña:** Tres reglas de micro-animación (basadas en Emil Kowalski): (1) todo lo que entra o sale de pantalla usa ease-out; (2) si el contenedor (panel) ya se anima al entrar, no animar también sus hijos (links): el peso extra molesta; (3) hover de escala: 5% en 300ms es demasiado, ~2% es el punto justo.
+
+**Herramientas/skills que menciona:** Ninguna (referente: Emil Kowalski).
+
+**Cómo aplicarlo:** Aplicar como reglas fijas al revisar animaciones de una web. Lo absorbe `web-app-animations` (timing/easing y hover).
+
+---
+
+### 183.
+## Kyle Barrett (kyleleebarrett) — https://www.instagram.com/p/DgYw3GpAVwD/
+
+**Caption:** El video con más retorno por segundo de internet. @hormozi
+
+**Transcripción:** Este es el video con más valor por segundo que hay en internet. Vi todos los videos de YouTube, entrevistas y lives de Alex Hormozi, no una vez, sino varias. Estos son los cinco principios más importantes para ganarle a cualquiera en cualquier cosa. El libre albedrío no existe: si podés manipular todas las variables del entorno de alguien, podés controlar su comportamiento el 100% del tiempo. El loop del método científico es un ciclo de iteración. Tenés la velocidad para completar ese ciclo de iteración, después tenés la velocidad entre distintos ciclos de iteración, y después tenés las mejoras por iteración. Estrategia: cómo asignás recursos limitados contra opciones ilimitadas. Hay mil formas distintas de hacer crecer el negocio, pero la pregunta es cuál lo va a hacer crecer más. Este caño es tu objetivo. El ancho del caño es lo que hacés. El resultado de lo que hacés se representa por lo rápido que viaja el agua de un lado al otro del caño. Pensá en muchas relaciones causa-efecto en secuencia, como un proceso. Lo más rápido que va a viajar el agua de un lado al otro depende completa y enteramente del ancho de la parte más angosta del caño. Esa es tu restricción. Nada más importa. Pensamiento de primeros principios: acá está la definición, acá hay unos ejemplos. Solo unas pocas personas en el mundo lo entienden del todo, y yo no soy una de ellas. Tengo un Google Doc de 30 páginas con todo lo que aprendí de Alex Hormozi. Mandame un DM, seguime. No tengo nada para venderte.
+
+**Qué dice / enseña:** Cinco principios atribuidos a Alex Hormozi: (1) el comportamiento lo controla el entorno (cambiá las variables del entorno para cambiar conductas); (2) velocidad de iteración en 3 componentes: velocidad para completar un ciclo, tiempo entre ciclos y mejora por ciclo; (3) estrategia = asignar recursos limitados entre opciones ilimitadas, elegir la que más hace crecer el negocio; (4) teoría de la restricción: el resultado depende de la parte más angosta del "caño" (proceso en secuencia), atacá solo el cuello de botella; (5) pensamiento de primeros principios (sin desarrollo en el reel). El Google Doc de 30 páginas está gateado por DM (sin contenido verificable).
+
+**Herramientas/skills que menciona:** Ninguna (Google Doc gateado por DM).
+
+**Cómo aplicarlo:** Para priorizar en un negocio/ecommerce: identificar el cuello de botella del embudo y atacar solo ese; medir y acortar los ciclos de testeo (ej. de creatividades). Lo absorbe la sección "Estrategia / negocio" de `cosas-para-tener-en-cuenta`; el doc va a "cosas mencionadas sin contenido verificable".
+
+---
+
+### 184.
+## illdari | UI Motion (illdari) — https://www.instagram.com/p/DgXYGwOtrsn/
+
+**Caption:** ¿Lo saltearías si fuera un ad de YouTube? #motiondesign #motiongraphics #aftereffects #uimotion #sfx
+
+**Transcripción:** (sin voz, solo música)
+
+**Qué dice / enseña:** Pieza de UI motion con SFX (hecha en After Effects, según los hashtags) presentada como si fuera un ad de YouTube. No hay enseñanza explícita ni en voz ni en caption; el valor es visual y no es verificable desde los datos disponibles (sin contenido verificable).
+
+**Herramientas/skills que menciona:** After Effects (por hashtag).
+
+**Cómo aplicarlo:** Solo como referencia de estilo de ad en formato UI motion + SFX; si se quiere replicar, ver el video y usar `motion-effects` / `hyperframes`. Va a "cosas mencionadas sin contenido verificable".
+
+---
+
+### 185.
+## Kunal Sharma | Product Design + AI (kunaluxui) — https://www.instagram.com/p/DgX3GwRosdH/
+
+**Caption:** 10 skills de diseño para Claude, rankeadas por estrellas en GitHub. Si la UI que te arma la IA se ve siempre igual, una de estas lo arregla (la numeración del caption original está rota; ordenadas de menos a más estrellas): Scroll World (11k★), cualquier marca como landing 3D con scroll — github.com/oso95/scroll-world · Jakub's Skills (13k★), los detalles chicos que hacen que la UI se sienta pulida — github.com/jakubkrehel/skills · Stitch Skills (15k★), conecta Claude con Google Stitch — github.com/google-labs-code/stitch-skills · Frontend Slides (33k★), decks escritos en HTML — github.com/zarazhangrui/frontend-slides · Website Cloner (40k★), pegás una URL y obtenés una copia funcionando — github.com/JCodesMore/ai-website-cloner-template · Hallmark (63k★), páginas que dejan de verse hechas por IA — github.com/Nutlope/hallmark · Diagram Design (76k★), más de 50 estilos de diagrama editorial — github.com/cathrynlavery/diagram-design · Archify (102k★), ideas y codebases como diagramas — github.com/tt-a1i/archify · Taste Skill (123k★), dirección de arte real para tu agente — github.com/Leonxlnx/taste-skill · UI UX Pro Max (156k★), guía de diseño para cualquier stack — github.com/nextlevelbuilder/ui-ux-pro-max-skill. Guardalo antes de tu próximo build con Claude.
+
+**Transcripción:** (sin voz, solo música)
+
+**Qué dice / enseña:** Lista de 10 repos de skills de diseño para Claude Code con estrellas y URL (ver caption). Ya instaladas en el setup: Taste Skill y Stitch Skills (vía `taste-skill:stitch-skill`). Nuevas para evaluar: UI UX Pro Max, Hallmark, Jakub's Skills, Scroll World, Website Cloner, Frontend Slides, Diagram Design, Archify. Las estrellas son las que declara el autor, no verificadas acá.
+
+**Herramientas/skills que menciona:** Scroll World, Jakub's Skills, Stitch Skills / Google Stitch, Frontend Slides, AI Website Cloner Template, Hallmark, Diagram Design, Archify, Taste Skill, UI UX Pro Max (todas con URL de GitHub en el caption).
+
+**Cómo aplicarlo:** Revisar los repos (leer el código antes de instalar, son de terceros) y, si alguno suma, agregarlo a la sección 6 "Diseño visual y UI/UX" de `INDICE-SKILLS.md`. Mientras tanto, registrarlo en el "Catálogo" de `cosas-para-tener-en-cuenta`. Jakub's Skills apunta a detalles de pulido, relevante para `web-app-animations`.
+
+---
+
+### 186.
+## The offbook (theoffbook) — https://www.instagram.com/p/DfZdUD2SU_a/
+
+**Caption:** El cliente dice: "es solo un cambio chiquito" 🤷🏻‍♂️
+
+**Transcripción:** Tu cliente aprobó la web. La entregaste. Te pagó. Y tres días después te llega este mensaje: "Hola, solo un cambio chiquito". Decís que sí. Después llega otro mensaje: ¿podemos cambiar la home? ¿Podemos agregar un sistema de reservas? ¿Podemos rediseñar el menú? Pará un momento. Eso ya no es un cambio chiquito. Esto es lo que tenés que hacer antes de empezar cualquier proyecto: definí claramente cuántas revisiones incluye tu precio. Separá correcciones chicas de funcionalidades nuevas. Por ejemplo, arreglar un error de ortografía es una corrección; agregar un sistema de pago online es trabajo nuevo, y el trabajo nuevo necesita un presupuesto nuevo. Nunca asumas que el cliente entiende la diferencia. Ponelo por escrito antes de que arranque el proyecto. Ser buen desarrollador no significa trabajar gratis para siempre.
+
+**Qué dice / enseña:** Cómo evitar el "scope creep" con clientes de desarrollo web: (1) fijar por escrito, antes de arrancar, cuántas rondas de revisión incluye el precio; (2) distinguir "corrección" (ej. un typo) de "funcionalidad nueva" (ej. pagos online, sistema de reservas, rediseño de menú); (3) todo trabajo nuevo lleva presupuesto nuevo; (4) no asumir que el cliente entiende esa diferencia: explicitarla en el contrato.
+
+**Herramientas/skills que menciona:** Ninguna
+
+**Cómo aplicarlo:** Si Benjamín hace webs/tiendas para terceros, sumar una cláusula de revisiones incluidas + definición de "corrección vs. trabajo nuevo" a su propuesta/contrato tipo. Va a `cosas-para-tener-en-cuenta` (Estrategia / negocio).
+
+---
+
+### 187.
+## Ashutosh (ashutoshwithclaude) — https://www.instagram.com/p/DgSbDUBxUx_/
+
+**Caption:** Una empresa valuada en USD 6.600 millones filtró el código de sus usuarios, y tenía todo un equipo de seguridad. La mayoría de las apps hechas rápido con IA tienen las mismas puertas abiertas: API keys expuestas, una base de datos sin candado, contraseñas que cualquiera puede leer. Una sola key robada le costó a una startup de tres personas USD 82.314 en dos días. Así que antes de que un desconocido encuentre tus agujeros, encontralos vos. PentAGI es gratis en GitHub: corre un equipo de hackers IA en tu propia laptop, ataca tu app y te da un reporte de cada forma de entrar. Después Claude arregla cada uno. Comentá SHIELD y te mando la guía de instalación gratis. Testeá solo apps que sean tuyas.
+
+**Transcripción:** (sin voz, solo música)
+
+**Qué dice / enseña:** Los tres agujeros típicos de apps vibecodeadas: API keys expuestas, base de datos sin control de acceso, contraseñas legibles. Dato: una key robada costó USD 82.314 en 2 días a una startup de 3 personas. Propone hacer un pentest automatizado propio con PentAGI (open source, corre local con agentes que atacan la app y generan un reporte) y después pasarle el reporte a Claude para que arregle cada hallazgo. Advertencia: usarlo solo sobre apps propias. La guía de instalación está gateada por DM ("comentá SHIELD").
+
+**Herramientas/skills que menciona:** PentAGI (GitHub, gratis), Claude.
+
+**Cómo aplicarlo:** Agregar a `vibecoding-launch-checklist` el paso "correr un pentest automatizado (ej. PentAGI) contra tu propia app antes de lanzar y darle el reporte a Claude para corregir", junto con el dato del costo de una key filtrada como motivador. La guía en sí no es verificable (gateada por DM).
+
+---
+
+### 188.
+## Charles Liu (charles.unemployed) — https://www.instagram.com/p/Df2bCxfjESX/
+
+**Caption:** Usá esto como checklist la próxima vez que una IA te diseñe algo. Las fáciles para arrancar: números tabulares, estados de carga reales y un solo color de acento. Comentá "unslop" para mi skill unslop 🧹
+
+**Transcripción:** Borrá los badges de relleno. Sacá las etiquetas redundantes. Sacale la cursiva a la palabra random de tu header. Usá monoespaciada solo donde haga falta. Usá un design system. Mostrá el producto real. Agrandá la funcionalidad principal. Agrupá con espaciado. Hacé el titular más específico. Enfatizá el CTA. Agregá un color de acento. Mantené los íconos consistentes. Sacá adornos innecesarios. Radio interno igual a radio externo menos padding. Mejorá el contraste del texto. Cortá bien las líneas del titular. Alineá a ojo, no solo por medida en píxeles. Números tabulares. Agregá estados de carga. Animá feedback útil. Seguime para más.
+
+**Qué dice / enseña:** Checklist de 20 puntos para "des-slopear" un diseño hecho por IA: borrar badges de relleno y labels redundantes; quitar la palabra en cursiva del header; monoespaciada solo donde corresponde; usar design system; mostrar el producto real y agrandar la feature principal; agrupar con espaciado; titular específico; CTA enfatizado; un solo color de acento; íconos consistentes; sin adornos; radio interno = radio externo − padding; mejor contraste de texto; corte de líneas del titular cuidado; alineación óptica; `tabular-nums` en números; estados de carga reales; animar solo feedback útil. Arranque recomendado: tabular nums, loading states, un acento.
+
+**Herramientas/skills que menciona:** Skill "unslop" del autor (gateada por DM, comentá "unslop").
+
+**Cómo aplicarlo:** Usarlo como checklist de revisión al auditar una UI hecha por Claude; lo absorbe `vibecoding-launch-checklist` (sección pulido de UX) y la parte de loading states/feedback animado va a `web-app-animations`. La skill "unslop" va a "cosas mencionadas sin contenido verificable".
+
+---
+
+### 189.
+## Allen Butts (allenbutts.ai) — https://www.instagram.com/p/Df7g8ezksNB/
+
+**Caption:** ¿ChatGPT recomienda tu negocio? 1. Preguntale a ChatGPT quién es el mejor en lo que hacés, en tu ciudad. 2. Si no sos vos, abrí Claude, pegá el link de tu web y decile: "leé mi sitio web y escribí mi archivo llms.txt". 3. Subí el archivo a tu web. Es gratis probarlo, no es una promesa: ninguna empresa de IA dijo todavía que lea ese archivo.
+
+**Transcripción:** (sin voz, solo música)
+
+**Qué dice / enseña:** Mini-proceso de "GEO" (aparecer en respuestas de IA): (1) testear preguntándole a ChatGPT "¿quién es el mejor en [rubro] en [ciudad]?"; (2) si no aparecés, pedirle a Claude con tu URL: "read my website and write my llms.txt file"; (3) publicar el `llms.txt` en la raíz del sitio. El propio autor aclara que es una apuesta gratis: ninguna empresa de IA confirmó que lea ese archivo.
+
+**Herramientas/skills que menciona:** ChatGPT, Claude, archivo `llms.txt`. Prompt: "read my website and write my llms.txt file".
+
+**Cómo aplicarlo:** Para las tiendas/marcas que releve, sumar como paso opcional y barato: chequear si ChatGPT recomienda la marca y generar un `llms.txt` con Claude. Va a `cosas-para-tener-en-cuenta` (Estrategia / negocio) con la salvedad de que no hay confirmación de que los LLMs lo lean.
+
+---
+
+### 190.
+## Mihail (lepadatu.dev) — https://www.instagram.com/p/DgXj83kSSV2/
+
+**Caption:** Todo el mundo se da cuenta de que esta web la hizo una IA. Cada "tell", arreglado de a uno en la misma página: blobs brillantes → color plano; la serif itálica "fancy" → una sola fuente; emojis → íconos reales; Inter → Manrope; 82 tamaños de fuente → una escala tipográfica; 81 gaps distintos → una grilla de espaciado; animaciones stock → una sola curva de easing; reseñas falsas de 5 estrellas → espacios en blanco para reseñas reales; un botón muerto → un link real. Cada fix es una regla de la skill gratuita de landing pages de Elaya, aplicada a la página real y re-chequeada con un script: de 10 tells a 0. Después un prompt más: "miralo como un director de arte". La página final es lo que Claude Code armó con la skill más ese prompt. (La máquina de espresso "Ferro 58" es inventada y las fotos son renders de IA.) Comentá SLOP y te mando la skill y el prompt. Skill de @elayadesigns.
+
+**Transcripción:** Todo el mundo se da cuenta de que esta web la hizo una IA. Arreglemos cada señal. ¿Blobs brillantes? Afuera. Color plano. ¿La fuente itálica fancy? Afuera. Los emojis pasan a ser íconos reales. ¿La fuente que elige toda IA? Cambiada. Todos los tamaños de fuente se ajustan a una escala. Todos los gaps se ajustan a una grilla. Animaciones que desaceleran de forma natural. Las reseñas falsas pasan a ser espacios para reseñas reales. Y el botón muerto por fin lleva a algún lado. Cero señales. Igual parece un template. Así que, un prompt más: "miralo como un director de arte". Ahora la máquina se vende sola. Misma máquina, mismas fotos. Las reglas son de la skill gratuita de landing pages de Elaya. Comentá Slop y te mando la skill y ese prompt. Seguime para más tips de Claude Code.
+
+**Qué dice / enseña:** Las 9-10 señales de "web hecha por IA" y su arreglo: blobs con glow → color plano; serif itálica decorativa → una sola fuente; emojis → set de íconos; Inter → Manrope; unificar tamaños (82 → una escala tipográfica) y gaps (81 → una grilla de espaciado); una sola curva de easing con desaceleración natural; nada de reseñas falsas (dejar placeholders para reales); ningún botón sin destino. Clave del proceso: aplicar las reglas y verificarlas con un script (10 tells → 0), y recién ahí un segundo pase con el prompt "look at it like an art director", porque sin tells igual queda con cara de template.
+
+**Herramientas/skills que menciona:** Claude Code; skill gratuita de landing pages de Elaya (@elayadesigns, gateada por DM con "SLOP"); fuente Manrope; prompt "look at it like an art director".
+
+**Cómo aplicarlo:** Para landings hechas con Claude: (1) pasada de reglas anti-slop (ya cubierto por `taste-skill`/`impeccable`), (2) contar tamaños de fuente y gaps distintos como métrica, (3) cerrar con el prompt de director de arte. Las reglas de pulido van a `vibecoding-launch-checklist`; la "una sola curva de easing" a `web-app-animations`. La skill de Elaya va a "cosas mencionadas sin contenido verificable".
+
+---
+
+### 191.
+## Pierre (pierredelcourr) — https://www.instagram.com/p/DgX6BWhR3AJ/
+
+**Caption:** ¿No querés que te demanden por tu web? 😬
+
+**Transcripción:** (sin voz, solo música)
+
+**Qué dice / enseña:** Sin contenido verificable: el reel es solo música y el caption no detalla qué puntos legales trata (presumiblemente requisitos legales de un sitio web: políticas, cookies, accesibilidad, licencias de imágenes/fuentes), pero nada de eso está en el texto ni en el audio disponible.
+
+**Herramientas/skills que menciona:** Ninguna
+
+**Cómo aplicarlo:** No hay nada accionable concreto. Registrar en "cosas mencionadas sin contenido verificable"; el tema legal de webs ya lo cubre `vibecoding-launch-checklist` (sección legal).
+
+---
+
+### 192.
+## Arshan Adili (arshan.adili) — https://www.instagram.com/p/DgWKA5Mybuu/
+
+**Caption:** Así arreglás tu formulario de registro.
+
+**Transcripción:** "Hey Claude, mi formulario de registro parece AI slop." Sacá el captcha de semáforos. "Creá tu cuenta para empezar." Un campo de confirmar contraseña. Reglas de contraseña que aparecen recién después de que fallo. Campos separados de nombre y apellido. Teléfono obligatorio. "Usuario ya existe" después de que completé todo. La letra chiquita gris de "al registrarte aceptás". Una casilla de marketing ya tildada. 10 campos en una sola pantalla. Sin "Iniciar sesión con Apple". Un botón gris deshabilitado que no dice por qué. Ahora la gente sí lo termina. Comentá "sign up" y te mando el prompt.
+
+**Qué dice / enseña:** Lista de 12 anti-patrones de formularios de registro a eliminar: captcha de imágenes (semáforos); copy genérico "Create your account to get started"; campo "confirmar contraseña"; reglas de contraseña que se muestran recién tras el error (mostrarlas antes/en vivo); nombre y apellido en campos separados (usar uno); teléfono obligatorio; error de "usuario ya tomado" al final (validar en vivo); texto legal diminuto en gris; checkbox de marketing pre-tildado; 10 campos en una sola pantalla; falta "Sign in with Apple"; botón deshabilitado que no explica qué falta.
+
+**Herramientas/skills que menciona:** Claude; prompt del autor (gateado por DM, "sign up").
+
+**Cómo aplicarlo:** Checklist directo para revisar el signup de cualquier app que lance. Va a `vibecoding-launch-checklist` (pulido de UX). El prompt en sí va a "cosas mencionadas sin contenido verificable".
+
+---
+
+### 193.
+## Adi (buildercult) — https://www.instagram.com/p/DgWLrV9vj0T/
+
+**Caption:** Cinco tests que muestran si tu app fue hecha como si fuera una web. Agarrá el celular y hacelos ya. Comentá "NATIVE" y te mando los cinco y el prompt 📩
+
+**Transcripción:** (sin voz, solo música)
+
+**Qué dice / enseña:** Sin contenido verificable: promete 5 tests para detectar si una app mobile (React Native/iOS) se siente "web" en vez de nativa, pero los tests y el prompt están gateados por DM ("NATIVE") y no aparecen ni en el caption ni en audio.
+
+**Herramientas/skills que menciona:** Ninguna verificable (menciona un prompt gateado).
+
+**Cómo aplicarlo:** Registrar en "cosas mencionadas sin contenido verificable" como tema pendiente: "tests de sensación nativa en apps mobile".
+
+---
+
+### 194.
+## Borja Obeso (borja.obeso) — https://www.instagram.com/p/DgWA9zAhuk6/
+
+**Caption:** ¿Por qué la IA es tan mala escribiendo contenido, a pesar de todos los videos de YouTube y hooks virales que le diste? Porque lo único que Claude saca de esos videos son los pasos: claim fuerte, lista numerada, CTA. Copia los pasos y se pierde el pensamiento detrás. La solución es dejar de darle pasos a Claude y enseñarle a pensar. Esto se llama "story loop". La gente no saltea los videos aburridos: saltea los terminados. Así que mantenés una pregunta abierta desde el primer segundo hasta el último: 1. Lo que está en juego: alguien por quien hinchar, algo en riesgo, un reloj. 2. La gran pregunta: una pregunta clara en los primeros segundos. 3. El amague (head fake): planteás A y girás a B. 4. El re-hook: abrís un loop nuevo mientras se cierra otro. Lo puse todo en una skill: pegás cualquier guion y Claude marca dónde la gente podría saltear y reescribe esas líneas. Comentá SKILL y te mando la skill, la guía y el plugin Pozy.
+
+**Transcripción:** ¿Por qué la IA es tan mala escribiendo contenido, a pesar de todos los videos de YouTube y hooks virales que le diste? Porque lo único que Claude saca de esos videos son los pasos. Paso 1, claim fuerte. Paso 2, lista numerada. Paso 3, CTA. Copia los pasos y se pierde el pensamiento detrás. La solución es dejar de darle pasos a Claude y enseñarle a pensar. Esto se llama el story loop. La gente no saltea los videos aburridos: saltea los que ya terminaron. Así que mantenés una pregunta abierta desde el primer segundo hasta el último. Lo que está en juego, la gran pregunta, el amague y el re-hook. Puse todo eso en una skill. Pegás cualquier guion y Claude te muestra dónde la gente va a saltear, y después reescribe esas líneas. Usala mientras escribís o pedile a Claude que audite los videos que ya publicaste. Comentá skill y te mando la skill Story Loop, la guía para configurarla y el plugin Posi.
+
+**Qué dice / enseña:** Principio de retención "story loop": la gente no abandona videos aburridos, abandona los que se sienten terminados; hay que mantener una pregunta abierta del segundo 0 al final. Cuatro piezas: (1) stakes: alguien por quien hinchar + algo en riesgo + un reloj; (2) una gran pregunta clara en los primeros segundos; (3) head fake: preparar A y girar a B; (4) re-hook: abrir un loop nuevo justo cuando se cierra otro. Además: darle a Claude principios ("cómo pensar") en vez de plantillas de pasos, y usarlo para auditar guiones marcando dónde se saltearía la gente y reescribiendo solo esas líneas.
+
+**Herramientas/skills que menciona:** Claude; skill "Story Loop" y plugin "Pozy/Posi" del autor (gateados por DM, "SKILL").
+
+**Cómo aplicarlo:** Sumar el story loop como sección de estructura en `reel-script-writer` y un modo "auditoría de skip points" (pegar guion → marcar líneas donde se cierra la pregunta → reescribirlas). La skill/plugin del autor va a "cosas mencionadas sin contenido verificable".
+
+---
+
+### 195.
+## Arshan Adili (arshan.adili) — https://www.instagram.com/p/DgWDUqku3HB/
+
+**Caption:** Asegurate de que esto no se rompa en tu app ❌
+
+**Transcripción:** (sin voz, solo música)
+
+**Qué dice / enseña:** Sin contenido verificable: el reel es solo música y el caption no lista qué elementos revisar (probablemente casos borde de UI en apps, por el contexto de la cuenta), pero no hay datos concretos en el material disponible.
+
+**Herramientas/skills que menciona:** Ninguna
+
+**Cómo aplicarlo:** Registrar en "cosas mencionadas sin contenido verificable"; el tema "qué se rompe en apps vibecodeadas" ya lo cubre `vibecoding-launch-checklist`.
+
+---
+
+### 196.
+## Ariakit (ariakitjs) — https://www.instagram.com/p/DgVq7kDSK1N/
+
+**Caption:** Tus esquinas anidadas se ven mal, y el arreglo no es solo restar el padding. Esta es la matemática de diseño UI que hace que las esquinas de un botón encajen con las de su card, desde paddings ajustados hasta amplios, en 3 pasos.
+
+**Transcripción:** Hasta Claude se equivoca con esto. Si no entendés esta regla de diseño, tu UI siempre va a parecer slop. Y aunque ya la conozcas, probablemente te falten dos detalles importantes. Mirá esta card. La card y su botón usan el mismo radio, 12 y 12. Entonces el gap es de 4 píxeles a los costados, pero casi 6 en la esquina. Eso es lo que se siente raro. Tres pasos lo arreglan, y en el último te muestro la excepción que la mayoría pasa por alto. Paso uno: compartir el centro. Toda esquina redondeada es parte de un círculo. Estas dos tienen centros distintos. Alinealos y el gap es 4 en todo el contorno. La cuenta es una resta: radio externo menos padding. 12 menos 4: 8. Cambiá el radio o el padding y sigue valiendo. Esto se llama border radius concéntrico. Paso dos: no te quedes ahí, porque hasta un borde de 1 píxel lo rompe. Ponelo de nuevo y los centros se separan. El radio externo arranca en el borde de afuera, así que todo lo que hay entre los dos bordes cuenta: 12 menos 1 menos 4: 7. Paso tres: este es complicado, guardalo antes de que arranquemos, vas a querer volver. O mandáselo a un amigo, sí, aunque ese amigo sea Claude. Acá está la trampa: la resta solo funciona con paddings chicos. Más padding, radio más chico: 4, 2, 0. Con tanta distancia, las dos esquinas dejan de leerse como un par. Así que mantenete concéntrico, pero nunca bajes de la mitad del radio de la card; acá, eso es 6. Después, a medida que los bordes se separan, volvé de a poco al radio propio del botón. Vuelve del todo cuando el padding llega al doble del radio de la card. Ahora jugá con eso: cualquier padding, cualquier borde, cualquier radio, y las esquinas siempre encajan.
+
+**Qué dice / enseña:** Regla de border-radius concéntrico en 3 pasos: (1) radio interno = radio externo − padding (card 12, padding 4 → botón 8); usar el mismo radio en ambos (12/12) deja gap de 4 px a los lados y ~6 en la esquina; (2) si hay borde, también se resta: 12 − 1 (borde) − 4 (padding) = 7; (3) excepción con paddings grandes: la resta lleva a radios 4, 2, 0 y las esquinas dejan de leerse como par; poner un piso de la mitad del radio de la card (12 → mínimo 6) y, a medida que crece el padding, volver gradualmente al radio propio del botón, alcanzándolo del todo cuando el padding = 2 × radio de la card.
+
+**Herramientas/skills que menciona:** Ninguna (menciona que Claude suele equivocarse con esto).
+
+**Cómo aplicarlo:** Agregar la fórmula completa (con borde, piso de r/2 y transición hasta padding = 2r) a la checklist de pulido de UX de `vibecoding-launch-checklist`, para pedirle a Claude que la aplique en cards/botones anidados.
 
 ---
 
