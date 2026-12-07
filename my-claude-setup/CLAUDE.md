@@ -5,13 +5,13 @@
 <!-- end claude-reflect -->
 
 ## Reels guardados — conocimiento acumulado (actualizado 2026-12-07)
-196 reels de Instagram guardados por el usuario (8 tandas, última 2026-12-07; el más reciente analizado es `Dgpg1taBhM6`) ya analizados (marketing, dev, diseño, animación, IA). Documento completo: `~/Downloads/reels-analysis/DOCUMENTO.md`. Todo esto también vive en el repo GitHub `benjarn114/reel-skills` (clonado en `~/Downloads/reel-skills-repo`) — repo que hay que mantener al día (commit + push) cada vez que se suma una tanda nueva o se enriquece una skill.
+197 reels de Instagram guardados por el usuario (8 tandas, última 2026-12-07, más `DfThAOHqPEc` recuperado; el más reciente guardado analizado es `Dgpg1taBhM6`) ya analizados (marketing, dev, diseño, animación, IA). Documento completo: `~/Downloads/reels-analysis/DOCUMENTO.md`. Todo esto también vive en el repo GitHub `benjarn114/reel-skills` (clonado en `~/Downloads/reel-skills-repo`) — repo que hay que mantener al día (commit + push) cada vez que se suma una tanda nueva o se enriquece una skill.
 
 - Para checklist de seguridad/pagos/migraciones/CI-CD/legal/pulido de UX antes de lanzar algo vibecoded: skill `vibecoding-launch-checklist`.
 - Para escribir o mejorar guiones/hooks de reels, shorts o ads cortos: skill `reel-script-writer`.
 - Para revisar/mejorar animaciones y micro-interacciones de una web o app real (timing, easing, qué se siente premium vs genérico): skill `web-app-animations`.
 - Para auditar/mejorar la conversión de una tienda Shopify/ecommerce (PDP, settings antes de escalar ads, confianza, pricing): skill `shopify-cro`.
-- Para juegos: lanzar/hacer crecer un juego de Roblox → `roblox-growth`; que efectos/recompensas se sientan "jugosos" → `game-feel-juice`.
+- Para cualquier cosa de un juego de Roblox (código con Rojo, mapa, efectos/"juice", lanzamiento, ads, algoritmo, game passes) o el game feel de cualquier juego: skill `roblox` (`/roblox`). Reglas para la carpeta del juego: `ROBLOX-CLAUDE.md` del repo, copiado como `CLAUDE.md`.
 - Las skills de `reel-skills-repo/skills/` se instalan copiándolas a `~/.claude/skills/`; editar siempre en el repo y volver a copiar (si se edita la instalada, el repo queda desfasado).
 - Mapa completo de qué skill llamar por tema/subtema (ads, copywriting, motion de video, diseño UI, research de redes, etc.): `~/Downloads/reel-skills-repo/INDICE-SKILLS.md`.
 - Resto de ideas sueltas (glosario IA, estrategia de moats, workflow de Claude para video/marca, catálogo open-source a SaaS pagos): `~/Downloads/reels-analysis/cosas-para-tener-en-cuenta.md`.

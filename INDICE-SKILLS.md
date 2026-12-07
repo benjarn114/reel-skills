@@ -76,8 +76,7 @@ Para piezas de video — launch films, explicadores, charts animados, títulos, 
 
 ## 12. Juegos: Roblox y "game feel"
 
-- **`roblox-growth`** *(ver `skills/roblox-growth/SKILL.md`)* — lanzar un juego de Roblox: salir del gate 16+, ads del Creator Hub (objetivo, presupuesto, thumbnails), las 8 señales del algoritmo "Recommended for You", thumbnail/título y monetización con game passes.
-- **`game-feel-juice`** *(ver `skills/game-feel-juice/SKILL.md`)* — que un ataque, un contador de monedas o una recompensa se sientan "jugosos": caja de herramientas de capas de feedback (squash & stretch, hit-stop, camera shake, partículas, flash) y recetas paso a paso. Para micro-interacciones de web/app que no son juego: `web-app-animations`.
+- **`roblox`** *(ver `skills/roblox/SKILL.md`, se llama con `/roblox`)* — todo lo de Roblox en un solo lugar: trabajar con Rojo y Studio (qué ve Claude y cómo testear), mapas y assets que no parezcan IA, game feel/"juice" (capas de feedback y recetas de ataque, contador de monedas y cofre), salir del gate 16+, ads del Creator Hub, las 8 señales del algoritmo "Recommended for You", thumbnail/título y game passes. Sirve también para el "juice" de cualquier juego o app gamificada. Para la carpeta del juego, copiar [`ROBLOX-CLAUDE.md`](ROBLOX-CLAUDE.md) como `CLAUDE.md`. Para micro-interacciones de web/app que no son juego: `web-app-animations`.
 
 ---
 

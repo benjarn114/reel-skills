@@ -1,6 +1,6 @@
 # Análisis de Reels de Instagram — Documento final
 
-196 reels guardados, analizados con `yt-dlp` (video/caption) + Groq Whisper (transcripción de audio). (3 posts no se pudieron descargar — borrados o privados: 2 de la Tanda 4, 1 de la Tanda 5 — ver `links.md`.)
+197 reels guardados, analizados con `yt-dlp` (video/caption) + Groq Whisper (transcripción de audio). (3 posts no se pudieron descargar — borrados o privados: 2 de la Tanda 4, 1 de la Tanda 5 — ver `links.md`.)
 
 ---
 
@@ -2926,3 +2926,17 @@ Menciona que convirtió todo esto en una guía completa (pedirla comentando "GUI
 
 ---
 
+### 197.
+## rxz (@rxz) — https://www.instagram.com/p/DfThAOHqPEc/
+
+**Caption:** "Uníte al Discord para el rol OG." #robloxdev #robloxai #gamedev #claude #roblox #robloxstudios #robloxmap #vibecode
+
+**Transcripción:** "Tu mapa vibe-codeado parece slop total. Así se arregla. Solo necesitás estas tres skills. Uno: la skill de modelos 3D de Roblox, que convierte modelos que se ven así en esto. Dos: la skill de mapa de Roblox. La anterior genera las piezas; esta se asegura de que los jugadores puedan llegar a todas, rellena los huecos y esconde las señales de IA. Y tres: la skill de texturas de Roblox. La más chica de las tres pero la de más impacto: los jugadores detectan la IA con solo mirar las texturas, y esta skill lo arregla. Tu mapa se veía horrible solo porque no le diste a tu IA las herramientas correctas. Uníte al Discord, donde regalo todas estas skills, y comentá anti-slop y te las mando."
+
+**Qué dice / enseña:** Un mapa de Roblox generado con IA se delata en 3 capas, y cada una necesita su propia revisión: (1) los modelos 3D (formas toscas/genéricas), (2) el mapa en sí (piezas a las que el jugador no puede llegar, huecos, distribución que "huele" a IA), y (3) las texturas, que según el autor son lo que más rápido delata la IA. Las 3 skills están gateadas detrás del Discord y de comentar "anti-slop" (no se siguieron).
+
+**Herramientas/skills que menciona:** Tres skills propias del autor ("Roblox 3D model", "Roblox map", "Roblox texture"), distribuidas por Discord. No verificadas ni instaladas.
+
+**Cómo aplicarlo:** Al generar un mapa de Roblox con IA, revisarlo en esas 3 pasadas separadas: modelos, recorrido (que todo sea alcanzable caminando/saltando y no queden huecos) y texturas (reemplazar las genéricas por materiales/texturas coherentes, ej. de Polyhaven). Sumado a la skill `roblox`. Originalmente excluido como off-topic en la Tanda 4; recuperado el 2026-12-07 cuando el usuario empezó a hacer juegos de Roblox.
+
+---
