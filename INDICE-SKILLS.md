@@ -4,13 +4,16 @@ Mapa de qué skill de Claude Code llamar para cada tipo de trabajo (contenido, m
 
 Para instalar cualquiera de estas en otra máquina: copiarla a `~/.claude/skills/` (están todas en `skills/` o en `my-claude-setup/skills/` de este repo — ver `README.md`).
 
+**Codex** (app ChatGPT → Codex) lee las mismas skills desde `~/.agents/skills/` y se llaman con `$nombre` en vez de `/nombre`.
+
+**Actualizado 2026-12-16, después de la auditoría de skills del 14-dic:** saqué de este índice las 14 que se archivaron por no usarse: `motion-brief-writer`, `motion-prompt-writer`, `motion-effects`, `animated-chart`, `apple-launch-film`, `milestone-reveal`, `title-sequence-3d`, `newsletter-promo`, `loop-cover`, `model-showdown`, `vox-explainer`, `low-poly`, `find-skills` y `task-observer`. Están en `~/Desktop/Skills-archivadas/` por si alguna vuelve a hacer falta.
+
 ---
 
 ## 1. Guion, hooks y guión de reels/shorts/ads cortos
 
 - **`reel-script-writer`** — hooks, estructura de guion, ritmo de escritura, sound design y catálogo de formatos de ad para reels/shorts/TikToks/ads cortos. Destilada de las 196 fichas. Pedila cuando: escribo o mejoro el guion de un reel/short/TikTok, pido feedback de por qué un video no retiene, o busco ideas de formato de ad.
 - **`ad-creative`** — headlines, texto primario y variaciones para Google, Meta, LinkedIn y TikTok; ángulos frescos cuando una creatividad se fatiga; hipótesis de test con métrica/comparación/dirección esperada. Pedila cuando: tengo que decidir qué ad correr o matar, o necesito variantes de una campaña.
-- **`motion-brief-writer`** / **`motion-prompt-writer`** — convierten una idea suelta de gráfico animado en un brief preciso (datos reales, marca, duración) listo para que Claude Code lo construya. Pedilas antes de armar cualquier pieza animada para que no se inventen números ni se pierda la marca.
 
 ## 2. Ads y performance marketing (Meta/Google/LinkedIn/TikTok)
 
@@ -21,7 +24,7 @@ Para instalar cualquiera de estas en otra máquina: copiarla a `~/.claude/skills
 ## 3. Copywriting (landing pages, emails, UX copy)
 
 - **`copywriting`** — copy para homepage, landing, pricing, features, about; evita las muletillas típicas de IA ("no es X, es Y", listas "no X, no Y, no Z"). Pedila para: reescribir una página, un hero, un CTA, o cuando algo "suena a IA".
-- Para email y popups específicamente hay sub-referencias dentro de la familia de copywriting (ver sus propias skills si están instaladas: `emails`, `popups`, `offers`, `copy-editing`).
+- **`humanizer`** — reescribe un texto que suena a IA para que suene a persona, sin cambiar lo que dice. Pedila para pulir cualquier copy, caption o guion antes de publicarlo.
 
 ## 4. Animación y motion graphics EN VIDEO (ecosistema HyperFrames)
 
@@ -29,9 +32,8 @@ Para piezas de video — launch films, explicadores, charts animados, títulos, 
 
 - **`hyperframes`** — punto de entrada obligatorio antes de hacer/editar/renderizar cualquier video con HyperFrames (HTML → video).
 - **`hyperframes-cli`** / **`hyperframes-registry`** — CLI por tarea (scaffold, render, publish) y catálogo de ~450 bloques ya armados (transiciones, overlays, charts, type) antes de construir algo a mano.
-- **`motion-effects`** — 16 efectos premium listos (botón→player, card→workspace, chart morph, kinetic type, dock magnético, etc.) como un solo HTML loopeable.
-- **`animated-chart`** — gráfico animado en loop para LinkedIn/newsletter con los valores reales dados (barras que se vuelven línea, contador, antes/después).
-- **`apple-launch-film`** / **`launch-video`** / **`milestone-reveal`** / **`title-sequence-3d`** / **`newsletter-promo`** / **`loop-cover`** / **`model-showdown`** / **`slideshow`** / **`vox-explainer`** — formatos específicos de video (launch estilo Apple, trailer de producto, reveal de número/milestone, intro 3D, promo de newsletter, cover GIF loopeable, comparación de 3 modelos de IA, slideshow, explicador con voz).
+- **`launch-video`** / **`slideshow`** — video de lanzamiento de producto de 30–45 s y presentación en vivo con modo presentador.
+- **`explicador-envio`** — video explicador de compra y envío (motion, voz en off, música y SFX) más el mail de confirmación de pedido para Shopify.
 - **`brag`** / **`brag-slim`** — convierte el proyecto/código actual (o una URL) en un video corto de "mirá lo que armé".
 - **`reel-export`** — pasa cualquier video horizontal/cuadrado a 9:16 listo para subir sin que Instagram/TikTok lo rechace.
 - **`reference-to-motion`** / **`remotion-to-hyperframes`** / **`style-sampling`** / **`reverse-any-video`** — partir de una referencia visual o un video de Remotion/otro y reconstruirlo en HyperFrames.
@@ -55,6 +57,7 @@ Para piezas de video — launch films, explicadores, charts animados, títulos, 
 
 - **`vibecoding-launch-checklist`** — destilada de las 196 fichas: checklist de seguridad, pagos, migraciones, CI/CD y legal antes de lanzar algo hecho mayormente con un agente de IA. Pedila antes de poner en producción cualquier proyecto vibecoded.
 - **`security-review`** — revisión de seguridad del diff/branch actual (más técnica, nivel código).
+- **`ponytail-audit`** — auditoría del repo entero: bugs, seguridad, qué rompe con carga, código sin tests y qué se puede borrar. Correrla una vez antes de lanzar, junto con `vibecoding-launch-checklist`.
 
 ## 8. Research y lectura de redes/plataformas (solo lectura)
 
@@ -62,8 +65,6 @@ Para piezas de video — launch films, explicadores, charts animados, títulos, 
 
 ## 9. Gestión y mejora continua de este mismo sistema de skills
 
-- **`find-skills`** — para cuando no sé si ya existe una skill para algo nuevo que necesito.
-- **`task-observer`** — detecta durante el trabajo si algo se repite y merece convertirse en skill nueva.
 - **`skill-creator`** — para armar una skill nueva desde cero con el formato correcto.
 
 ## 10. Marcas de ecommerce nuevas (antes de hacer anuncios)
@@ -76,7 +77,16 @@ Para piezas de video — launch films, explicadores, charts animados, títulos, 
 
 ## 12. Juegos: Roblox y "game feel"
 
-- **`roblox`** *(ver `skills/roblox/SKILL.md`, se llama con `/roblox`)* — todo lo de Roblox en un solo lugar: trabajar con Rojo y Studio (qué ve Claude y cómo testear), mapas y assets que no parezcan IA, game feel/"juice" (capas de feedback y recetas de ataque, contador de monedas y cofre), salir del gate 16+, ads del Creator Hub, las 8 señales del algoritmo "Recommended for You", thumbnail/título y game passes. Sirve también para el "juice" de cualquier juego o app gamificada. Para la carpeta del juego, copiar [`ROBLOX-CLAUDE.md`](ROBLOX-CLAUDE.md) como `CLAUDE.md`. Para micro-interacciones de web/app que no son juego: `web-app-animations`.
+- **`roblox-video`** / **`roblox-town-script`** — shorts verticales de historias «In this town…» con Roblox Studio (guion, voz, sets, captura y edición) y los guiones de esas historias.
+- **`roblox`** *(ver `skills/roblox/SKILL.md`, se llama con `/roblox`; en Codex, `$roblox`)* — todo lo de Roblox en un solo lugar: trabajar con Rojo y Studio (qué ve Claude y cómo testear), mapas y assets que no parezcan IA, game feel/"juice" (capas de feedback y recetas de ataque, contador de monedas y cofre), salir del gate 16+, ads del Creator Hub, las 8 señales del algoritmo "Recommended for You", thumbnail/título y game passes. Sirve también para el "juice" de cualquier juego o app gamificada. Para la carpeta del juego, copiar [`ROBLOX-CLAUDE.md`](ROBLOX-CLAUDE.md) como `CLAUDE.md`. Para micro-interacciones de web/app que no son juego: `web-app-animations`.
+
+## 13. Forma de trabajar con código y sesiones largas
+
+- **`savvy-flow`** — orquesta un trabajo grande: planea, reparte las tareas entre agentes por nivel (fable, heavy, careful, medium, light) y revisa lo que entregan. Con `savvy-progress` muestra el progreso de cada agente. En Codex: `$savvy-flow`.
+- **`brainstorming`** — antes de construir algo nuevo: preguntas, enfoques y un diseño aprobado antes de escribir código.
+- **`systematic-debugging`** — encontrar la causa raíz de un bug antes de proponer un arreglo.
+- **`ponytail`** — modo «dev perezoso»: el cambio más chico que resuelve todo, sin código de más.
+- **`handoff`** — arma un `HANDOFF.md` (objetivo, estado, archivos, intentos fallidos, próximos pasos) para seguir en una sesión nueva sin perder nada.
 
 ---
 
