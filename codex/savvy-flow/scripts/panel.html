@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Agentes · savvy-flow</title>
+<style>
+:root{--t:#1f1f1f;--s:#6b6b68;--m:#9a9a96;--k:#ecebe8;--ln:#e4e4e1;--tile:#f4f3f0;--bg:#fbfaf8;--dot:#d9d8d4}
+@media (prefers-color-scheme: dark){:root{--t:#ececec;--s:#a8a8a4;--m:#7d7d79;--k:#2c2c2b;--ln:#333331;--tile:#262625;--bg:#1b1b1a;--dot:#3a3a38}}
+html{background:var(--bg) radial-gradient(circle,var(--dot) 1px,transparent 1.3px) 8px 8px/16px 16px;min-height:100%}
+body{margin:0;padding:14px 16px 28px;color:var(--t);font:13px -apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',sans-serif}
+#band{height:22px}
+h1{font-size:14px;font-weight:600;margin:16px 0 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.tile{background:var(--tile);border-radius:8px;padding:6px 9px 7px}
+.tile span{color:var(--s);font-size:11px}
+.tile b{display:block;font-size:15px;font-weight:600;font-variant-numeric:tabular-nums;margin-top:2px}
+.sec{color:var(--s);font-size:11px;margin:16px 0 0}
+.row{display:grid;grid-template-columns:42px 1fr 18px;column-gap:0;padding:9px 0 10px;border-bottom:1px solid var(--ln)}
+.row>.m{grid-column:1;grid-row:1/span 3;margin-top:2px}
+.tt{grid-column:2;grid-row:1;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.planned .tt{color:var(--s)}
+.mk{grid-column:3;grid-row:1;justify-self:end;margin-top:1px}
+.meta{grid-column:2/span 2;grid-row:2;font-size:11px;color:var(--s);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:3px}
+.planned .meta{color:var(--m)}
+.pr{grid-column:2/span 2;grid-row:3}
+.ln2{display:flex;justify-content:space-between;gap:10px;font-size:11px;font-variant-numeric:tabular-nums;margin-top:4px}
+.ln2 .sp{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ln2 .st{color:var(--s);white-space:nowrap}
+.bar{height:4px;border-radius:2px;background:var(--k);margin-top:5px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:2px}
+.empty{color:var(--s);margin-top:22px;line-height:1.5}
+.live{animation:p 1.6s ease-in-out infinite}@keyframes p{50%{opacity:.3}}
+@media (prefers-reduced-motion: reduce){.live{animation:none}}
+</style>
+</head>
+<body>
+<div id="band"></div>
+<div id="app"></div>
+<script type="module">
+import { bandSvg, mascot, colorOf, label, MASCOT_CSS, xml } from '/sprites.mjs'
+
+document.head.insertAdjacentHTML('beforeend', `<style>${MASCOT_CSS}</style>`)
+
+const TIER_MODEL = { fable: ['gpt-6.3-astra', 'high'], heavy: ['gpt-6.2-sol', 'xhigh'], careful: ['gpt-6.2-sol', 'high'], medium: ['gpt-6.2-sol', 'medium'], light: ['gpt-6.2-sol', 'low'] }
+const model = id => (id ? id.replace(/^gpt-/i, 'GPT-').replace(/-([a-z])/g, (_, c) => ' ' + c.toUpperCase()) : '—')
+const tok = n => (n >= 1e6 ? `${(n / 1e6).toFixed(1)}M` : n >= 1e3 ? `${Math.round(n / 1e3)}k` : String(Math.round(n || 0)))
+const time = ms => {
+  const s = Math.max(0, Math.round(ms / 1000)), h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), ss = String(s % 60).padStart(2, '0')
+  return h ? `${h}:${String(m).padStart(2, '0')}:${ss}` : `${m}:${ss}`
+}
+const sprite = (costume, walking, dim) => `<svg class="m" width="33" height="31" viewBox="0 0 33 31">${mascot(0, 0, costume, dim, walking)}</svg>`
+
+const mark = (status, color) => {
+  const d =
+    status === 'running' ? `<circle class="live" cx="8" cy="8" r="3.5" fill="${color}"/>`
+    : status === 'done' ? `<path d="M3 8l3.5 3.5 6.5-7" fill="none" stroke="#3B9C5F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>`
+    : status === 'failed' ? `<path d="M4 4l8 8M12 4l-8 8" stroke="#D0453F" stroke-width="1.8" stroke-linecap="round"/>`
+    : `<circle cx="8" cy="8" r="5" fill="none" stroke="#9a9a96" stroke-width="1.4"/><path d="M8 5.5v2.8l1.8 1.2" fill="none" stroke="#9a9a96" stroke-width="1.4" stroke-linecap="round"/>`
+  return `<svg class="mk" width="16" height="16" viewBox="0 0 16 16">${d}</svg>`
+}
+
+function runRow(a, now) {
+  const color = colorOf(a.tier)
+  const ctx = a.ctxMax ? Math.min(100, Math.round((a.ctxTokens / a.ctxMax) * 100)) : 0
+  const prog = a.status === 'done' ? 1 : a.stepTotal ? Math.min(1, (a.stepDone || 0) / a.stepTotal) : null
+  const meta = [`${model(a.model)}${a.effort ? ' · ' + a.effort : ''}`]
+  if (a.round > 1) meta.push(`ronda ${a.round}`)
+  if (a.status === 'failed') meta.push('error')
+  const steps = a.stepTotal ? `${a.stepDone || 0}/${a.stepTotal}${a.stepNote ? ' · ' + a.stepNote : ''}` : ''
+  const stats = [a.ctxMax ? `ctx ${ctx}%` : '', a.tokens ? tok(a.tokens) : '', time((a.endedAt ?? now) - a.startedAt)].filter(Boolean).join(' · ')
+  // Sin pasos informados, la barra muestra el contexto, en gris.
+  const fill = Math.round(100 * (prog ?? ctx / 100))
+  return `<div class="row">${sprite(a.costume, a.status === 'running')}
+<div class="tt">${a.n ? a.n + '. ' : ''}${xml(a.title)}</div>${mark(a.status, color)}
+<div class="meta"><span style="color:${color}">${xml(a.tier === 'other' ? a.role || 'otro' : a.tier)}</span>&nbsp; ${xml(meta.join('  ·  '))}</div>
+<div class="pr"><div class="ln2"><span class="sp">${xml(steps)}</span><span class="st">${stats}</span></div>
+<div class="bar"><i style="width:${fill}%;background:${prog === null ? 'var(--m)' : color}"></i></div></div></div>`
+}
+
+function plannedRow(p) {
+  const color = colorOf(p.tier || 'other')
+  const [id, effort] = TIER_MODEL[p.tier] ?? []
+  const meta = [id ? `${model(id)} · ${effort}` : '']
+  if (p.after?.length) meta.push(`después de ${p.after.join(', ')}`)
+  return `<div class="row planned">${sprite(p.tier || 'other', false, true)}
+<div class="tt">${p.n}. ${xml(p.title)}</div>${mark('planned')}
+<div class="meta"><span style="color:${color}">${xml(p.tier || 'otro')}</span>&nbsp; ${xml(meta.filter(Boolean).join('  ·  '))}</div></div>`
+}
+
+function render(s) {
+  if (!s.flow) return ['', `<p class="empty">Todavía no hay ningún flujo.<br>Arrancá uno en Codex con <b>$savvy-flow</b> y la tarea.</p>`]
+  const f = s.flow, now = s.now, runs = s.runs
+  const running = runs.filter(a => a.status === 'running'), finished = runs.filter(a => a.status !== 'running')
+  const start = Math.min(...runs.map(a => a.startedAt)), end = Math.max(...runs.map(a => a.endedAt ?? now))
+  const tile = (k, v, hint = '') => `<div class="tile"${hint ? ` title="${xml(hint)}"` : ''}><span>${k}</span><b>${v}</b></div>`
+  const q = s.quota
+  const sec = (name, list) => (list.length ? `<p class="sec">${name} · ${list.length}</p>${list.join('')}` : '')
+  document.title = `${label(f)} · ${f.title}`
+  return [
+    bandSvg(f, document.body.clientWidth - 32, running.length > 0),
+    `<h1>${xml(f.title)}</h1>
+<div class="tiles">${tile('Cupo 5 h', q?.primary != null ? `${Math.round(q.primary)}%` : '—', q?.secondary != null ? `Semanal: ${Math.round(q.secondary)}%` : 'Aparece cuando un agente usa el modelo')}${tile('Tokens', tok(runs.reduce((n, a) => n + (a.tokens || 0), 0)))}${tile('Tiempo', runs.length ? time(end - start) : '0:00')}</div>
+${sec('Trabajando', running.map(a => runRow(a, now)))}${sec('Terminados', finished.map(a => runRow(a, now)))}${sec('Planeados', s.planned.map(plannedRow))}
+${runs.length || s.planned.length ? '' : '<p class="empty">Todavía no hay subagentes.</p>'}`,
+  ]
+}
+
+let last = ''
+async function tick() {
+  let out
+  try {
+    out = render(await (await fetch('/state', { cache: 'no-store' })).json())
+  } catch {
+    out = ['', '<p class="empty">Codex está cerrado. El panel vuelve cuando lo abras y arranques un flujo.</p>']
+  }
+  const key = out.join('')
+  if (key !== last) {
+    last = key
+    document.getElementById('band').innerHTML = out[0]
+    document.getElementById('app').innerHTML = out[1]
+  }
+  setTimeout(tick, 1000)
+}
+addEventListener('resize', () => { last = '' })
+tick()
+</script>
+</body>
+</html>

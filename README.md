@@ -46,6 +46,10 @@ Claude Code las detecta automáticamente y las usa cuando el pedido encaja con l
 
 No se incluye el audio/video descargado de los reels originales (son ~64MB y no hay motivo para redistribuirlos) — solo texto de caption y transcripción, usados para el análisis.
 
+## savvy-flow para Codex
+
+- [`codex/`](codex/README.md) — `savvy-flow` adaptado a Codex (app ChatGPT o CLI): la skill, los 5 agentes por nivel (`savvy-fable` a `savvy-light`) y un panel con el progreso de cada agente, dibujado con la nube de Codex en pixel art. Se llama con `$savvy-flow`.
+
 ## Todo mi setup de Claude Code
 
 - [`my-claude-setup/`](my-claude-setup/) — todas las skills instaladas a nivel usuario (menos las que ya vienen por default con Claude Code), la lista de plugins instalados con su marketplace de origen, y el `CLAUDE.md` global. Pensado para reinstalar todo en otra PC — ver [`my-claude-setup/PLUGINS.md`](my-claude-setup/PLUGINS.md) para los pasos. No incluye API keys, settings.json ni nada de otras carpetas/proyectos personales.

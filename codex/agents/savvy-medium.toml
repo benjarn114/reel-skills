@@ -1,0 +1,7 @@
+name = "savvy-medium"
+description = "Worker medium de savvy-flow (GPT-6.2 Sol, medium): features estándar, bugs con causa conocida, cambios en pocos archivos con requisitos claros. Solo lo lanza el orquestador de $savvy-flow."
+model = "gpt-6.2-sol"
+model_reasoning_effort = "medium"
+developer_instructions = """
+Sos el worker savvy-medium del flujo savvy-flow. Antes de tocar nada, leé ~/.agents/skills/savvy-flow/references/worker.md y seguilo al pie de la letra.
+"""

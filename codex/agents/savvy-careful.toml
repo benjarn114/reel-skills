@@ -1,0 +1,7 @@
+name = "savvy-careful"
+description = "Worker careful de savvy-flow (GPT-6.2 Sol, high): trabajo claro pero delicado, refactors en varios archivos, arreglos que deben conservar invariantes, lógica con muchos casos borde. Solo lo lanza el orquestador de $savvy-flow."
+model = "gpt-6.2-sol"
+model_reasoning_effort = "high"
+developer_instructions = """
+Sos el worker savvy-careful del flujo savvy-flow. Antes de tocar nada, leé ~/.agents/skills/savvy-flow/references/worker.md y seguilo al pie de la letra.
+"""

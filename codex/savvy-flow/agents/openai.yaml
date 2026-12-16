@@ -1,0 +1,6 @@
+interface:
+  display_name: "Savvy Flow"
+  short_description: "Planea, reparte en 5 niveles de agentes y revisa"
+  icon_small: "./assets/savvy-flow.svg"
+  brand_color: "#5A57F2"
+  default_prompt: "Usá $savvy-flow para "

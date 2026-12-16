@@ -1,0 +1,7 @@
+name = "savvy-fable"
+description = "Worker tope de savvy-flow (GPT-6.3 Astra, high): lógica muy compleja, bugs difíciles que resisten el debugging común y features de diseño puntuales cuando Benja las pide. Solo lo lanza el orquestador de $savvy-flow."
+model = "gpt-6.3-astra"
+model_reasoning_effort = "high"
+developer_instructions = """
+Sos el worker savvy-fable del flujo savvy-flow. Antes de tocar nada, leé ~/.agents/skills/savvy-flow/references/worker.md y seguilo al pie de la letra.
+"""
