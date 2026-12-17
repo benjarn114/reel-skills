@@ -19,6 +19,16 @@ Principios acumulados de varios reels guardados sobre qué hace que un video cor
 - Hook "Misma X. Mismo Y. Solo cambió Z." (comparación lado a lado donde solo cambia el producto/la mejora) — muestra el valor sin explicarlo.
 - Hook de cadena de preguntas en segunda persona ("¿Y si…? ¿Y si…? ¿Y si…?") en ritmo rápido, cada pregunta un problema distinto que el producto resuelve.
 
+### Estructura fija de hooks (pedida por Benja el 17/12/2026; usarla por defecto en todos sus reels)
+- **0–3 s, capas alineadas:** visual, texto y voz dicen lo mismo a la vez. El visual arranca en plena acción o ya con el resultado; el texto en pantalla tiene de 5 a 8 palabras; la voz, menos de 10, sin saludo ni rodeo. Contar las palabras antes de proponer.
+- **Contexto inmediato:** desde el primer segundo se entiende de qué tema o situación se trata.
+- **0–2 s, afirmación comprobable:** un dato, un plazo o un contraste concreto, no una exageración vaga.
+- **2–4 s, puente anti-escepticismo:** una prueba en pantalla, el error común que reemplaza o un giro contraintuitivo.
+- **Desde los 4 s, solución directa:** el paso real apenas cierra el puente, sin relleno («te muestro cómo en 30 segundos» es relleno).
+- **Si suena exagerado:** problema + giro + solución, o resultado primero + cómo se logró.
+- **Entrega:** 3 aperturas para elegir, que cambian solo el arranque (visual + texto + voz).
+- Serie «Faltan N días»: el número va igual; si la cara no está al arrancar, «Faltan N días» va chiquito arriba del texto.
+
 ## Generar y validar la idea antes de escribir (workflow de 2 mensajes)
 En vez de pedirle a Claude "inventate un reel viral" de una (da un guion genérico que le serviría a cualquiera), pedirlo en dos pasos: mensaje 1 — "este es mi tema, buscá 10 problemas de este tema que preocupen a la gente y para cada uno inventá una pregunta potente que dé ganas de ver el video hasta el final" (genera 10 preguntas-problema, no un guion); mensaje 2 — "elegí la pregunta más potente y escribí un guion de 30 segundos: la primera frase tiene que enganchar, explicá simple, terminá con una pregunta para los comentarios". Antes de grabar, validar que el tema ya tuvo tracción: buscar si otros creadores consiguieron vistas con esa pregunta puntual; si no hay evidencia, descartarla y probar la siguiente de las 10 en vez de filmar a ciegas — post #151, Tonyshev.
 

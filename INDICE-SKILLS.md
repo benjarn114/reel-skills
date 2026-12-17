@@ -13,6 +13,7 @@ Para instalar cualquiera de estas en otra máquina: copiarla a `~/.claude/skills
 ## 1. Guion, hooks y guión de reels/shorts/ads cortos
 
 - **`reel-script-writer`** — hooks, estructura de guion, ritmo de escritura, sound design y catálogo de formatos de ad para reels/shorts/TikToks/ads cortos. Destilada de las 196 fichas. Pedila cuando: escribo o mejoro el guion de un reel/short/TikTok, pido feedback de por qué un video no retiene, o busco ideas de formato de ad.
+  - Estructura fija de hooks de Benja (0–4 s: capas alineadas, afirmación comprobable, puente, solución; 3 aperturas): `reel-script-writer` → «Hook» → «Estructura fija de hooks».
 - **`ad-creative`** — headlines, texto primario y variaciones para Google, Meta, LinkedIn y TikTok; ángulos frescos cuando una creatividad se fatiga; hipótesis de test con métrica/comparación/dirección esperada. Pedila cuando: tengo que decidir qué ad correr o matar, o necesito variantes de una campaña.
 
 ## 2. Ads y performance marketing (Meta/Google/LinkedIn/TikTok)
