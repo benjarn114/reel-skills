@@ -57,6 +57,7 @@ Para piezas de video — launch films, explicadores, charts animados, títulos, 
 ## 7. Seguridad, pagos, legal y checklist antes de lanzar ("vibecoding")
 
 - **`vibecoding-launch-checklist`** — destilada de las 196 fichas: checklist de seguridad, pagos, migraciones, CI/CD y legal antes de lanzar algo hecho mayormente con un agente de IA. Pedila antes de poner en producción cualquier proyecto vibecoded.
+- **Apps con suscripción** (onboarding, paywall, reseñas, token de push, período de gracia): todavía no hay skill; está en `cosas-para-tener-en-cuenta.md` → «Apps con suscripción».
 - **`security-review`** — revisión de seguridad del diff/branch actual (más técnica, nivel código).
 - **`ponytail-audit`** — auditoría del repo entero: bugs, seguridad, qué rompe con carga, código sin tests y qué se puede borrar. Correrla una vez antes de lanzar, junto con `vibecoding-launch-checklist`.
 

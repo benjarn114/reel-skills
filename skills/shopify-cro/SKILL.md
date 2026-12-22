@@ -15,6 +15,7 @@ Lo acumulado de varios reels guardados sobre qué mueve de verdad la conversión
 - **D (sobrevalorado según él):** sticky add to cart — post #171, Nathan Perdriau. Contradicción: Flix Ecom reporta que pasó de 4% a 7% de conversión al agregarlo — post #172, Flix Ecom. Es un dato anecdótico contra una opinión: testearlo en cada tienda en vez de asumir cualquiera de las dos.
 - **E (lo mínimo esperable):** garantía/reversión de riesgo; hace falta, pero todos la tienen, así que no diferencia — post #171, Nathan Perdriau.
 - Ranking de tácticas de CRO de toda la tienda: rediseñar el homepage completo es tier D (casi nadie llega ahí desde tráfico pago); pop-ups de "gastá X y ganá Y" tier C; acelerar la velocidad mobile tier B; reviews justo al lado del botón de "agregar al carrito" tier A (la confianza tiene que estar donde se toma la decisión); resumen de envío/devoluciones/talle en una sola línea arriba del fold de la PDP tier A (los clientes no leen, y baja los tickets de soporte); mejorar la conversión de segunda compra (retención) tier S — post #121, Jessie Hackett.
+- Imágenes: mostrá el «después» (la mañana en la que el problema ya no está), no solo el producto sobre fondo blanco con características. Que sea una escena creíble, no una promesa de resultado — post #212, Luca Valori.
 
 ## 2. Playbook de PDP (orden de trabajo)
 1. Carga en menos de 2 s.
@@ -27,6 +28,7 @@ Lo acumulado de varios reels guardados sobre qué mueve de verdad la conversión
 
 - Menos fricción en el descuento = más conversión: que el cliente pueda copiar el código de primera compra (ej. 15% off) desde el banner y aplicarlo directo en el carrito; combinado con un bundle arma una oferta fuerte. Sumar un upsell que resuelva el próximo problema del cliente después del primer producto, slider de reseñas y videos UGC del producto — post #181, Ronan McDonnell (ad de Sternify, una app de secciones de PDP y cart drawer).
 - Testear variantes de la PDP de forma sistemática contra tráfico real (con apps de A/B testing conocidas o la integración real de Shopify) en vez de decidir a ojo. El reel que lo propone es un ad de una plataforma sin nombre con números no verificables ("+3,2%"): rescatar solo la idea, no la herramienta — post #144, John.
+- Escalera para revisar una landing — post #205, Nunes: (1) un CTA claro sin scrollear; (2) Core Web Vitals aprobados en PageSpeed Insights; (3) formularios con errores al lado del campo y autocompletado; (4) titular distinto según de dónde viene la visita; (5) mapas de calor y tests A/B. Los pasos 1 a 3 van siempre; el 5, recién con visitas suficientes para que el test diga algo.
 
 ## 3. Auditoría de settings de Shopify (antes de escalar ads)
 Siete checks con su ruta en el panel:
@@ -51,4 +53,4 @@ Siete checks con su ruta en el panel:
 ## Cómo usarlo
 Al tomar una tienda (propia o de un cliente): primero correr la auditoría de settings (sección 3) y los checks de confianza (sección 4), que son rápidos y no dependen de testear; después auditar la PDP de arriba hacia abajo en el tier list (sección 1) siguiendo el playbook (sección 2), empezando por velocidad y prueba social alineada al ad. Lo marcado como contradicción (sticky add to cart, urgencia) se resuelve con un A/B test en esa tienda, no con opinión. Para los creativos de los ads que mandan tráfico, usar `ad-creative`; para relevar o armar una marca nueva desde cero, `nueva-marca`.
 
-Fuente: análisis de reels guardados en `~/Downloads/reels-analysis/DOCUMENTO.md` (posts #120, #121, #125, #144, #171, #172, #173, #181, en orden).
+Fuente: análisis de reels guardados en `~/Downloads/reels-analysis/DOCUMENTO.md` (posts #120, #121, #125, #144, #171, #172, #173, #181, #205, #212, en orden).

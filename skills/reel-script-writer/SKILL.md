@@ -52,6 +52,14 @@ Alternar oraciones largas con oraciones muy cortas (máx. 5 palabras) para gener
 ## Anatomía de un reel de producto que viraliza
 Hook doble (visual + texto) → punto de vista narrativo que hace que el espectador "juzgue" la escena (ej. filmar desde los ojos de otro personaje) → explicar visualmente el concepto sin esfuerzo → sincronizar movimiento/edición para que sea satisfactorio de ver → a mitad de video, un "pattern break" (un giro visual brusco) que haga de bisagra hacia el pitch real → CTA de venta al cierre. Primero se construye el entretenimiento, el pitch entra después del pattern break, nunca al revés.
 
+## Estructuras completas vistas en reels que funcionaron
+- **Un objeto = una idea** — post #223, whatopia: imagen simple (una torre de Jenga) → regla contraintuitiva («nunca es el último bloque») → ejemplos cotidianos con la misma frase repetida → escalada → dato con fuente → la misma imagen dada vuelta en positivo → orden final de cuatro palabras. El objeto se ve todo el tiempo. Los estudios que se citen, con la fuente buscada antes.
+- **Test con puntaje** — post #205, Nunes: «¿qué % sos?», cinco escalones de fácil a difícil y una barra que baja en cada uno; la gente se queda para ver hasta dónde llega. No inventar porcentajes: usar niveles o puntos.
+- **Construir en público** — post #211, Tuff Labs: quiénes somos → una sola lección concreta → cómo se ve en lo que hacemos → en qué día vamos.
+- **Pedir consejo de verdad** — Ethan Dunn (https://www.instagram.com/p/DgvhzdSiDto/): contar un problema propio y real y pedir que decidan. Da un motivo para comentar mejor que «comentá X».
+- **Chat como apertura** — post #227, John Stark: arrancar con una conversación animada donde alguien reacciona al trabajo y recién después mostrarlo. Si es inventada, que se note que es una dramatización.
+- **Cierre en grilla** — post #207, Leonix: mostrar todas las opciones juntas y preguntar cuál es la mejor.
+
 ## Edición / sound design
 - Match cut: alinear el punto de foco visual entre el final de un plano y el inicio del siguiente para una transición invisible.
 - Asignar un efecto de sonido específico y CONSISTENTE a cada tipo de momento (hook, reveal, transición, caption/text pop, zoom, CTA) — elegir 2-3 y repetirlos siempre igual, no usar ninguno ni saturar con todos a la vez. La consistencia es lo que se percibe como intencional.
@@ -89,6 +97,8 @@ Ampliación (~45 formatos más, mismo trend repetido por varias cuentas de marke
 
 Ejemplo armado — ad de app con mecánica social: hook "Tu [objeto cotidiano] ahora puede [algo inesperado]" ("tu alarma ahora puede hacerte competir con tu mejor amigo") → la mecánica en 3 pasos concretos con números (misma alarma a las 7 a.m., misión de 10 flexiones, castigo: Instagram y TikTok bloqueados hasta caminar 500 pasos) → CTA de compartir que sale de la propia mecánica ("mandáselo al amigo al que le ganarías") → nombre del producto recién al final — post #158, Wakn up.
 
+Marcas para mirar en la Ad Library, cada una por una cosa — post #231, Hook & Scale: Chubbies (entretener), Quince (volumen), Caraway (ofertas y packs), Bombas (imagen simple, un mensaje), Laura Geller (la fundadora a cámara), Poo-Pourri (humor).
+
 ## Banco de ideas de contenido para marca personal / servicios (coaches, consultores, founders)
 35 ángulos que construyen conexión → confianza → negocio: por qué empezaste, tu primer cliente, tu fracaso más grande, tu lección más cara, tu mayor quiebre, cuando casi renunciaste, lo que nunca repetirías, a quién ayudás (y a quién NO), tus frameworks característicos, tus creencias de negocio más fuertes, historias de éxito/antes-después de clientes, conversaciones francas con clientes, objeciones que superaste, tu oferta explicada a fondo, qué compran realmente los clientes, por qué sos distinto, mitos de la industria, opiniones de negocio impopulares, errores típicos de tu audiencia. Elegir una idea por semana y convertirla en guion con los frameworks de arriba, en vez de arrancar cada video sin tema definido.
 
@@ -110,4 +120,4 @@ Copiar el formato de creadores virales que van directo al grano sin hook tradici
 ## Automatizar el análisis de reels guardados con Claude
 En vez de mirar cada reel a mano, se le puede pasar a Claude una lista de varios links de video juntos y pedirle transcripción + estructura narrativa + análisis de hook + patrones comunes entre todos (batch analysis) — exactamente el enfoque que ya usa este mismo proyecto (`~/Downloads/reels-analysis/`). Es el mismo principio que describe la idea de una "skill de viralidad": analizar los reels que mejor funcionan en un nicho y generar guiones nuevos a partir de esos patrones, en vez de empezar cada guion desde cero.
 
-Fuente: análisis de reels guardados en `~/Downloads/reels-analysis/DOCUMENTO.md` (posts #3, #10, #14, #16, #35, #36, #38, #39, #42, #44, #52, #55, #63, #64, #69, #71, #73, #76, #77, #81, #87, #89, #94, #96, #97, #98, #104, #105, #114, #116, #118, #130, #132, #134, #141, #142, #143, #145, #146, #151, #158, #194 del documento).
+Fuente: análisis de reels guardados en `~/Downloads/reels-analysis/DOCUMENTO.md` (posts #3, #10, #14, #16, #35, #36, #38, #39, #42, #44, #52, #55, #63, #64, #69, #71, #73, #76, #77, #81, #87, #89, #94, #96, #97, #98, #104, #105, #114, #116, #118, #130, #132, #134, #141, #142, #143, #145, #146, #151, #158, #194, #205, #207, #211, #223, #227, #231 del documento).

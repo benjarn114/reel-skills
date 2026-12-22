@@ -29,6 +29,7 @@ Los números de costos, umbrales y tiempos de las secciones 4 a 8 son casos repo
 - Para verificar que algo funciona, el usuario tiene que darle Play en Studio y pasar lo que vio y el texto literal del panel Output (o un screenshot). Dejá `print`/`warn` con prefijo `[DEBUG]` en los puntos clave para que el Output diga qué pasó.
 - Sin ese reporte, Claude solo puede hacer revisión estática (leer el código y seguir la lógica): nunca dar por "arreglado" algo que no se probó en Play.
 - Memoria entre sesiones: una bóveda de Obsidian (notas en markdown que Claude lee y escribe) sirve como memoria externa del agente para no perder el progreso del juego entre sesiones — post #156, Chippy.
+- Trucos de Studio — post #199, agilebot_dev: si no sabés para dónde mira un asiento, ponele un decal en la cara Front; si un cilindro no se deja escalar en un eje, clic derecho → Union y escalalo libre; para alargar piezas sin deformarlas hay plugins de resize (revisalos antes de instalar).
 
 ## 2. Mapas y assets que no parezcan "AI slop"
 Un mapa generado con IA se delata en 3 capas; revisalo en 3 pasadas separadas — post #197, rxz:
@@ -40,6 +41,10 @@ Recursos:
 - **Polyhaven**: modelos 3D, texturas y otros assets de alta calidad y gratis — post #156, Chippy.
 - **Rig Directors**: genera animaciones de personaje con una sola frase (emotes, hero landing, movimientos de boxeo) — post #156, Chippy.
 - Las skills de "anti-slop" del autor del post #197 (modelos, mapa, texturas) y la checklist de tienda del post #160 están gateadas por Discord/DM: no verificadas ni instaladas. No instalar skills de terceros sin revisarlas antes (ver `vibecoding-launch-checklist`, sección de supply chain).
+
+**Primero cajas grises (blockout)** — post #200, yorusdevs: pedí un plan, corregilo y recién ahí dale el OK. El primer hito va sin modelos ni texturas, solo el juego andando. Si con cajas no es divertido, con arte tampoco. Después van los modelos zona por zona y las texturas al final.
+
+**Estilo «stud» para describirle a la IA** — posts #206 y #207, Leonix: criaturas de bloques con relieve de studs, contorno negro grueso, un color dominante + dorado + un acento que brilla, base circular decorada y pocas partículas. Usá las mismas reglas en toda la familia de assets: la coherencia es lo que se ve profesional. El plugin del autor es pago y no está verificado.
 
 ## 3. Game feel / "juice"
 Un efecto que "funciona pero no se siente nada" se arregla apilando capas de feedback, una a la vez, no con un solo efecto más grande.
@@ -102,6 +107,14 @@ Sirve de plantilla para cualquier recompensa (logro, level up, compra exitosa de
 - Poné el máximo de capas en el mejor momento y en el final (peak-end rule) — post #137, bendoescareer.
 - En la UI del juego (menús, tienda): responder en menos de 400 ms, animaciones de menos de 300 ms e interrumpibles — post #137, bendoescareer.
 
+### 3.5 Pulido rápido: 5 cosas que hacen ver barato un juego
+Post #202, SoySauce Dev:
+1. Dos piezas en el mismo lugar que parpadean (z-fighting): corré una 0,1 studs.
+2. UI armada con formas sueltas o emojis: usá íconos de verdad.
+3. Brillos hechos con rectángulos blancos: usá partículas y beams.
+4. Tutorial de diapositivas: cuatro palabras y flechas que salen del jugador hacia el objetivo.
+5. Acciones sin reacción: cada clic con un sonido, un pop y una sacudida chica (sin pasarse, ver 3.4).
+
 ## 4. Lanzamiento: salir del gate 16+
 - Todo juego nuevo arranca en una prueba donde solo lo juegan mayores de 16 con edad verificada (ni chicos de 5 a 8 ni "Select" de 9 a 15). No es un bug ni un ban, es la línea de largada — post #159, Oksitaine.
 - El fast review de 50.000 Robux (bloqueados 90 días) no hace falta: el autor sacó dos juegos sin pagarlo — post #159, Oksitaine.
@@ -144,6 +157,8 @@ Las 8 señales oficiales, de mayor a menor peso (post #165, Oksitaine):
 7. **Días con gasto**: cuenta en cuántos días gastan, no cuánto. Vendé algo que se compre de nuevo.
 8. **Robux promedio por jugador**: el que no gasta también entra en el promedio.
 
+Tres circuitos para la señal 3 (retorno), del caso Grow a Garden — post #203, Yelik Dev: algo crece mientras el jugador no está; la tienda rota y se renueva; otros te pueden sacar lo tuyo y hay que cuidarlo. Pregunta de control: ¿qué cambió en el juego mientras no estaba? Si la respuesta es «nada», no tiene motivo para volver.
+
 ## 7. Thumbnail y título
 - El thumbnail personalizado es obligatorio para entrar a recomendados; thumbnail + título son la señal #1 — post #165, Oksitaine.
 - No prometas en el thumbnail algo que el juego no da: da clics sin sesiones y pega en las señales 2 y 6 — post #165, Oksitaine.
@@ -160,6 +175,7 @@ Las 4 reglas para que un pass venda (post #160, Yelik Dev):
 - Auditoría de la tienda: "un pass que nadie ve es solo un ajuste" — post #160, Yelik Dev.
 - Sumá algo que se compre más de una vez (consumibles): el algoritmo premia los días con gasto, no el monto — post #165, Oksitaine.
 - Para que el efecto visible del pass (trail, corona, aura) se sienta valioso, aplicá la sección 3; el momento de compra es una recompensa (receta 3.3 C).
+- Tienda — post #208, Yelik Dev: un pack de arranque barato (99 Robux), porque la primera compra es la más difícil; el pack más grande marcado como «mejor valor»; oferta con temporizador y precio tachado, solo si el plazo y el precio anterior son reales.
 
 ## Cómo usarlo
 1. Código o bug: trabajá según la sección 1. Editá archivos, dejá `[DEBUG]` en los puntos clave y pedí al usuario que le dé Play y pegue el Output antes de dar algo por resuelto.
@@ -169,4 +185,4 @@ Las 4 reglas para que un pass venda (post #160, Yelik Dev):
 5. Juego abierto que no crece: diagnosticá con las 8 señales en orden de peso (6) y atacá la primera floja, no la monetización.
 6. Tienda: pasá cada game pass por las 4 reglas de la sección 8.
 
-Fuente: análisis de reels guardados en `~/Downloads/reels-analysis/DOCUMENTO.md` (posts #137, #156, #157, #159, #160, #162, #163, #164, #165, #197) y la memoria del proyecto Roblox Tycoon sobre el flujo con Rojo.
+Fuente: análisis de reels guardados en `~/Downloads/reels-analysis/DOCUMENTO.md` (posts #137, #156, #157, #159, #160, #162, #163, #164, #165, #197, #199, #200, #202, #203, #206, #207, #208) y la memoria del proyecto Roblox Tycoon sobre el flujo con Rojo.
