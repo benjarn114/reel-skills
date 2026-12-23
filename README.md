@@ -41,7 +41,7 @@ Claude Code las detecta automáticamente y las usa cuando el pedido encaja con l
 
 ## El análisis completo
 
-- [`DOCUMENTO.md`](DOCUMENTO.md) — las 232 fichas de análisis, más 17 guardados sin contenido útil en dos líneas (cuenta, caption, transcripción, qué enseña, cómo aplicarlo) que son la fuente de cada ítem de las skills. Cada ítem de las skills cita el número de post de donde salió.
+- [`DOCUMENTO.md`](DOCUMENTO.md) — las 266 fichas de análisis, más 23 guardados sin contenido útil en dos líneas (cuenta, caption, transcripción, qué enseña, cómo aplicarlo) que son la fuente de cada ítem de las skills. Cada ítem de las skills cita el número de post de donde salió.
 - [`cosas-para-tener-en-cuenta.md`](cosas-para-tener-en-cuenta.md) — todo lo que no se convirtió en skill propia (vocabulario de prompts para imagen/video con IA, teoría de color, herramientas mencionadas pero gateadas detrás de "comentá para que te lo mande por DM"). Las microinteracciones de UI que estaban acá se destilaron en `web-app-animations`.
 
 No se incluye el audio/video descargado de los reels originales (son ~64MB y no hay motivo para redistribuirlos) — solo texto de caption y transcripción, usados para el análisis.
