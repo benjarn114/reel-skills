@@ -49,8 +49,9 @@ Siete checks con su ruta en el panel:
 ## 5. Pricing
 - Pricing fragmentado: en vez de un markup plano de una sola vez (ej. 3x el costo → $30 limpio con envío gratis), repartir el precio en varios puntos de contacto que se sienten más baratos de a uno: precio base más bajo con un regalo de gancho, un addon tipo "protección de envío" en el carrito, y el envío real cobrado en el checkout justificado con beneficios concretos (tracking, cobertura). En su ejemplo, $27.99 + $3.99 + $4.99 ≈ $37 en vez de $30, sin que el precio inicial se sienta alto — post #125, Dennis DeMarino.
 - Bundles y umbral de envío gratis son palancas de AOV, pero con techo: bundles mientras el CAC no se infle — post #171, Nathan Perdriau; umbral según la distribución del AOV — post #173, Nathan Perdriau.
+- Repaso de psicología — posts #277 y #282, Luca Valori: ancla, packs, opción por defecto, sacar el riesgo y oferta después de la compra; dividir el precio, reseñas de gente parecida, razón para darse el gusto, mostrar cuánto falta (envío gratis) y fechas de arranque (lunes, día 1). Escasez y plazos, solo si son reales. Son opiniones del autor, sin fuentes.
 
 ## Cómo usarlo
 Al tomar una tienda (propia o de un cliente): primero correr la auditoría de settings (sección 3) y los checks de confianza (sección 4), que son rápidos y no dependen de testear; después auditar la PDP de arriba hacia abajo en el tier list (sección 1) siguiendo el playbook (sección 2), empezando por velocidad y prueba social alineada al ad. Lo marcado como contradicción (sticky add to cart, urgencia) se resuelve con un A/B test en esa tienda, no con opinión. Para los creativos de los ads que mandan tráfico, usar `ad-creative`; para relevar o armar una marca nueva desde cero, `nueva-marca`.
 
-Fuente: análisis de reels guardados en `~/Downloads/reels-analysis/DOCUMENTO.md` (posts #120, #121, #125, #144, #171, #172, #173, #181, #205, #212, en orden).
+Fuente: análisis de reels guardados en `~/Downloads/reels-analysis/DOCUMENTO.md` (posts #120, #121, #125, #144, #171, #172, #173, #181, #205, #212, #277, #282, en orden).

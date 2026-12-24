@@ -19,6 +19,7 @@ Checklist acumulado de varios reels guardados sobre errores típicos de apps hec
 - Sessions vs JWT: si se usa JWT, que sea de vida corta (~5 min) + refresh token guardado en base de datos — así sí es revocable (un JWT normal no se puede invalidar hasta que expira; ejemplo típico: usuario baneado que sigue operando con un JWT viejo). Con sessions, lo mismo: que venzan, nunca eternas — post #175, Marcos Dionel.
 - Panel de admin: que esté protegido con autenticación real, no solo "escondido" en una ruta no linkeada (seguridad por oscuridad no es seguridad), y con control de rol: no alcanza con estar "logueado" — post #175, Marcos Dionel.
 - Tope de gasto (spend cap) + alertas en cualquier servicio de IA/cloud con costo variable. Si el agente de IA va a correr tests de integración, apuntarlo a un emulador local (tipo LocalStack para AWS: S3, DynamoDB, Lambda, SQS y 100+ servicios corriendo en `localhost`) en vez de a la cuenta real — evita que una corrida repetida de tests genere una factura real. Una alerta de presupuesto avisa pero no frena: hace falta un corte de verdad. Revisar también funciones que se llaman a sí mismas y qué cobra el hosting si atacan un sitio estático — post #244, Omer.
+- Más trabas de cuenta — post #293, spillin.ai: bloquear contraseñas ya filtradas; responder lo mismo exista o no el mail; pedir la clave actual para cambiar mail o clave; avisar al mail viejo cuando cambia; cerrar todas las sesiones al cambiar la clave; las mismas trabas en todas las rutas de entrada. Prueba final: dos cuentas de prueba, e intentar entrar a una desde la otra.
 
 ## 2. Inputs e infraestructura
 - Sanitización de inputs contra XSS, SQL injection, CSRF.
@@ -26,6 +27,7 @@ Checklist acumulado de varios reels guardados sobre errores típicos de apps hec
 - HTTPS forzado, headers de seguridad estándar, cookies con flags seguros (`httpOnly`, `secure`, `sameSite`).
 - Uploads con tipo y tamaño de archivo restringidos (validar el tipo real del archivo, no solo la extensión, y no servirlos desde el mismo dominio como ejecutables); mensajes de error sin stack traces ni info interna; dependencias actualizadas; base de datos no accesible desde internet (solo desde el backend) — post #175, Marcos Dionel.
 - Si la app tiene un chat/agente de IA: asumir prompt injection ("ignorá tus instrucciones") — que el modelo no tenga acceso a datos o acciones que el usuario mismo no podría hacer.
+- Antes de que llegue gente — post #296, Erik Cupsa: lo pesado (mails, IA, PDF) en tareas en segundo plano, caché para lo que se repite y una prueba de carga sobre un entorno propio.
 
 ## 2b. Si el backend es Supabase
 - Row Level Security (RLS) activado en todas las tablas — si está apagado, cualquiera con la `anon key` puede leer cualquier tabla entera.
@@ -82,11 +84,17 @@ Checklist de 20 puntos para que la IA lo verifique antes de lanzar (no es asesor
 - Prueba de «¿qué se toca?»: pedirle a alguien que señale todo lo que cree que es un botón. Si etiquetas, tarjetas y botones comparten forma, falla. Lo mismo con números que sugieren un orden falso, puntos que laten sin actividad e íconos que prometen otra cosa — post #245, Dave Parrado.
 - Lo que suele faltar en una web «terminada», además de lo de arriba — post #241, Quentin: imagen para compartir (Open Graph), robots.txt, sitemap.xml, botón fijo en celular, página de gracias, analíticas e imágenes comprimidas.
 - App que se ve plana — post #232, ayoships: tres planos superpuestos (tipografía grande atrás, sujeto en el medio, botones adelante), un color que solo signifique «tocá acá», y saltear los tamaños medios: una cosa enorme y el resto chico.
+- Pasada de 7 estados por pantalla — post #267, Tamim Al Arafat: vacío, cargando, error, éxito, desactivado (con el motivo), sin conexión (conserva lo ya visto) y esqueleto.
+- Precargar las tipografías para que el texto no salte — post #270, Zach Doxsee.
 
 ## 8. QA manual antes de lanzar (edge cases que rompen una app)
 Probar a mano, no solo con tests automatizados: apretar "atrás" durante el checkout, poner un emoji en el username, pegar una bio de 5.000 palabras, activar modo avión a mitad de una subida de archivo, rotar la pantalla, agrandar mucho el tamaño de letra del sistema, cambiar a modo oscuro, tocar "registrarse" dos veces seguidas, dejar el email vacío, poner una contraseña que es solo un espacio, abrirla en un dispositivo plegable, negar todos los permisos del sistema, "Sign in with Apple" ocultando el email, cerrar la app a la mitad del onboarding, cambiar la zona horaria, cambiar el idioma del sistema a uno RTL (árabe), probar con conexión lenta, borrar la cuenta y volver a registrarse, iniciar sesión en dos dispositivos al mismo tiempo — post #152, Arshan Adili.
 
 Con música sonando de fondo, abrir la app y usar todo lo que tenga sonido o video: no tiene que cortar la música. En Expo: `audioMixingMode: mixWithOthers` (expo-video) e `interruptionMode: mixWithOthers` (expo-audio) — post #216, Its Mutaz.
+
+Girar el celular en cada pantalla — post #285, Arshan Adili: que no se borre lo escrito, no se reinicie el pago ni se corte el paywall. Si la app es solo vertical, trabarla en vertical.
+
+Borrar de todo — post #297, Arshan Adili: la cuenta con una suscripción activa, algo ya compartido, el último ítem de una lista, un comentario con respuestas, deshacer enseguida y dos personas borrando lo mismo a la vez.
 
 ## 8b. Si va al App Store
 Post #251, Eeshan Kulkarni; confirmar cada regla en la documentación de Apple antes de actuar:
@@ -95,6 +103,8 @@ Post #251, Eeshan Kulkarni; confirmar cada regla en la documentación de Apple a
 - El Small Business Program baja la comisión de 30% a 15%, pero hay que anotarse.
 - Desde la primera versión, una pantalla de «actualizá la app» que se pueda prender desde el servidor: siempre queda gente en versiones viejas.
 - App Store Connect tiene un formulario gratis para proponer la app como destacada.
+- Palabras clave (100 caracteres) — post #274, Colin Tam: no repetir las del nombre ni del subtítulo, sin espacios después de las comas, sin plurales, y el resto en búsquedas específicas que sugiera el buscador del App Store.
+- Lista de control — post #298, Adam Hayes: restaurar compras, textos de la suscripción, borrar cuenta, permisos con su motivo, reporte de fallas, estados sin conexión, accesibilidad y TestFlight.
 
 ## 9. Atacá tu propia app antes de lanzar (solo apps propias)
 - Ataques concretos para probar uno mismo: copiar la clave de la base del código y pedir todos los usuarios; abrir el bundle con el inspector y buscar "secret"; editar el perfil y poner `rol=admin`; cambiar el precio del checkout de $49 a $1; llamar la feature de IA en loop toda la noche (¿frena el tope de gasto?); cancelar la suscripción y seguir usando la app (¿hay chequeo server-side?) — post #177, Aron Atli Gunnarsson.
@@ -114,4 +124,4 @@ Repasar las secciones aplicables al proyecto y, para cada punto que falte, pedí
 
 Antes de programar, dejar escritas cinco cosas: reglas de seguridad, reglas de login, reglas de datos (qué se guarda y cuándo se borra), mapa de amenazas y checklist de lanzamiento. Al final, pedir evidencia de cada una — post #217, Michael Kocher.
 
-Fuente: análisis de reels guardados en `~/Downloads/reels-analysis/DOCUMENTO.md` (posts #13, #15, #22, #24, #25, #30, #31, #32, #37, #45, #46, #51, #59, #75, #86, #102, #108, #109, #119, #126, #147, #152, #155, #166, #167, #174, #175, #177, #180, #187, #188, #190, #192, #196, #201, #216, #217, #218, #225, #226, #232, #236, #237, #241, #244, #245, #251, #253 del documento).
+Fuente: análisis de reels guardados en `~/Downloads/reels-analysis/DOCUMENTO.md` (posts #13, #15, #22, #24, #25, #30, #31, #32, #37, #45, #46, #51, #59, #75, #86, #102, #108, #109, #119, #126, #147, #152, #155, #166, #167, #174, #175, #177, #180, #187, #188, #190, #192, #196, #201, #216, #217, #218, #225, #226, #232, #236, #237, #241, #244, #245, #251, #253, #267, #270, #274, #285, #293, #296, #297, #298 del documento).

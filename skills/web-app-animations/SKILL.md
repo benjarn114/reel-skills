@@ -46,6 +46,8 @@ Hay dos formas de mover algo que se ven iguales pero rinden distinto: animar la 
 6. **Continuous corners (squircles)**: esquinas redondeadas con curva continua que entra gradual, no un empalme abrupto entre línea recta y círculo.
 — post #34, Motion Ui Interface.
 
+Más detalles del sistema que se dan por hechos — post #287, Arshan Adili: triángulo de play apenas a la derecha del centro, última letra de la contraseña visible un segundo, tocar arriba de todo para subir, click al girar la rueda, volver deslizando desde el borde y poder deshacer un envío.
+
 ## Micro-interacciones de botón, contadores y momentos de recompensa
 - **Catálogo de botones**: acción async → el botón pasa a spinner y después a check; acción destructiva → hold-to-confirm (se llena mientras se mantiene presionado) o slide-to-confirm; código/input incorrecto → shake; like → corazón con "pop" + háptico; botón que crece y se transforma en la pantalla siguiente; "Copiar" → muestra "Copiado" ~1s y vuelve; botón "+" que despliega 3 acciones; switch con un rebote chico; botón liquid glass — post #166, Arshan Adili.
 - **Contador numérico con "juice"** (saldo, puntos, stats): el número rueda en vez de saltar; squash & stretch con spring en cada incremento; empujón desde el lado de donde vino + mini wobble; pop del ícono y del número; flash blanco + glow suave; shine que barre los dígitos; partículas que vuelan desde el origen; combo acumulativo que se vuelve dorado — post #163, nib_studios.
@@ -61,6 +63,9 @@ Hay dos formas de mover algo que se ven iguales pero rinden distinto: animar la 
 - **Arcs**: el movimiento de un objeto debe seguir un arco, no una línea recta — post #84 y #137.
 - **Cambio de tema**: el tema nuevo se abre desde el punto exacto donde tocaste. **Pasos de progreso**: cada paso completo se conecta con el siguiente. **Selección múltiple**: al arrastrar varios elementos se juntan en una pila. **Estado vacío**: cuando se va el último elemento, el estado vacío entra con naturalidad, sin salto — post #224, Shiv. El cambio de tema animado choca con la regla de apagar transiciones del post #138: o se hace un solo barrido controlado, o ninguna.
 - **Más transiciones que hay que pedir** — post #262, David Feldman: texto que se descifra letra por letra hasta el titular; tarjeta que se levanta al arrastrar, con más sombra, mientras la lista le hace lugar; avisos que se comprimen en una pila y se abren; acciones de swipe que se estiran detrás de la fila; carrusel con las tarjetas de los costados más chicas y borrosas; fila borrada que se pliega y la lista cierra el hueco.
+- **Otras 6** — post #271, Oloyede Emmanuel: la perilla del interruptor se estira al deslizar; en la pastilla de pestañas el borde de adelante llega antes que el de atrás; el brillo del esqueleto revela el contenido; el botón se vuelve la barra de progreso y vuelve; el buscador se despliega desde el ícono; lo que arrastrás se inclina según la velocidad.
+- **Barras de pestañas por nombre** — posts #283, Stefan, y #284, Arshan Adili: pastilla flotante, punto que se desliza, vidrio, botón central, nombre que aparece, muesca curva, neón, emoji que rebota, número de avisos, mancha que se transforma. Elegir una.
+- **Una forma que une pantallas** — post #292, DailyFlutterUI: la misma onda de color es fondo de la carga, encabezado del login y encabezado del registro; cambia de forma en vez de cambiar de pantalla.
 - **Change blindness**: la gente no ve un cambio que no vio pasar. Si algo cambia por una acción en otra parte de la pantalla, animalo — post #213, bendoescareer.
 
 ## Loading states (nombrar el tipo exacto, no "un spinner")
@@ -109,4 +114,4 @@ Un LLM sin más contexto que "hazlo premium" promedia hacia lo genérico (gradie
 ## Cómo usarlo
 Para revisar o pedir animaciones de un proyecto propio: repasar primero "Las 3 cosas que más cambian la percepción" y el checklist de "Qué evitar", después aplicar el vocabulario y los valores de timing/easing de las secciones de arriba en vez de pedir "que se sienta fluido/premium" en genérico, y pegar las reglas con código de la sección 3 directo en el `CLAUDE.md` del proyecto para que se respeten por default en toda la UI que se genere después.
 
-Fuente: análisis de reels guardados en `~/Downloads/reels-analysis/DOCUMENTO.md` (posts #4, #8, #17, #28, #30, #34, #54, #67, #68, #75, #84, #89, #91, #111, #124, #132, #133, #134, #137, #138, #140, #143, #148, #149, #154, #155, #161, #163, #164, #166, #176, #178, #179, #182, #190, #213, #222, #224, #239, #262 del documento).
+Fuente: análisis de reels guardados en `~/Downloads/reels-analysis/DOCUMENTO.md` (posts #4, #8, #17, #28, #30, #34, #54, #67, #68, #75, #84, #89, #91, #111, #124, #132, #133, #134, #137, #138, #140, #143, #148, #149, #154, #155, #161, #163, #164, #166, #176, #178, #179, #182, #190, #213, #222, #224, #239, #262, #271, #283, #284, #287, #292 del documento).

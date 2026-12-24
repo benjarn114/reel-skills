@@ -1,6 +1,6 @@
 # Análisis de Reels de Instagram — Documento final
 
-249 reels guardados (232 con ficha completa y 17 en «Otros guardados», al final), analizados con `yt-dlp` (video/caption) + Groq Whisper (transcripción de audio). (3 posts no se pudieron descargar — borrados o privados: 2 de la Tanda 4, 1 de la Tanda 5 — ver `links.md`.)
+329 reels guardados (298 con ficha completa y 31 en «Otros guardados», al final), analizados con `yt-dlp` (video/caption) + Groq Whisper (transcripción de audio). (3 posts no se pudieron descargar — borrados o privados: 2 de la Tanda 4, 1 de la Tanda 5 — ver `links.md`.)
 
 ---
 
@@ -3976,6 +3976,486 @@ Menciona que convirtió todo esto en una guía completa (pedirla comentando "GUI
 
 ---
 
+### 267.
+## Tamim Al Arafat (tamimalarafat) — https://www.instagram.com/p/DhBfqrshZCZ/
+
+**Caption (resumen):** Los 7 estados de pantalla que nadie diseña.
+
+**Transcripción:** hablada en inglés; resumida abajo.
+
+**Qué dice / enseña:** Vacío (decir qué hacer), cargando (mostrar avance), error (qué pasó y cómo se arregla), éxito (confirmar para que nadie toque dos veces), desactivado (por qué está bloqueado), sin conexión (conservar lo ya visto y avisar) y esqueleto (mostrar la forma antes del contenido).
+
+**Herramientas/skills que menciona:** Ninguna.
+
+**Cómo aplicarlo:** Sumado a `vibecoding-launch-checklist`, sección 7, como pasada de 7 estados por pantalla.
+
+---
+
+### 268.
+## Bazita, editor (baziitaaa) — https://www.instagram.com/p/DhC99VPggQB/
+
+**Caption (resumen):** Cómo editó la intro de un video de aleogfx.
+
+**Transcripción:** hablada en español: es la intro del video editado, no una explicación. La ficha sale de los cuadros.
+
+**Qué dice / enseña:** Muestra el antes y el después a la vez: arriba la versión editada, abajo la toma cruda. La edición alterna la cara con pantallas claras de una sola idea (una palabra, un ícono, una flecha que compara), pone el título detrás de la cabeza y cierra con una pared de miniaturas de fondo.
+
+**Herramientas/skills que menciona:** Premiere Pro y After Effects, según sus hashtags.
+
+**Cómo aplicarlo:** Sumado a `reel-script-writer`, en estructuras (antes y después a la vez) y en edición.
+
+---
+
+### 269.
+## Neat Digital Marketing (nealatneatdigitalmarketing) — https://www.instagram.com/p/DhCjaM0hkGL/
+
+**Caption (resumen):** Hacer una web con IA es fácil; venderla es otra cosa.
+
+**Transcripción:** hablada en inglés; resumida abajo.
+
+**Qué dice / enseña:** Diálogo entre uno que quiere vender una web a un negocio local por 1.000 dólares y otro que le pregunta qué le falta: que Google la indexe, datos estructurados, H1 con rubro y ciudad, una página por servicio, contenido local, llamada de un toque y haber mirado la ficha de Google.
+
+**Herramientas/skills que menciona:** Google Business Profile, schema.
+
+**Cómo aplicarlo:** Sumado a «Estrategia / negocio» en `cosas-para-tener-en-cuenta.md`. Completa el #247; para el detalle está la skill `seo-local`.
+
+---
+
+### 270.
+## Zach Doxsee (zdoxsee) — https://www.instagram.com/p/DhBsFmDxfjE/
+
+**Caption (resumen):** «Mandale esto a Claude».
+
+**Transcripción:** hablada en inglés; resumida abajo.
+
+**Qué dice / enseña:** 5 cosas de una web bien hecha: sitemap enviado a Google, espacios y radios con una escala, «atrás» que vuelve al punto exacto, tipografías precargadas para que el texto no salte y una sola acción principal por página.
+
+**Herramientas/skills que menciona:** Google Search Console.
+
+**Cómo aplicarlo:** Sumado a `vibecoding-launch-checklist`, sección 7: lo nuevo es precargar las tipografías. El resto ya estaba.
+
+---
+
+### 271.
+## Oloyede Emmanuel (uiuxmanuel) — https://www.instagram.com/p/DhA1ZBaISgp/
+
+**Caption (resumen):** 10 transiciones que la IA no hace si no se las pedís (original de theecommguy).
+
+**Transcripción:** hablada en inglés; resumida abajo.
+
+**Qué dice / enseña:** Interruptor que se estira al deslizar; mantener para confirmar; botón magnético; pastilla de pestañas con el borde de adelante más rápido que el de atrás; esqueleto cuyo brillo revela el contenido; botón que se vuelve barra de progreso; menú que nace del botón; buscador que se despliega desde el ícono; burbuja que se inclina con la velocidad del arrastre; corazón que se llena como líquido.
+
+**Herramientas/skills que menciona:** Ninguna.
+
+**Cómo aplicarlo:** Sumado a `web-app-animations`, solo las 6 que no estaban.
+
+---
+
+### 272.
+## LegendRBX (legend_rbxx) — https://www.instagram.com/p/DhCp8ogxOq_/
+
+**Caption (resumen):** El cielo es el océano.
+
+**Transcripción:** hablada en inglés; resumida abajo.
+
+**Qué dice / enseña:** Historia de Roblox de unos 3 minutos, con más de 387 mil me gusta. Regla del mundo en la primera frase (lo que cae del cielo no puede volver) → un objeto que cae y revela el secreto → un detalle plantado al principio (las estrellas que se mueven) que cambia de sentido (eran reflectores buscándolo) → un plazo (es la última noche) → falsa derrota → final con una sola frase.
+
+**Herramientas/skills que menciona:** Roblox.
+
+**Cómo aplicarlo:** Sumado a `roblox`, sección 2, como molde de historia. Para escribir una está la skill `roblox-town-script`.
+
+---
+
+### 273.
+## bendoescareer — https://www.instagram.com/p/DhEblJfhCV8/
+
+**Caption (resumen):** 8 trucos para que una app gane más, del menos al más antiético.
+
+**Transcripción:** hablada en inglés; resumida abajo.
+
+**Qué dice / enseña:** Progreso regalado, ancla de precio, costo hundido (construir antes de pagar), avergonzar al que dice que no, tarjeta en la prueba esperando que se olvide, escasez falsa, reseñas falsas y cancelar casi imposible. Él mismo avisa que los tres últimos pueden traer problemas legales.
+
+**Herramientas/skills que menciona:** Ninguna.
+
+**Cómo aplicarlo:** Sumado a «Apps con suscripción» en `cosas-para-tener-en-cuenta.md` como lista de lo que NO hay que hacer desde el cuarto en adelante.
+
+---
+
+### 274.
+## Colin Tam (colintam1) — https://www.instagram.com/p/DhE9d5bxREn/
+
+**Caption (resumen):** 3 arreglos en el campo de palabras clave del App Store.
+
+**Transcripción:** hablada en inglés; resumida abajo.
+
+**Qué dice / enseña:** El campo tiene 100 caracteres. No repetir palabras del nombre ni del subtítulo; sacar los espacios después de las comas y los plurales; usar el lugar que queda en búsquedas más específicas, mirando qué sugiere el buscador del App Store. Dice que su app pasó las 80.000 descargas (dato suyo, sin verificar).
+
+**Herramientas/skills que menciona:** App Store Connect.
+
+**Cómo aplicarlo:** Sumado a `vibecoding-launch-checklist`, sección 8b. Lo de los plurales, comprobarlo en español.
+
+---
+
+### 275.
+## Gin Lee (ginyboi) — https://www.instagram.com/p/DhEkt7uNOzt/
+
+**Caption (resumen):** Cambios chicos hacen buenos videos.
+
+**Transcripción:** hablada en inglés; resumida abajo.
+
+**Qué dice / enseña:** Para que una toma hablada no aburra sin material extra: cambiar de postura en cada frase, o cambiar el tamaño del plano (corte o zoom) en cada frase, y sumar imágenes o íconos arriba. Con material extra: un corte cada 5 segundos.
+
+**Herramientas/skills que menciona:** Ninguna.
+
+**Cómo aplicarlo:** Sumado a `reel-script-writer`, en edición.
+
+---
+
+### 276.
+## Freddy (freddy.apps) — https://www.instagram.com/p/Dggjb3zx9xT/
+
+**Caption (resumen):** Cómo lograr que paguen tu app, en 2 minutos.
+
+**Transcripción:** hablada en inglés; resumida abajo.
+
+**Qué dice / enseña:** Cita un informe de onboarding de Adapty de 2026: 89,4% de las pruebas arrancan en la misma sesión en que se instala; la primera pantalla pierde cerca de 10% y cada una de las siguientes 1,5% o menos; los onboardings de más de 21 pantallas pierden más gente pero ganan más por apertura (1,39 contra 0,36 dólares); sumar un test corto y una primera lección subió 25% las pruebas en una app. Consejos: que la primera pantalla sea algo para hacer y no una pregunta ni un login, devolver algo por cada respuesta y pedir tarde la cuenta y los avisos.
+
+**Herramientas/skills que menciona:** Adapty; pone de ejemplo a BePresent, Calm, BitePal, Duolingo y Ladder.
+
+**Cómo aplicarlo:** Sumado a «Apps con suscripción» en `cosas-para-tener-en-cuenta.md`. Son cifras del reel: el informe no se consultó, y que los largos ganen más no prueba que sea por ser largos.
+
+---
+
+### 277.
+## Luca Valori (mrvaloriscale) — https://www.instagram.com/p/DhDb2R8NRnA/
+
+**Caption (resumen):** Sin descripción, solo hashtags.
+
+**Transcripción:** hablada en inglés; resumida abajo.
+
+**Qué dice / enseña:** Nombra 13 efectos de psicología de venta sin explicarlos: ancla de precio, señuelo, precios terminados en 9, packs, opción por defecto, escasez, plazo, aversión a la pérdida, prueba social, autoridad, reciprocidad, sacar el riesgo y oferta después de la compra.
+
+**Herramientas/skills que menciona:** Ninguna.
+
+**Cómo aplicarlo:** Sumado a `shopify-cro`, sección 5, como lista para repasar.
+
+---
+
+### 278.
+## Riley Brown (realrileybrown) — https://www.instagram.com/p/DhGWPFyhAxS/
+
+**Caption (resumen):** Dejó que Codex alquile placas de video para renderizar en Blender.
+
+**Transcripción:** hablada en inglés; resumida abajo.
+
+**Qué dice / enseña:** Un render de Blender en Cycles que en su MacBook tardaría unas 20 horas se reparte entre placas alquiladas por hora en RunPod. El agente compara precios (nombra una RTX 4090 a 0,89 dólares la hora), estima el tiempo y las alquila.
+
+**Herramientas/skills que menciona:** Blender, Cycles, RunPod, Codex.
+
+**Cómo aplicarlo:** Sumado a «Tips de prompting» en `cosas-para-tener-en-cuenta.md`. Gasta plata real: con tope y con permiso antes de cada alquiler.
+
+---
+
+### 279.
+## Jonas | AI Ads Partner (jonasadsguy) — https://www.instagram.com/p/DhG0YVkCj_y/
+
+**Caption (resumen):** No todo anuncio bueno es un gran anuncio.
+
+**Transcripción:** hablada en inglés; resumida abajo.
+
+**Qué dice / enseña:** El mismo anuncio en tres niveles, con dolor de cuello: malo, nombrar al público de forma amplia; bueno, prometer algo puntual; excelente, decir un pensamiento privado del que mira («pasé tres años probando de todo»).
+
+**Herramientas/skills que menciona:** Ninguna.
+
+**Cómo aplicarlo:** Sumado a `reel-script-writer`, en la angle matrix.
+
+---
+
+### 280.
+## Jonas | AI Ads Partner (jonasadsguy) — https://www.instagram.com/p/DhGRx6Vi7aK/
+
+**Caption (resumen):** Los mejores anuncios no parecen anuncios.
+
+**Transcripción:** hablada en inglés; resumida abajo.
+
+**Qué dice / enseña:** Orden de trabajo en Meta: públicos → razones de compra (ángulos) → formatos por ángulo → campaña de prueba → los ganadores a una campaña aparte para escalar → variaciones de los ganadores.
+
+**Herramientas/skills que menciona:** Meta Ads.
+
+**Cómo aplicarlo:** Sumado a `reel-script-writer`, en la angle matrix.
+
+---
+
+### 281.
+## Filipe Meunier (filipemeunier.adcreatives) — https://www.instagram.com/p/DhGruKfzR0R/
+
+**Caption (resumen):** Tus próximos cinco ángulos ya los escribieron tus clientes.
+
+**Transcripción:** hablada en inglés; resumida abajo.
+
+**Qué dice / enseña:** Un ángulo es una razón de compra, no un hook ni un formato. Juntar 20 a 50 reseñas, comentarios o mensajes; agruparlos por la razón de compra y no por función; una frase por grupo con las palabras del cliente; si un competidor podría decir esa misma frase, hacerla más específica.
+
+**Herramientas/skills que menciona:** Claude. El pedido completo está en la descripción del reel.
+
+**Cómo aplicarlo:** Sumado a `reel-script-writer`, en la angle matrix. Antes de pegar mensajes de clientes, sacar nombres y datos.
+
+---
+
+### 282.
+## Luca Valori (mrvaloriscale) — https://www.instagram.com/p/DhFOya5sF0V/
+
+**Caption (resumen):** Cómo compran online las mujeres, en 12 efectos.
+
+**Transcripción:** hablada en inglés; resumida abajo.
+
+**Qué dice / enseña:** Leen todo, así que la página tiene que responder todo; razón para darse el gusto; regalo para una misma; dividir el precio; reseñas de gente parecida; que sea fácil de compartir; cuidar la caja y el final; lo nuevo hace ver viejo al resto; mostrar cuánto falta; lunes, día 1 y cumpleaños; imaginarlo como propio; compra para todo su círculo.
+
+**Herramientas/skills que menciona:** Ninguna.
+
+**Cómo aplicarlo:** Sumado a `shopify-cro`, sección 5, sin atarlo al género: el reel generaliza y no da fuentes.
+
+---
+
+### 283.
+## Stefan (stef__builds) — https://www.instagram.com/p/DhG8CFfnIRj/
+
+**Caption (resumen):** 10 barras de pestañas para pedirle a Claude.
+
+**Transcripción:** nombra los 10 estilos en inglés; el resto sale de los cuadros.
+
+**Qué dice / enseña:** Pastilla flotante, punto que se desliza, vidrio, botón central que abre opciones, nombre que aparece al elegir, muesca curva, brillo neón, emoji que rebota, número de avisos y mancha que se transforma.
+
+**Herramientas/skills que menciona:** Claude.
+
+**Cómo aplicarlo:** Sumado a `web-app-animations`, en transiciones. Los prompts se mandan por mensaje: no se pidieron.
+
+---
+
+### 284.
+## Arshan Adili (arshan.adili) — https://www.instagram.com/p/Dg03GlKyClp/
+
+**Caption (resumen):** Guardalos para tu próxima app.
+
+**Transcripción:** hablada en inglés; resumida abajo.
+
+**Qué dice / enseña:** 3 menús que hacen ver cara una app: menú de vidrio esmerilado sobre el contenido, barra que se curva donde toca el pulgar y resaltado que se estira hasta la pestaña siguiente y encaja.
+
+**Herramientas/skills que menciona:** Ninguna.
+
+**Cómo aplicarlo:** Sumado a `web-app-animations`, junto con el #283.
+
+---
+
+### 285.
+## Arshan Adili (arshan.adili) — https://www.instagram.com/p/DgezX06yZz5/
+
+**Caption (resumen):** Que esto no pase en tu app.
+
+**Transcripción:** hablada en inglés; resumida abajo.
+
+**Qué dice / enseña:** Qué se rompe al girar el celular: media pantalla en blanco, botones fuera del borde, video que no llena, se borra lo escrito, cámara de costado, el pago vuelve a empezar, paywall cortado, imágenes estiradas, giro al acostarse y pantalla dividida en iPad.
+
+**Herramientas/skills que menciona:** Ninguna.
+
+**Cómo aplicarlo:** Sumado a `vibecoding-launch-checklist`, sección 8.
+
+---
+
+### 286.
+## Andi AI (andixiongai) — https://www.instagram.com/p/DhGm8p9hu1U/
+
+**Caption (resumen):** ¿Tu configuración de Claude lo está haciendo peor?
+
+**Transcripción:** hablada en inglés; resumida abajo.
+
+**Qué dice / enseña:** Las reglas viejas pueden frenar a los modelos nuevos. Dice que Anthropic sacó una auditoría gratis para Claude Code: actualizar, abrir el proyecto y correr `/doctor prompt-audit`; revisa CLAUDE.md, agentes y comandos y propone recortes que se aprueban de a uno.
+
+**Herramientas/skills que menciona:** Claude Code.
+
+**Cómo aplicarlo:** Sumado a «Tips de prompting» en `cosas-para-tener-en-cuenta.md`. No se corrió ni se comprobó que el comando exista.
+
+---
+
+### 287.
+## Arshan Adili (arshan.adili) — https://www.instagram.com/p/Dgvy9PwSyVG/
+
+**Caption (resumen):** Guardalo para tu próxima app.
+
+**Transcripción:** hablada en inglés; resumida abajo.
+
+**Qué dice / enseña:** 10 detalles de uso diario que nadie nota: esquinas de ícono con curva continua, triángulo de play corrido a la derecha, teclado que agranda la letra probable, rebote al final de la lista, última letra de la contraseña visible un segundo, tocar arriba para subir, click de la rueda, sacudir para deshacer, deslizar desde el borde para volver y deshacer un envío.
+
+**Herramientas/skills que menciona:** Ninguna.
+
+**Cómo aplicarlo:** Sumado a `web-app-animations`, en micro-interacciones de iOS, solo lo que no estaba.
+
+---
+
+### 288.
+## Chris Raroque (chris.raroque) — https://www.instagram.com/p/DgswHamCAz6/
+
+**Caption (resumen):** Esconde funciones a propósito.
+
+**Transcripción:** hablada en inglés; resumida abajo.
+
+**Qué dice / enseña:** Una app con muchas funciones se siente simple si muestra lo que hace falta ahora y revela el resto con el tiempo. En su app casi todo viene apagado. La contra: hay gente que nunca se entera de que algo existe, y lo compensa con mails cortos o un aviso en el momento justo.
+
+**Herramientas/skills que menciona:** Ellie y Linear como ejemplos.
+
+**Cómo aplicarlo:** Sumado a «Apps con suscripción» en `cosas-para-tener-en-cuenta.md`.
+
+---
+
+### 289.
+## Adan Ahmed (adanxai) — https://www.instagram.com/p/DhDyjRRhuWk/
+
+**Caption (resumen):** Sin descripción.
+
+**Transcripción:** sin voz; la ficha sale del texto en pantalla.
+
+**Qué dice / enseña:** Lista de 20 cosas que le faltan a una web hecha con IA: 404 propia, botón a la vista, título y descripción por página, imagen para compartir, favicon, robots, sitemap, texto alternativo, celular, botón fijo, cargas, errores de formulario, página de gracias, privacidad, términos, aviso de cookies, analíticas y dirección de contacto real. El último es «seguirme».
+
+**Herramientas/skills que menciona:** Ninguna.
+
+**Cómo aplicarlo:** Es casi la misma lista que el #241, que ya está en `vibecoding-launch-checklist`: no se agregó nada.
+
+---
+
+### 290.
+## Prompting Atlas (prompting.atlas) — https://www.instagram.com/p/DhIxDTipAzn/
+
+**Caption (resumen):** Por qué tu escena con IA sigue pareciendo un videojuego.
+
+**Transcripción:** hablada en inglés; resumida abajo.
+
+**Qué dice / enseña:** Probó 16 términos técnicos en una selva hecha con Three.js. Nombrar el término solo no alcanzó: mejoró cuando a cada uno le dio un lugar exacto donde aplicarse (por ejemplo, traslucidez en las hojas o desgaste en los bordes de las tablas).
+
+**Herramientas/skills que menciona:** Three.js.
+
+**Cómo aplicarlo:** Sumado al vocabulario de prompts en `cosas-para-tener-en-cuenta.md`, con los 16 términos.
+
+---
+
+### 291.
+## Kintsukuroi (kintsukuroimc) — https://www.instagram.com/p/DhHMMYdvMzz/
+
+**Caption (resumen):** De un cuadrado verde a un mundo entero de Minecraft.
+
+**Transcripción:** hablada en inglés; resumida abajo.
+
+**Qué dice / enseña:** Orden para hacer un mapa grande: relieve en un programa de terrenos (Gaea) → cargarlo vacío en el juego y recorrerlo → biomas por altura y zona en WorldPainter → ríos, lagos y lava → pueblos, castillos y caminos con scripts y plugins.
+
+**Herramientas/skills que menciona:** WorldPainter, Gaea.
+
+**Cómo aplicarlo:** Sumado a `roblox`, sección 2: el orden sirve para cualquier mapa.
+
+---
+
+### 292.
+## DailyFlutterUI (dailyflutterui_2001) — https://www.instagram.com/p/DhHq-Ojpyeq/
+
+**Caption (resumen):** Una animación de login muy suave.
+
+**Transcripción:** sin voz útil; la ficha sale de los cuadros.
+
+**Qué dice / enseña:** La pantalla de carga, el login y el registro comparten una misma onda de color: el fondo del logo se abre y pasa a ser el encabezado, y al ir a registrarse la onda cambia de forma en lugar de cambiar de pantalla. Más de 14 mil me gusta.
+
+**Herramientas/skills que menciona:** Flutter.
+
+**Cómo aplicarlo:** Sumado a `web-app-animations`, en transiciones.
+
+---
+
+### 293.
+## spillin.ai — https://www.instagram.com/p/DhJiAK2BoMy/
+
+**Caption (resumen):** Que nadie entre a tu app como si fuera otro.
+
+**Transcripción:** hablada en inglés; resumida abajo.
+
+**Qué dice / enseña:** Frenar después de 5 claves erradas; bloquear contraseñas filtradas; responder igual exista o no el mail; links de cambio de clave de un solo uso; pedir la clave actual para cambiar mail o clave; avisar al mail viejo; cerrar todas las sesiones al cambiar la clave; sesión en cookies seguras; segundo factor para administradores; las mismas trabas en todas las rutas de entrada; alerta por intentos repetidos; y probar con dos cuentas si una puede entrar a la otra.
+
+**Herramientas/skills que menciona:** Claude.
+
+**Cómo aplicarlo:** Sumado a `vibecoding-launch-checklist`, sección 1, solo lo que no estaba.
+
+---
+
+### 294.
+## Movup (movup.online) — https://www.instagram.com/p/DhJHb6oB5BR/
+
+**Caption (resumen):** Así se ve el perfil de un negocio que no vende, y cómo arreglarlo.
+
+**Transcripción:** hablada en español; resumida abajo.
+
+**Qué dice / enseña:** Logo que se entienda en chiquito; usuario corto, sin guiones ni números; en el campo «nombre», lo que busca el cliente; bio en 4 líneas (qué vendés, qué te diferencia, una prueba y adónde ir); un solo link y máximo 5 destacadas. Más de 146 mil me gusta.
+
+**Herramientas/skills que menciona:** Instagram.
+
+**Cómo aplicarlo:** Sumado a «Estrategia / negocio» en `cosas-para-tener-en-cuenta.md`.
+
+---
+
+### 295.
+## Gola (gola.launcher) — https://www.instagram.com/p/DhJi7T5hv8n/
+
+**Caption (resumen):** Carrera entre tres exploradores de archivos de Windows.
+
+**Transcripción:** hablada en inglés; resumida abajo.
+
+**Qué dice / enseña:** Abre una carpeta con 100.000 archivos en Rusty Files (0,6 s), el Explorador (2,1 s) y Files (12,6 s), con la misma PC y la mediana de 3 pruebas. Como formato: una carrera medida, con el método a la vista y la contra dicha (Windows Defender puede marcar la descarga).
+
+**Herramientas/skills que menciona:** Rusty Files, Files.
+
+**Cómo aplicarlo:** Formato sumado a `reel-script-writer`; la herramienta, al catálogo de `cosas-para-tener-en-cuenta.md`, sin instalar.
+
+---
+
+### 296.
+## Erik Cupsa (swerikcodes) — https://www.instagram.com/p/DgqvZD1SAah/
+
+**Caption (resumen):** Cómo hacer una app que aguante cuando la empiecen a usar.
+
+**Transcripción:** hablada en inglés; resumida abajo.
+
+**Qué dice / enseña:** Límites de uso en login, registro e IA; un proveedor de cuentas ya hecho; cada usuario solo ve sus datos; claves en el servidor. Para crecer: guardar en caché lo que se repite, mandar lo pesado (mails, IA, PDF) a tareas en segundo plano y hacer una prueba de carga antes de lanzar.
+
+**Herramientas/skills que menciona:** Clerk, Firebase, Redis.
+
+**Cómo aplicarlo:** Sumado a `vibecoding-launch-checklist`, sección 2: lo nuevo son las tareas en segundo plano y la prueba de carga.
+
+---
+
+### 297.
+## Arshan Adili (arshan.adili) — https://www.instagram.com/p/DgOxwNXS71B/
+
+**Caption (resumen):** Que esto no rompa tu app.
+
+**Transcripción:** hablada en inglés; resumida abajo.
+
+**Qué dice / enseña:** Qué probar al borrar: la cuenta con una suscripción activa, algo que otro ya compartió, deshacer justo después, el último ítem de una lista, un grupo con miembros, un comentario con respuestas, la caché, la tarjeta de la suscripción, una carpeta con mil archivos y dos personas borrando a la vez.
+
+**Herramientas/skills que menciona:** Ninguna.
+
+**Cómo aplicarlo:** Sumado a `vibecoding-launch-checklist`, sección 8.
+
+---
+
+### 298.
+## Adam Hayes (adam_ha_yes) — https://www.instagram.com/p/DhL8v_kRKp2/
+
+**Caption (resumen):** ¿Tu app está lista para salir?
+
+**Transcripción:** hablada en inglés; resumida abajo.
+
+**Qué dice / enseña:** 20 puntos antes de publicar: ícono, capturas, palabras clave, privacidad, permisos, onboarding, paywall, restaurar compras, textos de la suscripción, vibración, modo oscuro, estados vacío, sin conexión y cargando, reporte de fallas, eventos, borrar cuenta, accesibilidad, TestFlight y reglas de revisión.
+
+**Herramientas/skills que menciona:** App Store Connect, TestFlight.
+
+**Cómo aplicarlo:** Sumado a `vibecoding-launch-checklist`, sección 8b, como lista de control.
+
+---
+
 # Otros guardados
 
 Humor, motivación y cosas personales: dos líneas cada uno, sin número.
@@ -4048,3 +4528,27 @@ Presentación personal; la enseñanza sobre luz y cámara queda para otros video
 
 **mace2cs** — https://www.instagram.com/p/DgDVDYkhDbk/ — Battery Hub: muestra en la barra de Windows la batería del mouse y los auriculares.
 Herramienta de código abierto, según el autor; no se instaló ni se revisó. El audio dice que pesa «300 GB», seguro un error por MB o KB.
+
+**J.Teum (j.th679)** — https://www.instagram.com/p/DhEyxy_NvE7/ — Un cohete contra una cama elástica: «no te estabas rompiendo, te estabas estirando».
+Motivación con más de 62 mil me gusta; reusa un video de what_opia. Es el mismo molde de «un objeto = una idea» del #223.
+
+**ali (ali.builds.things)** — https://www.instagram.com/p/DhFPl5IzVAA/ — Brink: app de Mac que usa los bordes del trackpad para volumen, brillo y música.
+El link va por comentario; no se pidió ni se instaló.
+
+**Ferrera Visuals (ferrera_visuals)** — https://www.instagram.com/p/DhGuoaBSWKP/ — Dos muñecos de palo, Disciplina y Comodidad: una le pone tentaciones a la otra desde las 5:00 hasta que sale a correr.
+Motivación sin palabras, 230 mil me gusta: personajes con el nombre arriba, una tentación por habitación y final con ganador (sumado a `reel-script-writer`).
+
+**Nate Caulfield (nateassets)** — https://www.instagram.com/p/DhHLXs9A7fk/ — Un nene le firma la remera a su ídolo; años después es figura y el ídolo la guardó.
+Corto 3D hecho para emocionar, más de 2,1 millones de me gusta. El cierre muestra la foto real que lo inspiró (sumado a `reel-script-writer`).
+
+**Nate Caulfield (nateassets)** — https://www.instagram.com/p/Dg6BkT-gVk_/ — Un chico compra por diez dólares un contenedor del que todos se ríen y adentro hay un auto de lujo.
+Mismo molde: lo subestiman y se da vuelta. 361 mil me gusta; termina vendiendo su método por comentario.
+
+**3dDamien (3ddamien.off)** — https://www.instagram.com/p/DgeCYdGO73o/ — Entrevista de trabajo con estética de PS2 donde el candidato mintió en todo el currículum.
+Humor de réplicas cortas con remate final (el jefe era el pasante). 243 mil me gusta.
+
+**MNY (mnyhighlights)** — https://www.instagram.com/p/Dg-wFofsnMc/ — En el ascensor le critican la ropa a uno que resulta ser parte de la empresa.
+Publicidad de una marca de ropa, con el molde de «lo subestimaron».
+
+**leo scales (leoscalers)** — https://www.instagram.com/p/DhGXk1ppw02/ — Echan de una fiesta a un chico callado y resulta que es el dueño de la casa.
+Corto 3D de 20 segundos, 218 mil me gusta: otra vez «lo subestimaron», con remate tranquilo.
