@@ -29,6 +29,7 @@ Lo acumulado de varios reels guardados sobre qué mueve de verdad la conversión
 - Menos fricción en el descuento = más conversión: que el cliente pueda copiar el código de primera compra (ej. 15% off) desde el banner y aplicarlo directo en el carrito; combinado con un bundle arma una oferta fuerte. Sumar un upsell que resuelva el próximo problema del cliente después del primer producto, slider de reseñas y videos UGC del producto — post #181, Ronan McDonnell (ad de Sternify, una app de secciones de PDP y cart drawer).
 - Testear variantes de la PDP de forma sistemática contra tráfico real (con apps de A/B testing conocidas o la integración real de Shopify) en vez de decidir a ojo. El reel que lo propone es un ad de una plataforma sin nombre con números no verificables ("+3,2%"): rescatar solo la idea, no la herramienta — post #144, John.
 - Escalera para revisar una landing — post #205, Nunes: (1) un CTA claro sin scrollear; (2) Core Web Vitals aprobados en PageSpeed Insights; (3) formularios con errores al lado del campo y autocompletado; (4) titular distinto según de dónde viene la visita; (5) mapas de calor y tests A/B. Los pasos 1 a 3 van siempre; el 5, recién con visitas suficientes para que el test diga algo.
+- Páginas para mirar — post #310, Naail: Dr. Squatch (producto barato: suscripción y beneficios arriba, bloques de imagen con texto abajo), Caraway (producto caro: packs y agregados arriba, videos de clientes abajo) y Jones Road Beauty (cuotas y prueba social debajo del botón).
 
 ## 3. Auditoría de settings de Shopify (antes de escalar ads)
 Siete checks con su ruta en el panel:
@@ -54,4 +55,4 @@ Siete checks con su ruta en el panel:
 ## Cómo usarlo
 Al tomar una tienda (propia o de un cliente): primero correr la auditoría de settings (sección 3) y los checks de confianza (sección 4), que son rápidos y no dependen de testear; después auditar la PDP de arriba hacia abajo en el tier list (sección 1) siguiendo el playbook (sección 2), empezando por velocidad y prueba social alineada al ad. Lo marcado como contradicción (sticky add to cart, urgencia) se resuelve con un A/B test en esa tienda, no con opinión. Para los creativos de los ads que mandan tráfico, usar `ad-creative`; para relevar o armar una marca nueva desde cero, `nueva-marca`.
 
-Fuente: análisis de reels guardados en `~/Downloads/reels-analysis/DOCUMENTO.md` (posts #120, #121, #125, #144, #171, #172, #173, #181, #205, #212, #277, #282, en orden).
+Fuente: análisis de reels guardados en `~/Downloads/reels-analysis/DOCUMENTO.md` (posts #120, #121, #125, #144, #171, #172, #173, #181, #205, #212, #277, #282, #310, en orden).

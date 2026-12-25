@@ -1,6 +1,6 @@
 # Índice de skills — por tema y subtema
 
-Mapa de qué skill de Claude Code llamar para cada tipo de trabajo (contenido, marketing, animación, diseño, seguridad), armado a partir de las 298 fichas de reels analizadas (`DOCUMENTO.md`) y de todo mi setup instalado (`my-claude-setup/skills/`). La idea: cuando necesito algo de lo que vi en Instagram, vengo acá, busco el tema y sé exactamente qué skill pedirle a Claude en esa sesión.
+Mapa de qué skill de Claude Code llamar para cada tipo de trabajo (contenido, marketing, animación, diseño, seguridad), armado a partir de las 321 fichas de reels analizadas (`DOCUMENTO.md`) y de todo mi setup instalado (`my-claude-setup/skills/`). La idea: cuando necesito algo de lo que vi en Instagram, vengo acá, busco el tema y sé exactamente qué skill pedirle a Claude en esa sesión.
 
 Para instalar cualquiera de estas en otra máquina: copiarla a `~/.claude/skills/` (están todas en `skills/` o en `my-claude-setup/skills/` de este repo — ver `README.md`).
 
@@ -12,7 +12,7 @@ Para instalar cualquiera de estas en otra máquina: copiarla a `~/.claude/skills
 
 ## 1. Guion, hooks y guión de reels/shorts/ads cortos
 
-- **`reel-script-writer`** — hooks, estructura de guion, ritmo de escritura, sound design y catálogo de formatos de ad para reels/shorts/TikToks/ads cortos. Destilada de las 298 fichas. Pedila cuando: escribo o mejoro el guion de un reel/short/TikTok, pido feedback de por qué un video no retiene, o busco ideas de formato de ad.
+- **`reel-script-writer`** — hooks, estructura de guion, ritmo de escritura, sound design y catálogo de formatos de ad para reels/shorts/TikToks/ads cortos. Destilada de las 321 fichas. Pedila cuando: escribo o mejoro el guion de un reel/short/TikTok, pido feedback de por qué un video no retiene, o busco ideas de formato de ad.
   - Estructura fija de hooks de Benja (0–4 s: capas alineadas, afirmación comprobable, puente, solución; 3 aperturas): `reel-script-writer` → «Hook» → «Estructura fija de hooks».
 - **`ad-creative`** — headlines, texto primario y variaciones para Google, Meta, LinkedIn y TikTok; ángulos frescos cuando una creatividad se fatiga; hipótesis de test con métrica/comparación/dirección esperada. Pedila cuando: tengo que decidir qué ad correr o matar, o necesito variantes de una campaña.
 

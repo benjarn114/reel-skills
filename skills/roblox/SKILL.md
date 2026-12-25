@@ -47,6 +47,7 @@ Recursos:
 **Estilo «stud» para describirle a la IA** — posts #206 y #207, Leonix: criaturas de bloques con relieve de studs, contorno negro grueso, un color dominante + dorado + un acento que brilla, base circular decorada y pocas partículas. Usá las mismas reglas en toda la familia de assets: la coherencia es lo que se ve profesional. El plugin del autor es pago y no está verificado.
 
 - **Orden para un mapa grande** — post #291, Kintsukuroi (hecho en Minecraft, el orden sirve igual): relieve → recorrerlo vacío dentro del juego → biomas por altura y zona → agua → pueblos y caminos al final.
+- **Dos ideas de mapa** — moldr (en «Otros guardados»): una paleta por zona con el destino final asomando a lo lejos; o un pozo con niveles que bajan (pradera, jardín, mina, cristales) y se ven todos desde arriba, unidos por cascadas y puentes.
 - **Molde de historia en video** — post #272, LegendRBX: regla del mundo en la primera frase, objeto que revela el secreto, detalle plantado al principio que cambia de sentido, plazo, falsa derrota y final de una frase.
 
 ## 3. Game feel / "juice"

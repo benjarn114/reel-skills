@@ -18,6 +18,8 @@ Principios acumulados de varios reels guardados sobre qué hace que un video cor
 - Hook contrarian atado a un evento con fecha: "No hagas [lo obvio] para [evento]. Todos lo van a hacer y [consecuencia]." → por qué ahora → el error de la mayoría → la alternativa → una limitación honesta ("la única trampa:") que suma credibilidad → CTA.
 - Hook "Misma X. Mismo Y. Solo cambió Z." (comparación lado a lado donde solo cambia el producto/la mejora) — muestra el valor sin explicarlo.
 - Hook de cadena de preguntas en segunda persona ("¿Y si…? ¿Y si…? ¿Y si…?") en ritmo rápido, cada pregunta un problema distinto que el producto resuelve.
+- Plantillas de Lauren Foisy — post #315: «una lista de X para probar cuando Y»; «si querés que tu X se vea así y no así, necesitás Y»; «es [fecha] y esto es exactamente lo que vas a hacer; el último paso es el más importante»; «tenés cara de necesitar un X»; «todos necesitamos ser más X».
+- **Imagen física imposible** — posts #299, Drop Pit, y #317, IB WIKI: arrancar con un experimento raro que se entiende solo (una bala que da la vuelta en un tubo, una bala contra una cama elástica irrompible) y convertirlo en la idea antes de los 8 segundos.
 
 ### Estructura fija de hooks (pedida por Benja el 17/12/2026; usarla por defecto en todos sus reels)
 - **0–3 s, capas alineadas:** visual, texto y voz dicen lo mismo a la vez. El visual arranca en plena acción o ya con el resultado; el texto en pantalla tiene de 5 a 8 palabras; la voz, menos de 10, sin saludo ni rodeo. Contar las palabras antes de proponer.
@@ -42,6 +44,8 @@ En vez de pedirle a Claude "inventate un reel viral" de una (da un guion genéri
 Principio común: la retención depende de hablar de un problema específico del cliente ideal mejor de lo que él mismo lo describiría — no de trucos de edición.
 
 **El porqué detrás de los open loops y rehooks (story loop):** la gente no saltea los videos aburridos, saltea los que se sienten terminados. Mantener una pregunta abierta del segundo 0 al último con 4 piezas: (1) stakes = alguien por quien hinchar + algo en riesgo + un reloj; (2) una gran pregunta clara en los primeros segundos; (3) head fake: preparar A y girar a B; (4) re-hook: abrir un loop nuevo justo cuando se cierra otro — post #194, Borja Obeso.
+
+**20 re-hooks para meter cada pocos segundos** — post #312, Tylah Reese: responder una pregunta y abrir otra; mostrar algo inesperado; dar un motivo para que importe; que cada paso sea más difícil; sumar un problema a la mitad; pedir que adivinen qué sigue; mostrar cuánto falta; anticipar lo que viene; desmentir una creencia; dar dos finales posibles; cuenta regresiva; señalar lo que se les pasó; historia de 5 segundos; resultado que sorprende; probarlo en vez de explicarlo; comparar dos cosas; mostrar un consejo famoso que falla; victorias chicas primero; revelar la respuesta por partes; sacar opciones hasta que quede una.
 
 ## Auditoría de guiones
 Para auditar un guion (propio o de un video ya publicado): marcar las líneas donde la pregunta abierta se cierra sin que se abra otra — son los puntos de skip — y reescribir solo esas, no el guion entero. Al pedírselo a Claude, darle principios de "cómo pensar" la retención (el story loop de arriba), no plantillas de pasos tipo claim → lista numerada → CTA: con plantillas copia la forma y pierde el porqué — post #194, Borja Obeso.
@@ -70,6 +74,12 @@ Hook doble (visual + texto) → punto de vista narrativo que hace que el especta
 - **«Lo subestimaron»** — Nate Caulfield y leo scales (en «Otros guardados»): alguien callado, todos lo menosprecian con frases de tres a seis palabras y un dato lo da vuelta. Con un objeto que vuelve al final (una remera firmada) emociona más.
 - **Carrera medida** — post #295, Gola: tres opciones, la misma prueba, el reloj a la vista, cómo se midió y la contra del ganador dicha en voz alta.
 - **Antes y después a la vez** — post #268, Bazita: la versión editada grande arriba y la toma cruda chica abajo, sincronizadas todo el video.
+- **Objeto → idea → caso real → objeto** — post #299, Drop Pit: el objeto abre, se vuelve una idea sobre la vida, tres hechos de un caso conocido la prueban, el objeto vuelve y el cierre pide mandárselo a un amigo muy puntual («el que vuelve con el ex»). Verificar los hechos.
+- **Quiero ganar / necesito ganar** — Money Traps, Grind Praxis y theoneanimation (en «Otros guardados»): dos rivales; el que va perdiendo recuerda lo que otros dejaron por él (vendieron algo querido, «no tengo hambre»), vuelve y gana; abrazo final. Un cartel de tres palabras arriba de cada uno alcanza. Tres cuentas lo hicieron casi igual en pocos días: tomar la estructura y cambiar el motivo, el deporte y el final.
+- **El cartel miente** — Awaken (en «Otros guardados»): alguien dice «es genética», el cartel queda fijo y la imagen muestra años de trabajo. Una conversación, 31 segundos, sin voz.
+- **Contador con estorbos** — Ember Animated (en «Otros guardados»): cinco repeticiones, una luz por cada una, y dos personajes con nombre que se cuelgan de la barra. Todos quieren ver la quinta. Cierra con una pregunta (¿quién es?).
+- **Los comentarios deciden el próximo capítulo** — posts #313, Wakn up, y #314, Resolute App: día 1, reglas numeradas, un medidor en pantalla que sube y baja, y corte justo en la decisión con dos opciones para comentar. Solo sirve si de verdad se hace el capítulo que ganó. La app aparece como parte de la historia (una alarma, una notificación), no como pitch.
+- **Una capa por vez** — posts #311, Luka, y #319, ali: la misma toma se repite o sigue, y en cada paso se suma una sola cosa con su nombre en pantalla. El último cuadro se compara con el primero.
 
 ## Edición / sound design
 - Match cut: alinear el punto de foco visual entre el final de un plano y el inicio del siguiente para una transición invisible.
@@ -112,7 +122,13 @@ De dónde sacar los ángulos — post #281, Filipe Meunier: agrupar reseñas, co
 
 Del público amplio al pensamiento privado — post #279, Jonas: malo, nombrar al público («¿te duele el cuello?»); bueno, un deseo puntual; excelente, algo que esa persona piensa y no dice («pasé tres años probando de todo»). Tiene que ser verdad.
 
+De la característica a la frase con emoción — post #318, Max Sturtevant: característica → qué gana el cliente → decirlo como nadie («este título es más largo que nuestra lista de ingredientes»). Hacerse cargo de lo aburrido también sirve («la proteína más olvidable del mundo»).
+
+Reseñas de una estrella de la competencia — post #321, app_ceo: lo que la gente odia de las apps que ya usa es un hook para probar. Agrupar las quejas que se repiten; no inventarlas ni nombrar a la otra app.
+
 Orden de trabajo en Meta — post #280, Jonas: públicos → ángulos → formatos → campaña de prueba → ganadores a otra campaña → variaciones de los ganadores.
+
+Prueba de titulares — post #321, app_ceo: mismo fondo, colores y diseño, y solo cambia la frase; así se sabe qué mensaje anda y no qué imagen. Él usa 10 versiones a 10 dólares por día y no toca nada por 5 a 10 días: con menos presupuesto, menos versiones.
 
 ## Catálogo de formatos de ad (Meta/Facebook, e-commerce)
 13 formatos originales para rotar y testear sobre la misma oferta: baby drama, green-screen iPhone notes, AI skeleton, AI podcast, chalkboard explainer, AI history narration, cartoon, whiteboard explainer, AI ranting song, sticky notes, notebook page-turning, black & white comic, TED Talk.
@@ -148,4 +164,4 @@ Copiar el formato de creadores virales que van directo al grano sin hook tradici
 ## Automatizar el análisis de reels guardados con Claude
 En vez de mirar cada reel a mano, se le puede pasar a Claude una lista de varios links de video juntos y pedirle transcripción + estructura narrativa + análisis de hook + patrones comunes entre todos (batch analysis) — exactamente el enfoque que ya usa este mismo proyecto (`~/Downloads/reels-analysis/`). Es el mismo principio que describe la idea de una "skill de viralidad": analizar los reels que mejor funcionan en un nicho y generar guiones nuevos a partir de esos patrones, en vez de empezar cada guion desde cero.
 
-Fuente: análisis de reels guardados en `~/Downloads/reels-analysis/DOCUMENTO.md` (posts #3, #10, #14, #16, #35, #36, #38, #39, #42, #44, #52, #55, #63, #64, #69, #71, #73, #76, #77, #81, #87, #89, #94, #96, #97, #98, #104, #105, #114, #116, #118, #130, #132, #134, #141, #142, #143, #145, #146, #151, #158, #194, #205, #207, #211, #223, #227, #231, #234, #244, #246 a #250, #252, #254 a #256, #260, #261, #265, #266, #268, #275, #279, #280, #281, #295 del documento).
+Fuente: análisis de reels guardados en `~/Downloads/reels-analysis/DOCUMENTO.md` (posts #3, #10, #14, #16, #35, #36, #38, #39, #42, #44, #52, #55, #63, #64, #69, #71, #73, #76, #77, #81, #87, #89, #94, #96, #97, #98, #104, #105, #114, #116, #118, #130, #132, #134, #141, #142, #143, #145, #146, #151, #158, #194, #205, #207, #211, #223, #227, #231, #234, #244, #246 a #250, #252, #254 a #256, #260, #261, #265, #266, #268, #275, #279, #280, #281, #295, #299, #311, #312, #313, #314, #315, #317, #318, #319, #321 del documento).

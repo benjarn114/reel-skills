@@ -48,6 +48,8 @@ Hay dos formas de mover algo que se ven iguales pero rinden distinto: animar la 
 
 Más detalles del sistema que se dan por hechos — post #287, Arshan Adili: triángulo de play apenas a la derecha del centro, última letra de la contraseña visible un segundo, tocar arriba de todo para subir, click al girar la rueda, volver deslizando desde el borde y poder deshacer un envío.
 
+Con el nombre exacto en SwiftUI — post #308, Liam: esquinas `style: .continuous`; números con `.contentTransition(.numericText())`; ícono que se transforma con el efecto replace; vibración con `.sensoryFeedback`; media hoja con `.presentationDetents`; estilos de texto (`.headline`, `.body`) para que respeten el tamaño de letra del usuario; material detrás del texto sobre fotos.
+
 ## Micro-interacciones de botón, contadores y momentos de recompensa
 - **Catálogo de botones**: acción async → el botón pasa a spinner y después a check; acción destructiva → hold-to-confirm (se llena mientras se mantiene presionado) o slide-to-confirm; código/input incorrecto → shake; like → corazón con "pop" + háptico; botón que crece y se transforma en la pantalla siguiente; "Copiar" → muestra "Copiado" ~1s y vuelve; botón "+" que despliega 3 acciones; switch con un rebote chico; botón liquid glass — post #166, Arshan Adili.
 - **Contador numérico con "juice"** (saldo, puntos, stats): el número rueda en vez de saltar; squash & stretch con spring en cada incremento; empujón desde el lado de donde vino + mini wobble; pop del ícono y del número; flash blanco + glow suave; shine que barre los dígitos; partículas que vuelan desde el origen; combo acumulativo que se vuelve dorado — post #163, nib_studios.
@@ -78,6 +80,7 @@ Más detalles del sistema que se dan por hechos — post #287, Arshan Adili: tri
 - Disparar acciones en `pointerdown` en vez de `click`: ahorra ~100ms por tap — post #155.
 - Prefetch de la siguiente pantalla/post en hover o `touchstart` — posts #155 y #178.
 - Empezar el upload antes de que toquen "publicar"; no mostrar spinner en cargas rápidas; texto de estado específico en vez de "Cargando..."; búsqueda mientras se tipea; animaciones cortas; barra de progreso que acelera al final para sentirse más rápida — post #178, Nuhu Shaik.
+- Más estados de carga — post #316, David Feldman: resultados que aparecen a medida que llegan; porcentaje real y no inventado; espacio reservado para que nada salte; cargar la tanda siguiente antes de llegar al final; reintento automático con cuenta regresiva; en tareas largas, dejar que se vaya y avisarle cuando esté.
 
 ## Vocabulario técnico para pedir animaciones precisas (en vez de "que se vea fluido")
 Términos a usar literalmente en el prompt para que el agente entienda exactamente qué pedís: *origin-aware animation, stagger, interruptible animation, shared element transition, progressive disclosure, optimistic update, layout shift, touch target, affordance, safe area, line length, combo box, skeleton screen, empty state* — post #133.
@@ -97,6 +100,9 @@ Nombrar el estilo exacto da resultados mucho más dirigidos que describir el efe
 
 Efectos de hero/portfolio por "manipulación directa" (la página se mueve cuando el usuario se mueve): **Dot Matrix Reveal** (grilla de puntos que se enfoca en el producto), **Liquid Distortion** (el cursor arrastra la imagen como líquido y vuelve), **Particle Morph** (proyectos de partículas que estallan y se rearman al scrollear), **Rift Transition** (la sección se rompe en grietas de píxeles hacia la siguiente), **Floral Scramble** (elementos delante/detrás del titular que huyen del cursor), **Grid Collage** (retrato en tiles que flipean a otros diseños), **Record Wall / Book Flip** (hover saca el objeto del estante, click lo abre), **Warped Grid** (wireframe que se curva como pozo de gravedad detrás del hero), **Walkthrough Zoom** (cámara que entra por una ventana; cada botón lleva al siguiente cuarto) — post #176, Charles Liu.
 
+## Qué herramienta para qué
+La lista es del post #300, Adam Hayes; el orden por uso es nuestro. Interfaz en React: Motion. Secuencias y scroll: GSAP, Lenis. Ilustraciones que reaccionan: Rive, Lottie. 3D: Three.js, React Three Fiber, Babylon.js, OGL, Spline (visual), Theatre.js (línea de tiempo). 2D con muchos elementos: PixiJS, p5.js. Componentes para copiar: shadcn/ui, Magic UI, Aceternity UI, React Bits. Si alcanza con CSS, no sumar ninguna.
+
 ## Qué evitar: señales de animación/UI genérica ("AI slop" de movimiento)
 - Captions/texto sobre-animados palabra por palabra (pedir que anime de a 2-3 palabras).
 - El "pop effect" por defecto en cada elemento que aparece — no todo necesita estar animado.
@@ -114,4 +120,4 @@ Un LLM sin más contexto que "hazlo premium" promedia hacia lo genérico (gradie
 ## Cómo usarlo
 Para revisar o pedir animaciones de un proyecto propio: repasar primero "Las 3 cosas que más cambian la percepción" y el checklist de "Qué evitar", después aplicar el vocabulario y los valores de timing/easing de las secciones de arriba en vez de pedir "que se sienta fluido/premium" en genérico, y pegar las reglas con código de la sección 3 directo en el `CLAUDE.md` del proyecto para que se respeten por default en toda la UI que se genere después.
 
-Fuente: análisis de reels guardados en `~/Downloads/reels-analysis/DOCUMENTO.md` (posts #4, #8, #17, #28, #30, #34, #54, #67, #68, #75, #84, #89, #91, #111, #124, #132, #133, #134, #137, #138, #140, #143, #148, #149, #154, #155, #161, #163, #164, #166, #176, #178, #179, #182, #190, #213, #222, #224, #239, #262, #271, #283, #284, #287, #292 del documento).
+Fuente: análisis de reels guardados en `~/Downloads/reels-analysis/DOCUMENTO.md` (posts #4, #8, #17, #28, #30, #34, #54, #67, #68, #75, #84, #89, #91, #111, #124, #132, #133, #134, #137, #138, #140, #143, #148, #149, #154, #155, #161, #163, #164, #166, #176, #178, #179, #182, #190, #213, #222, #224, #239, #262, #271, #283, #284, #287, #292, #300, #308, #316 del documento).
