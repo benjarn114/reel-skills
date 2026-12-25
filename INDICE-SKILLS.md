@@ -1,6 +1,6 @@
 # Índice de skills — por tema y subtema
 
-Mapa de qué skill de Claude Code llamar para cada tipo de trabajo (contenido, marketing, animación, diseño, seguridad), armado a partir de las 321 fichas de reels analizadas (`DOCUMENTO.md`) y de todo mi setup instalado (`my-claude-setup/skills/`). La idea: cuando necesito algo de lo que vi en Instagram, vengo acá, busco el tema y sé exactamente qué skill pedirle a Claude en esa sesión.
+Mapa de qué skill de Claude Code llamar para cada tipo de trabajo (contenido, marketing, animación, diseño, seguridad), armado a partir de las 322 fichas de reels analizadas (`DOCUMENTO.md`) y de todo mi setup instalado (`my-claude-setup/skills/`). La idea: cuando necesito algo de lo que vi en Instagram, vengo acá, busco el tema y sé exactamente qué skill pedirle a Claude en esa sesión.
 
 Para instalar cualquiera de estas en otra máquina: copiarla a `~/.claude/skills/` (están todas en `skills/` o en `my-claude-setup/skills/` de este repo — ver `README.md`).
 
@@ -12,7 +12,7 @@ Para instalar cualquiera de estas en otra máquina: copiarla a `~/.claude/skills
 
 ## 1. Guion, hooks y guión de reels/shorts/ads cortos
 
-- **`reel-script-writer`** — hooks, estructura de guion, ritmo de escritura, sound design y catálogo de formatos de ad para reels/shorts/TikToks/ads cortos. Destilada de las 321 fichas. Pedila cuando: escribo o mejoro el guion de un reel/short/TikTok, pido feedback de por qué un video no retiene, o busco ideas de formato de ad.
+- **`reel-script-writer`** — hooks, estructura de guion, ritmo de escritura, sound design y catálogo de formatos de ad para reels/shorts/TikToks/ads cortos. Destilada de las 322 fichas. Pedila cuando: escribo o mejoro el guion de un reel/short/TikTok, pido feedback de por qué un video no retiene, o busco ideas de formato de ad.
   - Estructura fija de hooks de Benja (0–4 s: capas alineadas, afirmación comprobable, puente, solución; 3 aperturas): `reel-script-writer` → «Hook» → «Estructura fija de hooks».
 - **`ad-creative`** — headlines, texto primario y variaciones para Google, Meta, LinkedIn y TikTok; ángulos frescos cuando una creatividad se fatiga; hipótesis de test con métrica/comparación/dirección esperada. Pedila cuando: tengo que decidir qué ad correr o matar, o necesito variantes de una campaña.
 
@@ -57,7 +57,7 @@ Para piezas de video — launch films, explicadores, charts animados, títulos, 
 ## 7. Seguridad, pagos, legal y checklist antes de lanzar ("vibecoding")
 
 - **`vibecoding-launch-checklist`** — destilada de las 196 fichas: checklist de seguridad, pagos, migraciones, CI/CD y legal antes de lanzar algo hecho mayormente con un agente de IA. Pedila antes de poner en producción cualquier proyecto vibecoded.
-- **Apps con suscripción** (onboarding, paywall, reseñas, token de push, período de gracia): todavía no hay skill; está en `cosas-para-tener-en-cuenta.md` → «Apps con suscripción».
+- **`app-suscripcion`** *(ver `skills/app-suscripcion/SKILL.md`)* — onboarding, pantalla de planes, prueba gratis, permisos y avisos, período de gracia, ficha del App Store y Google Play, y la lista de «¿está lista para salir?». Pedila cuando: armo o reviso el onboarding o los planes de una app, o estoy por mandarla a la tienda.
 - **`security-review`** — revisión de seguridad del diff/branch actual (más técnica, nivel código).
 - **`ponytail-audit`** — auditoría del repo entero: bugs, seguridad, qué rompe con carga, código sin tests y qué se puede borrar. Correrla una vez antes de lanzar, junto con `vibecoding-launch-checklist`.
 
@@ -84,6 +84,7 @@ Para piezas de video — launch films, explicadores, charts animados, títulos, 
 
 ## 13. Forma de trabajar con código y sesiones largas
 
+- **Consejos de configuración de Claude Code** (no es una skill): [`my-claude-setup/CONSEJOS.md`](my-claude-setup/CONSEJOS.md) — reglas del `CLAUDE.md`, memoria, gasto, agentes y qué revisar antes de instalar.
 - **`savvy-flow`** — orquesta un trabajo grande: planea, reparte las tareas entre agentes por nivel (fable, heavy, careful, medium, light) y revisa lo que entregan. Con `savvy-progress` muestra el progreso de cada agente. En Codex: `$savvy-flow`.
 - **`brainstorming`** — antes de construir algo nuevo: preguntas, enfoques y un diseño aprobado antes de escribir código.
 - **`systematic-debugging`** — encontrar la causa raíz de un bug antes de proponer un arreglo.

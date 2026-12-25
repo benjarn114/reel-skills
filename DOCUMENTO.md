@@ -1,6 +1,6 @@
 # Análisis de Reels de Instagram — Documento final
 
-369 reels guardados (321 con ficha completa y 48 en «Otros guardados», al final), analizados con `yt-dlp` (video/caption) + Groq Whisper (transcripción de audio). (3 posts no se pudieron descargar — borrados o privados: 2 de la Tanda 4, 1 de la Tanda 5 — ver `links.md`.)
+374 reels guardados (322 con ficha completa y 52 en «Otros guardados», al final), analizados con `yt-dlp` (video/caption) + Groq Whisper (transcripción de audio). (3 posts no se pudieron descargar — borrados o privados: 2 de la Tanda 4, 1 de la Tanda 5 — ver `links.md`.)
 
 ---
 
@@ -4801,6 +4801,21 @@ Menciona que convirtió todo esto en una guía completa (pedirla comentando "GUI
 
 ---
 
+### 322.
+## Arshan Adili (arshan.adili) — https://www.instagram.com/p/DhV76v_uHz4/
+
+**Caption (resumen):** Cómo hacer que el texto de tu app se vea premium.
+
+**Transcripción:** hablada en inglés; resumida abajo. Se miraron también los cuadros.
+
+**Qué dice / enseña:** La misma app dos veces, y solo cambia el texto: números que no tiemblan al cambiar, un poco más de espacio entre líneas, ninguna frase larga en mayúsculas, botones con mayúscula solo al principio y texto que nunca toca el borde. Como formato: las dos versiones a la vez y un marcador que sube de 0/5 a 5/5.
+
+**Herramientas/skills que menciona:** Ninguna; pide comentar «TEXT».
+
+**Cómo aplicarlo:** Sumado a `vibecoding-launch-checklist`, sección 7.
+
+---
+
 # Otros guardados
 
 Humor, motivación y cosas personales: dos líneas cada uno, sin número.
@@ -4948,3 +4963,15 @@ Pieza personal, sin nada accionable. Usa una letra distinta para cada tipo de id
 
 **Victor Osobase (saintt.vii)** — https://www.instagram.com/p/DgyeOgHhFqD/ — «Imaginate llegar a 100 mil antes de los 18»: cajas, depósito y ventas de su marca de ropa.
 Motivación que termina en un curso; las cifras de la captura no se verificaron.
+
+**Oli Dark (olidark01)** — https://www.instagram.com/p/DgJLUjmxa9k/ — Disciplina pierde una carrera contra Talento, entrena de más y se convierte en Obsesión.
+320 mil me gusta en 65 segundos sin voz: el cartel con el nombre cambia cuando el reloj pasa la hora de siempre (sumado a `reel-script-writer`).
+
+**Oli Dark (olidark01)** — https://www.instagram.com/p/DggxZv3xddB/ — «¿Cuál sos vos?»: Talento, Ego, Enojo, Obsesión y Disciplina, cada uno con su cara.
+278 mil me gusta y 2.912 comentarios en 13 segundos, sin historia (sumado a `reel-script-writer`).
+
+**legacy.x10** — https://www.instagram.com/p/DgOpzHayzUy/ — Ego pierde, los demás se burlan, entrena solo bajo la lluvia y vuelve a correr.
+23 mil me gusta. Todo en blanco y negro, con rojo solo para la meta y la bronca. La descripción es un saludo de Año Nuevo en japonés.
+
+**RÜBI (rubinotforu)** — https://www.instagram.com/p/Dfs2wU3tXJ3/ — «Imaginate lo que se siente el primer millón»: una frase fija sobre un video oscuro con una notebook.
+81 mil me gusta en 10 segundos. Motivación, sin nada accionable.

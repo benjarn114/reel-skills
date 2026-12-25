@@ -88,6 +88,7 @@ Checklist de 20 puntos para que la IA lo verifique antes de lanzar (no es asesor
 - Precargar las tipografías para que el texto no salte — post #270, Zach Doxsee.
 - Más reglas para pegar — post #307, Arshan Adili: diseñar primero en blanco y negro y poner el color al final; nombres largos que bajen de renglón sin pisar nada; fotos recortadas con la misma forma; ajustes agrupados; fechas como las dice la gente («ayer», «el lunes»); ícono de la app de verdad, no una letra sobre un degradado.
 - Espacios de una tarjeta — post #303, Pierre: 16 px de borde interno, 16 entre foto y nombre, 8 entre nombre y precio, 12 hasta las opciones, 24 antes del botón. Lo que va junto, cerca; antes de la acción, más aire.
+- Texto que no se ve barato — post #322, Arshan Adili: números de ancho fijo, para que no tiemblen al cambiar; un poco más de aire entre líneas; ninguna frase larga toda en mayúsculas; botones con mayúscula solo al principio; texto que nunca toca el borde.
 - Copiar lo básico de las mejores apps del rubro (navegación, lugar de los botones) y guardar la originalidad para un solo momento propio — post #302, Freddie Hickman.
 
 ## 8. QA manual antes de lanzar (edge cases que rompen una app)
@@ -99,17 +100,8 @@ Girar el celular en cada pantalla — post #285, Arshan Adili: que no se borre l
 
 Borrar de todo — post #297, Arshan Adili: la cuenta con una suscripción activa, algo ya compartido, el último ítem de una lista, un comentario con respuestas, deshacer enseguida y dos personas borrando lo mismo a la vez.
 
-## 8b. Si va al App Store
-Post #251, Eeshan Kulkarni; confirmar cada regla en la documentación de Apple antes de actuar:
-- No nombrar Android ni otras tiendas en la ficha: a él lo rechazaron por eso.
-- En la Unión Europea, el que vende muestra su dirección en la ficha. Decidir antes si se publica ahí.
-- El Small Business Program baja la comisión de 30% a 15%, pero hay que anotarse.
-- Desde la primera versión, una pantalla de «actualizá la app» que se pueda prender desde el servidor: siempre queda gente en versiones viejas.
-- App Store Connect tiene un formulario gratis para proponer la app como destacada.
-- Palabras clave (100 caracteres) — post #274, Colin Tam: no repetir las del nombre ni del subtítulo, sin espacios después de las comas, sin plurales, y el resto en búsquedas específicas que sugiera el buscador del App Store.
-- Lista de control — post #298, Adam Hayes: restaurar compras, textos de la suscripción, borrar cuenta, permisos con su motivo, reporte de fallas, estados sin conexión, accesibilidad y TestFlight.
-- Lo que mira el revisor — post #305, Ahmad: ningún botón con relleno o «próximamente»; usuario de prueba en las notas de revisión, con datos cargados; capturas iguales a la app; contenido hecho con IA avisado; si hay login con Google, una opción como la de Apple; borrar la cuenta desde adentro.
-- Para proponer la app como destacada — post #309, Gus: tres tipos (lanzamiento, actualización grande, contenido nuevo). Contar qué cambia y por qué importa. Miran experiencia, diseño, innovación, que sea única, accesibilidad, idiomas y calidad de la ficha. Mandarla con anticipación: confirmar el plazo en Apple.
+## 8b. Si va al App Store o a Google Play
+Movido a la skill `app-suscripcion`: sección 6 (ficha, revisión, palabras clave y destacados) y sección 7 (lista de salida). Vale aunque la app no tenga suscripción.
 
 ## 9. Atacá tu propia app antes de lanzar (solo apps propias)
 - Ataques concretos para probar uno mismo: copiar la clave de la base del código y pedir todos los usuarios; abrir el bundle con el inspector y buscar "secret"; editar el perfil y poner `rol=admin`; cambiar el precio del checkout de $49 a $1; llamar la feature de IA en loop toda la noche (¿frena el tope de gasto?); cancelar la suscripción y seguir usando la app (¿hay chequeo server-side?) — post #177, Aron Atli Gunnarsson.
@@ -129,4 +121,4 @@ Repasar las secciones aplicables al proyecto y, para cada punto que falte, pedí
 
 Antes de programar, dejar escritas cinco cosas: reglas de seguridad, reglas de login, reglas de datos (qué se guarda y cuándo se borra), mapa de amenazas y checklist de lanzamiento. Al final, pedir evidencia de cada una — post #217, Michael Kocher.
 
-Fuente: análisis de reels guardados en `~/Downloads/reels-analysis/DOCUMENTO.md` (posts #13, #15, #22, #24, #25, #30, #31, #32, #37, #45, #46, #51, #59, #75, #86, #102, #108, #109, #119, #126, #147, #152, #155, #166, #167, #174, #175, #177, #180, #187, #188, #190, #192, #196, #201, #216, #217, #218, #225, #226, #232, #236, #237, #241, #244, #245, #251, #253, #267, #270, #274, #285, #293, #296, #297, #298, #302, #303, #305, #307, #309 del documento).
+Fuente: análisis de reels guardados en `~/Downloads/reels-analysis/DOCUMENTO.md` (posts #13, #15, #22, #24, #25, #30, #31, #32, #37, #45, #46, #51, #59, #75, #86, #102, #108, #109, #119, #126, #147, #152, #155, #166, #167, #174, #175, #177, #180, #187, #188, #190, #192, #196, #201, #216, #217, #218, #225, #226, #232, #236, #237, #241, #244, #245, #253, #267, #270, #285, #293, #296, #297, #302, #303, #307, #322 del documento).

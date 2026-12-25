@@ -31,6 +31,9 @@ Los números de costos, umbrales y tiempos de las secciones 4 a 8 son casos repo
 - Memoria entre sesiones: una bóveda de Obsidian (notas en markdown que Claude lee y escribe) sirve como memoria externa del agente para no perder el progreso del juego entre sesiones — post #156, Chippy.
 - Trucos de Studio — post #199, agilebot_dev: si no sabés para dónde mira un asiento, ponele un decal en la cara Front; si un cilindro no se deja escalar en un eje, clic derecho → Union y escalalo libre; para alargar piezas sin deformarlas hay plugins de resize (revisalos antes de instalar).
 
+- **Repartirse el trabajo** — post #211, Tuff Labs (dos chicos de 16): uno construye el juego y el otro hace todo lo de alrededor (videos, comunidad, marca, historia). Buscar a quien hace lo que uno no puede, no a alguien igual.
+- **Revisión en frío** — post #169, Colton Dean: que un agente nuevo, sin el historial del chat, lea los scripts y busque fallas. En un juego, lo primero es lo que el cliente le manda al servidor. *(Lo segundo es criterio propio.)*
+
 ## 2. Mapas y assets que no parezcan "AI slop"
 Un mapa generado con IA se delata en 3 capas; revisalo en 3 pasadas separadas — post #197, rxz:
 1. **Modelos 3D**: reemplazá formas toscas o genéricas por modelos con detalle.
@@ -45,6 +48,11 @@ Recursos:
 **Primero cajas grises (blockout)** — post #200, yorusdevs: pedí un plan, corregilo y recién ahí dale el OK. El primer hito va sin modelos ni texturas, solo el juego andando. Si con cajas no es divertido, con arte tampoco. Después van los modelos zona por zona y las texturas al final.
 
 **Estilo «stud» para describirle a la IA** — posts #206 y #207, Leonix: criaturas de bloques con relieve de studs, contorno negro grueso, un color dominante + dorado + un acento que brilla, base circular decorada y pocas partículas. Usá las mismas reglas en toda la familia de assets: la coherencia es lo que se ve profesional. El plugin del autor es pago y no está verificado.
+
+- **Familia con un tema** — Lucas Miller (en «Otros guardados»): 15 mascotas con un solo tema (piratas) y un color dominante cada una. Elegir el tema antes que las criaturas.
+- **Nombres de estilo para pedirle a la IA** — post #204, AI Sensei: cel-shaded 3D, mundo voxel, low-poly de los 90, indie pintado, estrategia isométrica. Elegir uno y usarlo en todo el juego.
+- **Términos 3D, cada uno con su lugar** — posts #290, Prompting Atlas, y #319, ali: nombrar el efecto solo no alcanza, hay que decir dónde va (desgaste en los bordes de las tablas, niebla en el fondo del pozo). La lista está en `cosas-para-tener-en-cuenta.md`; vienen de Three.js, así que en Studio hay que buscar el equivalente.
+- **Modelos con Blender** — post #60, Nick Saraev: un paquete de 94 skills para que Claude maneje Blender. Se ofrece por mensaje y no se verificó: no instalarlo sin revisar.
 
 - **Orden para un mapa grande** — post #291, Kintsukuroi (hecho en Minecraft, el orden sirve igual): relieve → recorrerlo vacío dentro del juego → biomas por altura y zona → agua → pueblos y caminos al final.
 - **Dos ideas de mapa** — moldr (en «Otros guardados»): una paleta por zona con el destino final asomando a lo lejos; o un pozo con niveles que bajan (pradera, jardín, mina, cristales) y se ven todos desde arriba, unidos por cascadas y puentes.
@@ -83,6 +91,8 @@ Un efecto que "funciona pero no se siente nada" se arregla apilando capas de fee
 6. Gran final: un racimo enorme alrededor del enemigo, con flash y camera shake.
 7. Destrozo: derretí las púas desde arriba y rompelas en esquirlas.
 8. Residuo: nieve, niebla y brillitos en el aire.
+
+Para que se pueda esquivar: marcar antes el lugar con un círculo en el piso, y recién después el golpe con escombros y destello — moldr (en «Otros guardados»).
 
 **B. Contador de monedas / puntos, 8 capas** — post #163, nib_studios
 1. El número rueda hacia arriba en vez de saltar.
@@ -176,6 +186,7 @@ Las 4 reglas para que un pass venda (post #160, Yelik Dev):
 3. **Vendé la sensación, no el número**: "botas relámpago", no "+10% de velocidad".
 4. **Botón de compra al lado de la envidia**: cuando un jugador pasa al lado de alguien con el item, mostrale "Conseguilo".
 
+- **La economía primero** — Karl Estampador (en «Otros guardados») recomienda el video de YouTube «How Video Game Economies are Designed», de Game Maker's Toolkit, para pensar cómo entra y cómo sale la plata del juego antes de ponerle precio a nada.
 - Auditoría de la tienda: "un pass que nadie ve es solo un ajuste" — post #160, Yelik Dev.
 - Sumá algo que se compre más de una vez (consumibles): el algoritmo premia los días con gasto, no el monto — post #165, Oksitaine.
 - Para que el efecto visible del pass (trail, corona, aura) se sienta valioso, aplicá la sección 3; el momento de compra es una recompensa (receta 3.3 C).
@@ -189,4 +200,4 @@ Las 4 reglas para que un pass venda (post #160, Yelik Dev):
 5. Juego abierto que no crece: diagnosticá con las 8 señales en orden de peso (6) y atacá la primera floja, no la monetización.
 6. Tienda: pasá cada game pass por las 4 reglas de la sección 8.
 
-Fuente: análisis de reels guardados en `~/Downloads/reels-analysis/DOCUMENTO.md` (posts #137, #156, #157, #159, #160, #162, #163, #164, #165, #197, #199, #200, #202, #203, #206, #207, #208, #272, #291) y la memoria del proyecto Roblox Tycoon sobre el flujo con Rojo.
+Fuente: análisis de reels guardados en `~/Downloads/reels-analysis/DOCUMENTO.md` (posts #60, #137, #156, #157, #159, #160, #162, #163, #164, #165, #169, #197, #199, #200, #202, #203, #204, #206, #207, #208, #211, #272, #290, #291, #319 y «Otros guardados») y la memoria del proyecto Roblox Tycoon sobre el flujo con Rojo.
