@@ -1,6 +1,6 @@
 # Cosas para tener en cuenta — reels guardados
 
-Lo que no se convirtió en skill (porque es conocimiento suelto, estrategia, o promocional) pero vale la pena no perder. Ver `DOCUMENTO.md` en esta misma carpeta para el análisis completo de los reels (52 originales + 61 de la Tanda 4 el 2026-11-09 + 22 de la Tanda 5 el 2026-11-12 + 11 de la Tanda 6 el 2026-11-20 + 8 de la Tanda 7 el 2026-11-29 + 42 de la Tanda 8 el 2026-12-07 + 40 de la Tanda 9 el 2026-12-22 + 40 de la Tanda 10 el 2026-12-23 + 40 de la Tanda 11 el 2026-12-24 + 40 de la Tanda 12 y 5 de la Tanda 13 el 2026-12-25). 3 posts no se pudieron descargar — `DcSf_TWyrtO`, `DdOamnsSBAM` (Tanda 4) y `DfjhWqjpHC8` (Tanda 5), borrados o privados.
+Lo que no se convirtió en skill (porque es conocimiento suelto, estrategia, o promocional) pero vale la pena no perder. Ver `DOCUMENTO.md` en esta misma carpeta para el análisis completo de los reels (52 originales + 61 de la Tanda 4 el 2026-11-09 + 22 de la Tanda 5 el 2026-11-12 + 11 de la Tanda 6 el 2026-11-20 + 8 de la Tanda 7 el 2026-11-29 + 42 de la Tanda 8 el 2026-12-07 + 40 de la Tanda 9 el 2026-12-22 + 40 de la Tanda 10 el 2026-12-23 + 40 de la Tanda 11 el 2026-12-24 + 40 de la Tanda 12 y 5 de la Tanda 13 el 2026-12-25 + 3 de la Tanda 14 el 2026-12-26). 3 posts no se pudieron descargar — `DcSf_TWyrtO`, `DdOamnsSBAM` (Tanda 4) y `DfjhWqjpHC8` (Tanda 5), borrados o privados.
 
 ## Reglas de cómo debería escribir código un agente de IA
 (Ya anotado como regla directa en `~/.claude/CLAUDE.md` — la dejo acá también de referencia.)

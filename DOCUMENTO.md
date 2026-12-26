@@ -1,6 +1,6 @@
 # Análisis de Reels de Instagram — Documento final
 
-374 reels guardados (322 con ficha completa y 52 en «Otros guardados», al final), analizados con `yt-dlp` (video/caption) + Groq Whisper (transcripción de audio). (3 posts no se pudieron descargar — borrados o privados: 2 de la Tanda 4, 1 de la Tanda 5 — ver `links.md`.)
+377 reels guardados (323 con ficha completa y 54 en «Otros guardados», al final), analizados con `yt-dlp` (video/caption) + Groq Whisper (transcripción de audio). (3 posts no se pudieron descargar — borrados o privados: 2 de la Tanda 4, 1 de la Tanda 5 — ver `links.md`.)
 
 ---
 
@@ -4816,6 +4816,21 @@ Menciona que convirtió todo esto en una guía completa (pedirla comentando "GUI
 
 ---
 
+### 323.
+## celina (celfstudies) — https://www.instagram.com/p/DgPh_4EgYj-/
+
+**Caption (resumen):** Vlog de dos semanas en Tokio y agradecimiento por llegar al millón de seguidores; cuenta que arrancó la cuenta en marzo como pasatiempo creativo.
+
+**Transcripción:** casi sin voz; Whisper solo escuchó una frase del principio («Domain Expansion», una referencia de animé). El análisis sale de 20 cuadros del video.
+
+**Qué dice / enseña:** Cómo contar un día entero en 18 segundos. Abre hablando a cámara con una palabra gigante detrás de ella; separa las manos y entre los dedos aparece una foto que pasa a ser la escena siguiente. Después, el mismo rótulo («vlog») queda quieto todo el video y solo cambian la hora y la actividad (9:05, 9:30, 12:05… 23:11). Los objetos hacen de corte: el plato se vacía en el mismo encuadre y el paisaje siguiente entra por abajo. Cierra apagando la luz, con «good night». 915 mil me gusta y 3.273 comentarios al bajarlo.
+
+**Herramientas/skills que menciona:** Ninguna; en un cuadro se ve un programa de edición en la notebook, sin nombrarlo.
+
+**Cómo aplicarlo:** Para un «día en la vida»: rótulo fijo + hora que avanza, una transición hecha con las manos al principio y un final que cierre el día. Sumado a `reel-script-writer`, sección «Edición / sound design».
+
+---
+
 # Otros guardados
 
 Humor, motivación y cosas personales: dos líneas cada uno, sin número.
@@ -4975,3 +4990,9 @@ Motivación que termina en un curso; las cifras de la captura no se verificaron.
 
 **RÜBI (rubinotforu)** — https://www.instagram.com/p/Dfs2wU3tXJ3/ — «Imaginate lo que se siente el primer millón»: una frase fija sobre un video oscuro con una notebook.
 81 mil me gusta en 10 segundos. Motivación, sin nada accionable.
+
+**Pathlight (pathlightvisuals)** — https://www.instagram.com/p/DfC92XXFIa8/ — Le tiran piedras con insultos escritos («loser», «you can't») y él las apila y se sube.
+291 mil me gusta en 15 segundos sin voz: cada golpe suma un escalón y la cámara se aleja (sumado a `reel-script-writer`). El remate es grosero: hace pis sobre los que se burlaban.
+
+**LafangaToons (lafangatoonsx)** — https://www.instagram.com/p/DguQzjAzRB9/ — Disciplina sube una escalera y Distracción le pone una tentación por tramo: fiesta, series, celular, comida, apuestas, alcohol, cama.
+550 mil me gusta y 2.359 comentarios en 37 segundos, con descripción en hindi y la pregunta «¿cuál es tu mayor distracción?» (sumado a `reel-script-writer`). El video lleva la marca de agua de otra cuenta («SimplyAnimatedVisuals, Only on YouTube»): parece resubido.
